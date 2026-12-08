@@ -18,14 +18,14 @@ Convenção: números de `evidence/` salvo indicação. Cada replay regrava `evi
 - **Proposta dos agentes:** ir direto para a implementação.
 - **Intervenção humana (pergunta):** antes de unificar, mapear cada regra contra cada fonte.
 - **Por quê:** não dá para mover uma regra para "um lugar só" sem saber quantos lugares existem.
-- **Valor medido:** mapa de regras × fontes (resumo em `docs/DECISIONS.pt.md` D2). Achados: `rules/registry.json` não era lido por ninguém (já dizia `scope=broker`); "atrasado" tinha 5 versões diferentes.
+- **Valor medido:** mapa de regras × fontes (resumo em `docs/pt/DECISIONS.md` D2). Achados: `rules/registry.json` não era lido por ninguém (já dizia `scope=broker`); "atrasado" tinha 5 versões diferentes.
 
 ## 3. Rodar o Cobro e o portal e olhar a tela
 - **Contexto:** a análise era só sobre código e arquivos.
 - **Proposta dos agentes:** seguir com análise estática.
 - **Intervenção humana (ação):** subiu o Cobro e o portal, abriu a página do João Pedro da Costa Lima e trouxe a tela e o JSON. Fez login no portal da seguradora.
 - **Por quê:** um bug visto na tela convence mais que um bug inferido do código, e mostra o que a corretora de fato vê.
-- **Valor medido:** 709.89 da Birch na página da Alder; o recibo RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) aparece atrasado na lista e não atrasado no detalhe; total da Birch 59,113.15 = 15,040.88 USD + 44,072.27 BRL somados sem câmbio (`docs/DEMO.pt.md` §1). O login provou que o portal separa as corretoras: o vazamento é do Cobro, não da fonte. Depois: grupos entre corretoras 7 → 0.
+- **Valor medido:** 709.89 da Birch na página da Alder; o recibo RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) aparece atrasado na lista e não atrasado no detalhe; total da Birch 59,113.15 = 15,040.88 USD + 44,072.27 BRL somados sem câmbio (`docs/pt/DEMO.md` §1). O login provou que o portal separa as corretoras: o vazamento é do Cobro, não da fonte. Depois: grupos entre corretoras 7 → 0.
 
 ## 4. Escolha da regra
 - **Contexto:** era preciso escolher uma regra para a POC.
@@ -39,7 +39,7 @@ Convenção: números de `evidence/` salvo indicação. Cada replay regrava `evi
 - **Proposta dos agentes:** normalização padrão.
 - **Intervenção humana (estratégia):** comparar nomes sem acento.
 - **Por quê:** a mesma pessoa aparece com e sem acento em fontes diferentes.
-- **Valor medido:** combinado com a descoberta de encoding: sem UTF-8 explícito, o código original contava 58/59 clientes no Windows e 57/58 no container (`docs/DEMO.pt.md`, "Se algo falhar"). Hoje 0 nomes com "Ã" (teste T15), contagem igual nos dois ambientes.
+- **Valor medido:** combinado com a descoberta de encoding: sem UTF-8 explícito, o código original contava 58/59 clientes no Windows e 57/58 no container (`docs/pt/DEMO.md`, "Se algo falhar"). Hoje 0 nomes com "Ã" (teste T15), contagem igual nos dois ambientes.
 
 ## 6. Padrões de um projeto anterior
 - **Contexto:** a regra precisava de saídas que um operador entendesse.
@@ -84,11 +84,11 @@ Convenção: números de `evidence/` salvo indicação. Cada replay regrava `evi
 
 ## 12. Revisão contra o site da Handle
 - **Intervenção humana (ação):** pediu revisão da solução contra as páginas públicas da plataforma.
-- **Valor medido:** a POC foi posicionada no objeto Clientes da camada 1, e três lacunas entraram em ordem na direção de seis meses: "pago" só com confirmação da seguradora, domicílio antes do canal de voz, telefone/e-mail só como apoio (`docs/DECISIONS.pt.md` L1-L3).
+- **Valor medido:** a POC foi posicionada no objeto Clientes da camada 1, e três lacunas entraram em ordem na direção de seis meses: "pago" só com confirmação da seguradora, domicílio antes do canal de voz, telefone/e-mail só como apoio (`docs/pt/DECISIONS.md` L1-L3).
 
 ## 13. Registro explícito do julgamento
 - **Intervenção humana (estratégia):** pediu este documento e o padrão origem / o que resolve / impacto / cobertura / evolução em todas as decisões.
-- **Valor:** cada decisão tem dono e número rastreável (`docs/DECISIONS.pt.md`, `docs/COBERTURA.pt.md`).
+- **Valor:** cada decisão tem dono e número rastreável (`docs/pt/DECISIONS.md`, `docs/pt/COBERTURA.md`).
 
 ---
 

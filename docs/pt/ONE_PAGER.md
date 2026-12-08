@@ -32,7 +32,7 @@ O total igual (58) esconde composição diferente: 58 → 65 (separar corretoras
 
 **Código, dados, configuração, memória.** *Código* (`identity.py`): como interpretar a regra; muda pouco, com teste. *Configuração* (`registry.json`): os parâmetros; muda por PR revisado e o selo muda junto. *Dados*: capturas (nunca reescritas), notas e "não contatar" (da corretora), ledger de ids, eval e golden. *Memória*: só o derivado e recalculável. Nada que a corretora escreveu vive só em memória.
 
-Detalhes: `docs/DECISIONS.pt.md`, `docs/COBERTURA.pt.md`, `docs/DECISOES_HUMANAS.pt.md`.
+Detalhes: `docs/pt/DECISIONS.md`, `docs/pt/COBERTURA.md`, `docs/pt/DECISOES_HUMANAS.md`.
 
 [^1]: usehandle.ai/pt/plataforma, lido em 2026-12-08.
 [^2]: usehandle.ai/pt/agentes/validacao-de-pagamentos, lido em 2026-12-08.

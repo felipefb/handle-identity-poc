@@ -2,7 +2,7 @@
 
 Este repositório é uma prova de conceito para o take-home de Staff Engineer da Handle. Ele move uma regra, "quais registros são o mesmo cliente" (`customer.key`), para um único lugar mantido, lido pelo Cobro e pelas queries semanais do `lake/`. Reprocessa as capturas de 2/11 e 9/11 com contagens antes/depois e uma checagem de regressão, e roda sem rede num container.
 
-Idiomas: [English](README.md) · **Português** · [Español](README.es.md)
+Idiomas: [English](../en/README.md) · **Português** · [Español](../es/README.md)
 
 ## Início rápido
 
@@ -20,16 +20,16 @@ Esperado: `OK identity check`, 41 testes OK, exit 0. Detalhes no RUNBOOK.
 
 | Documento | English | Português | Español |
 |---|---|---|---|
-| Uma página | [ONE_PAGER](docs/ONE_PAGER.en.md) | [ONE_PAGER](docs/ONE_PAGER.pt.md) | [ONE_PAGER](docs/ONE_PAGER.es.md) |
-| Veredito do PR-17 | [PR17_VERDICT](docs/PR17_VERDICT.en.md) | [PR17_VERDICT](docs/PR17_VERDICT.pt.md) | [PR17_VERDICT](docs/PR17_VERDICT.es.md) |
-| Runbook | [RUNBOOK](docs/RUNBOOK.en.md) | [RUNBOOK](docs/RUNBOOK.pt.md) | [RUNBOOK](docs/RUNBOOK.es.md) |
-| Decisões | [DECISIONS](docs/DECISIONS.en.md) | [DECISIONS](docs/DECISIONS.pt.md) | [DECISIONS](docs/DECISIONS.es.md) |
-| Cobertura do enunciado | [COBERTURA](docs/COBERTURA.en.md) | [COBERTURA](docs/COBERTURA.pt.md) | [COBERTURA](docs/COBERTURA.es.md) |
-| Decisões humanas | [DECISOES_HUMANAS](docs/DECISOES_HUMANAS.en.md) | [DECISOES_HUMANAS](docs/DECISOES_HUMANAS.pt.md) | [DECISOES_HUMANAS](docs/DECISOES_HUMANAS.es.md) |
-| Apresentação (20 min) | [PRESENTATION](docs/PRESENTATION.en.md) | [PRESENTATION](docs/PRESENTATION.pt.md) | [PRESENTATION](docs/PRESENTATION.es.md) |
-| Roteiro de demonstração | [DEMO](docs/DEMO.en.md) | [DEMO](docs/DEMO.pt.md) | [DEMO](docs/DEMO.es.md) |
-| Situação passada | [PAST_SITUATION](docs/PAST_SITUATION.en.md) | [PAST_SITUATION](docs/PAST_SITUATION.pt.md) | [PAST_SITUATION](docs/PAST_SITUATION.es.md) |
-| Referências | [REFERENCES](docs/REFERENCES.en.md) | [REFERENCES](docs/REFERENCES.pt.md) | [REFERENCES](docs/REFERENCES.es.md) |
+| Uma página | [ONE_PAGER](../en/ONE_PAGER.md) | [ONE_PAGER](ONE_PAGER.md) | [ONE_PAGER](../es/ONE_PAGER.md) |
+| Veredito do PR-17 | [PR17_VERDICT](../en/PR17_VERDICT.md) | [PR17_VERDICT](PR17_VERDICT.md) | [PR17_VERDICT](../es/PR17_VERDICT.md) |
+| Runbook | [RUNBOOK](../en/RUNBOOK.md) | [RUNBOOK](RUNBOOK.md) | [RUNBOOK](../es/RUNBOOK.md) |
+| Decisões | [DECISIONS](../en/DECISIONS.md) | [DECISIONS](DECISIONS.md) | [DECISIONS](../es/DECISIONS.md) |
+| Cobertura do enunciado | [COBERTURA](../en/COBERTURA.md) | [COBERTURA](COBERTURA.md) | [COBERTURA](../es/COBERTURA.md) |
+| Decisões humanas | [DECISOES_HUMANAS](../en/DECISOES_HUMANAS.md) | [DECISOES_HUMANAS](DECISOES_HUMANAS.md) | [DECISOES_HUMANAS](../es/DECISOES_HUMANAS.md) |
+| Apresentação (20 min) | [PRESENTATION](../en/PRESENTATION.md) | [PRESENTATION](PRESENTATION.md) | [PRESENTATION](../es/PRESENTATION.md) |
+| Roteiro de demonstração | [DEMO](../en/DEMO.md) | [DEMO](DEMO.md) | [DEMO](../es/DEMO.md) |
+| Situação passada | [PAST_SITUATION](../en/PAST_SITUATION.md) | [PAST_SITUATION](PAST_SITUATION.md) | [PAST_SITUATION](../es/PAST_SITUATION.md) |
+| Referências | [REFERENCES](../en/REFERENCES.md) | [REFERENCES](REFERENCES.md) | [REFERENCES](../es/REFERENCES.md) |
 
 ## Estrutura do repositório
 

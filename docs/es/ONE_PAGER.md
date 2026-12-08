@@ -32,7 +32,7 @@ El mismo total (58) esconde una composición distinta: 58 → 65 (separar corred
 
 **Código, datos, configuración, memoria.** *Código* (`identity.py`): cómo interpretar la regla; cambia poco, con pruebas. *Configuración* (`registry.json`): los parámetros; cambia por PR revisado y el sello cambia con él. *Datos*: capturas (nunca reescritas), notas y "no contactar" (de la correduría), ledger de ids, eval y golden. *Memoria*: solo lo derivado y recalculable. Nada de lo que escribió la correduría vive solo en memoria.
 
-Detalles: `docs/DECISIONS.es.md`, `docs/COBERTURA.es.md`, `docs/DECISOES_HUMANAS.es.md`.
+Detalles: `docs/es/DECISIONS.md`, `docs/es/COBERTURA.md`, `docs/es/DECISOES_HUMANAS.md`.
 
 [^1]: usehandle.ai/pt/plataforma, leído el 2026-12-08.
 [^2]: usehandle.ai/pt/agentes/validacao-de-pagamentos, leído el 2026-12-08.

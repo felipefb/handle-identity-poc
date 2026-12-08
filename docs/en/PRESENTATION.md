@@ -1,6 +1,6 @@
 # Presentation (20 minutes)
 
-Total: 20:00. Screen: terminal + `evidence/replay_v2.md` + Cobro open. Step-by-step executable script: `docs/DEMO.en.md`.
+Total: 20:00. Screen: terminal + `evidence/replay_v2.md` + Cobro open. Step-by-step executable script: `docs/en/DEMO.md`.
 
 | # | Time | Block | Content |
 |---|---|---|---|
@@ -12,9 +12,9 @@ Total: 20:00. Screen: terminal + `evidence/replay_v2.md` + Cobro open. Step-by-s
 | 6 | 10:30-13:00 | Live edit | Predict out loud, switch `requires_birth_date` to `false`, `.\run.ps1 replay` and `check`. Expected: 58 → 54 in Cobro and lake, stamp `#92be8a5c`, check fails with 28 differences. Switch back to `true`, check green. |
 | 7 | 13:00-15:00 | One thing I did not do | Household protection (below). Tied to the collections agent's voice channel. |
 | 8 | 15:00-17:00 | Six months and week two | Order: (1) "paid" only with carrier confirmation; (2) household before the voice channel; (3) phone/email only as support. PR-17 in one sentence: request changes; 39 ids change, 0 with the rule (`evidence/pr17_check.txt`). With many carriers[^3], this repeats on every import. |
-| 9 | 17:00-20:00 | Past situation (3 min) | `docs/PAST_SITUATION.en.md`. |
+| 9 | 17:00-20:00 | Past situation (3 min) | `docs/en/PAST_SITUATION.md`. |
 
-Optional, if asked how I worked: `docs/DECISOES_HUMANAS.en.md` (where human judgment changed the solution; the main one is the queue 38 → 0).
+Optional, if asked how I worked: `docs/en/DECISOES_HUMANAS.md` (where human judgment changed the solution; the main one is the queue 38 → 0).
 
 ## Block 7: what I chose not to do
 

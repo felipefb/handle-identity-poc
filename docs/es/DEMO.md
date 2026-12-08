@@ -1,6 +1,6 @@
 # Guion de demostración (12-15 minutos)
 
-Para que cualquier persona lo siga. Cabe en los bloques 1-6 y 8 de `docs/PRESENTATION.es.md`. Números de `evidence/` o de la salida de los propios comandos.
+Para que cualquier persona lo siga. Cabe en los bloques 1-6 y 8 de `docs/es/PRESENTATION.md`. Números de `evidence/` o de la salida de los propios comandos.
 
 Comandos desde la raíz del repositorio, en PowerShell. Puertos como parámetro:
 

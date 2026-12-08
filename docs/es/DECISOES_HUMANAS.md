@@ -18,14 +18,14 @@ Convención: números de `evidence/` salvo indicación. Cada replay reescribe `e
 - **Propuesta de los agentes:** ir directo a la implementación.
 - **Intervención humana (pregunta):** antes de unificar, mapear cada regla contra cada fuente.
 - **Por qué:** no se puede mover una regla a "un solo lugar" sin saber cuántos lugares existen.
-- **Valor medido:** mapa de reglas × fuentes (resumen en `docs/DECISIONS.es.md` D2). Hallazgos: nadie leía `rules/registry.json` (ya decía `scope=broker`); "vencido" tenía 5 versiones distintas.
+- **Valor medido:** mapa de reglas × fuentes (resumen en `docs/es/DECISIONS.md` D2). Hallazgos: nadie leía `rules/registry.json` (ya decía `scope=broker`); "vencido" tenía 5 versiones distintas.
 
 ## 3. Correr Cobro y el portal y mirar la pantalla
 - **Contexto:** el análisis era solo sobre código y archivos.
 - **Propuesta de los agentes:** seguir con análisis estático.
 - **Intervención humana (acción):** levantó Cobro y el portal, abrió la página de João Pedro da Costa Lima y trajo la pantalla y el JSON. Inició sesión en el portal de la aseguradora.
 - **Por qué:** un bug visto en pantalla convence más que uno inferido del código, y muestra lo que la correduría realmente ve.
-- **Valor medido:** 709.89 de Birch en la página de Alder; el recibo RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) aparece vencido en la lista y no vencido en el detalle; total de Birch 59,113.15 = 15,040.88 USD + 44,072.27 BRL sumados sin tipo de cambio (`docs/DEMO.es.md` §1). El inicio de sesión probó que el portal separa las corredurías: la fuga está en Cobro, no en la fuente. Después: grupos entre corredurías 7 → 0.
+- **Valor medido:** 709.89 de Birch en la página de Alder; el recibo RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) aparece vencido en la lista y no vencido en el detalle; total de Birch 59,113.15 = 15,040.88 USD + 44,072.27 BRL sumados sin tipo de cambio (`docs/es/DEMO.md` §1). El inicio de sesión probó que el portal separa las corredurías: la fuga está en Cobro, no en la fuente. Después: grupos entre corredurías 7 → 0.
 
 ## 4. Elección de la regla
 - **Contexto:** había que elegir una regla para la POC.
@@ -39,7 +39,7 @@ Convención: números de `evidence/` salvo indicación. Cada replay reescribe `e
 - **Propuesta de los agentes:** normalización estándar.
 - **Intervención humana (estrategia):** comparar nombres sin acentos.
 - **Por qué:** la misma persona aparece con y sin acentos en fuentes distintas.
-- **Valor medido:** combinado con el hallazgo de codificación: sin UTF-8 explícito, el código original contaba 58/59 clientes en Windows y 57/58 en el contenedor (`docs/DEMO.es.md`, "Si algo falla"). Hoy 0 nombres con "Ã" (prueba T15), mismo conteo en ambos entornos.
+- **Valor medido:** combinado con el hallazgo de codificación: sin UTF-8 explícito, el código original contaba 58/59 clientes en Windows y 57/58 en el contenedor (`docs/es/DEMO.md`, "Si algo falla"). Hoy 0 nombres con "Ã" (prueba T15), mismo conteo en ambos entornos.
 
 ## 6. Patrones de un proyecto anterior
 - **Contexto:** la regla necesitaba salidas que un operador entendiera.
@@ -84,11 +84,11 @@ Convención: números de `evidence/` salvo indicación. Cada replay reescribe `e
 
 ## 12. Revisión contra el sitio de Handle
 - **Intervención humana (acción):** pidió revisar la solución contra las páginas públicas de la plataforma.
-- **Valor medido:** la POC se ubicó en el objeto Clientes de la capa 1, y tres brechas entraron en orden en la dirección a seis meses: "pagado" solo con confirmación de la aseguradora, hogar antes del canal de voz, teléfono/correo solo como apoyo (`docs/DECISIONS.es.md` L1-L3).
+- **Valor medido:** la POC se ubicó en el objeto Clientes de la capa 1, y tres brechas entraron en orden en la dirección a seis meses: "pagado" solo con confirmación de la aseguradora, hogar antes del canal de voz, teléfono/correo solo como apoyo (`docs/es/DECISIONS.md` L1-L3).
 
 ## 13. Registro explícito del juicio
 - **Intervención humana (estrategia):** pidió este documento y el patrón origen / qué resuelve / impacto / cobertura / evolución en todas las decisiones.
-- **Valor:** cada decisión tiene dueño y número rastreable (`docs/DECISIONS.es.md`, `docs/COBERTURA.es.md`).
+- **Valor:** cada decisión tiene dueño y número rastreable (`docs/es/DECISIONS.md`, `docs/es/COBERTURA.md`).
 
 ---
 

@@ -1,6 +1,6 @@
 # Roteiro de demonstração (12-15 minutos)
 
-Para qualquer pessoa seguir. Cabe nos blocos 1-6 e 8 de `docs/PRESENTATION.pt.md`. Números de `evidence/` ou da saída dos próprios comandos.
+Para qualquer pessoa seguir. Cabe nos blocos 1-6 e 8 de `docs/pt/PRESENTATION.md`. Números de `evidence/` ou da saída dos próprios comandos.
 
 Comandos a partir da raiz do repositório, em PowerShell. Portas como parâmetro:
 

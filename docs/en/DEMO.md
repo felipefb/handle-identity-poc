@@ -1,6 +1,6 @@
 # Demo script (12-15 minutes)
 
-For anyone to follow. Fits in blocks 1-6 and 8 of `docs/PRESENTATION.en.md`. Numbers from `evidence/` or from the output of the commands themselves.
+For anyone to follow. Fits in blocks 1-6 and 8 of `docs/en/PRESENTATION.md`. Numbers from `evidence/` or from the output of the commands themselves.
 
 Commands from the repository root, in PowerShell. Ports as parameters:
 

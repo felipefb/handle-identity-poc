@@ -1,6 +1,6 @@
 # Apresentação (20 minutos)
 
-Total: 20:00. Tela: terminal + `evidence/replay_v2.md` + Cobro aberto. Roteiro executável passo a passo: `docs/DEMO.pt.md`.
+Total: 20:00. Tela: terminal + `evidence/replay_v2.md` + Cobro aberto. Roteiro executável passo a passo: `docs/pt/DEMO.md`.
 
 | # | Tempo | Bloco | Conteúdo |
 |---|---|---|---|
@@ -12,9 +12,9 @@ Total: 20:00. Tela: terminal + `evidence/replay_v2.md` + Cobro aberto. Roteiro e
 | 6 | 10:30-13:00 | Edição ao vivo | Prever em voz alta, trocar `requires_birth_date` para `false`, `.\run.ps1 replay` e `check`. Esperado: 58 → 54 no Cobro e no lake, selo `#92be8a5c`, check falha com 28 diferenças. Voltar para `true`, check verde. |
 | 7 | 13:00-15:00 | Uma coisa que não fiz | Proteção de domicílio (abaixo). Ligada ao canal de voz do agente de cobrança. |
 | 8 | 15:00-17:00 | Seis meses e semana 2 | Ordem: (1) "pago" só com confirmação da seguradora; (2) domicílio antes do canal de voz; (3) telefone/e-mail só como apoio. PR-17 em uma frase: pedir mudanças; 39 ids trocam, com a regra 0 (`evidence/pr17_check.txt`). Com muitas seguradoras[^3], isso se repete a cada importação. |
-| 9 | 17:00-20:00 | Situação passada (3 min) | `docs/PAST_SITUATION.pt.md`. |
+| 9 | 17:00-20:00 | Situação passada (3 min) | `docs/pt/PAST_SITUATION.md`. |
 
-Opcional, se perguntarem como trabalhei: `docs/DECISOES_HUMANAS.pt.md` (onde o julgamento humano mudou a solução; o principal é a fila 38 → 0).
+Opcional, se perguntarem como trabalhei: `docs/pt/DECISOES_HUMANAS.md` (onde o julgamento humano mudou a solução; o principal é a fila 38 → 0).
 
 ## Bloco 7: o que escolhi não fazer
 

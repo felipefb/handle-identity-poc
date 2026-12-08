@@ -4,7 +4,7 @@ ADR = registro corto de una decisión de arquitectura: contexto, elección y con
 
 Convenciones:
 - Números de `evidence/replay_v1.md` / `evidence/replay_v2.md`, salvo indicación. "2/11" y "9/11" son las dos capturas.
-- "Ref #n" apunta a `docs/REFERENCES.es.md`.
+- "Ref #n" apunta a `docs/es/REFERENCES.md`.
 - "Puntos del enunciado" = los 5 ítems de "A useful result shows" en `docs/staff-engineer-takehome/README.md`: (B1) qué puede decir el producto; (B2) acciones que esperan a una persona; (B3) garantías de los jobs; (B4) definiciones y dueños; (B5) qué construir primero. "Entregables" = (E1) POC, (E2) una página, (E3) veredicto del PR-17.
 - Los archivos citados como `archivo:línea` son relativos a `lab/`.
 - "Sitio" = páginas públicas de Handle leídas el 2026-12-08 (notas al pie al final).
@@ -26,7 +26,7 @@ La plataforma tiene la "Capa 01 System of Record" (Pólizas, Endosos, Parcialida
 
 ## D1. Normalización de texto (nombres)
 
-- **Origen:** en Windows, sin UTF-8 explícito, el código original lee "JoÃ£o" y cuenta 58/59 clientes en lugar de 57/58 (reproducible corriendo `lab_pristine/cobro/app.py` sin `-X utf8`; ver "Si algo falla" en `docs/DEMO.es.md`). Pregunta 7 de `context/questions.md` (grafías de Ana Paula). Práctica previa: un resolvedor determinístico que usé antes versionaba la normalización como regla propia.
+- **Origen:** en Windows, sin UTF-8 explícito, el código original lee "JoÃ£o" y cuenta 58/59 clientes en lugar de 57/58 (reproducible corriendo `lab_pristine/cobro/app.py` sin `-X utf8`; ver "Si algo falla" en `docs/es/DEMO.md`). Pregunta 7 de `context/questions.md` (grafías de Ana Paula). Práctica previa: un resolvedor determinístico que usé antes versionaba la normalización como regla propia.
 - **Qué resuelve:** el mismo nombre escrito con acento, sin acento o en orden "APELLIDO, Nombre" (CRM) genera la misma llave. Regla `name_norm.v2`: UTF-8 explícito, sin acentos, minúsculas, palabras ordenadas, partículas conservadas.
 - **Impacto medido:** sin número propio en el replay. La prueba T15 garantiza 0 nombres con "Ã"; v1 y v2 normalizan igual los 146 nombres (pruebas T2 y T15 en `poc/tests/test_identity.py`; `make test`).
 - **Cobertura de la POC:** hecho para los nombres del lab. Contribuye a B1 y E1.
@@ -34,7 +34,7 @@ La plataforma tiene la "Capa 01 System of Record" (Pólizas, Endosos, Parcialida
 
 ## D2. Alcance de la llave por correduría
 
-- **Origen:** `rules/registry.json:2-6` ya decía `scope=broker`, pero nadie lo leía. Cobro unía sin correduría (57 clientes el 2/11) y el lake con correduría (64). Caso João Pedro da Costa Lima: 709.89 de Birch en la página de Alder (`make trace`; `docs/DEMO.es.md` §5). Regla de negocio: una correduría nunca puede saber lo que tiene otra (`context/situation.md:13`). Ref #6, #7 (definir una vez, todos los consumidores la leen).
+- **Origen:** `rules/registry.json:2-6` ya decía `scope=broker`, pero nadie lo leía. Cobro unía sin correduría (57 clientes el 2/11) y el lake con correduría (64). Caso João Pedro da Costa Lima: 709.89 de Birch en la página de Alder (`make trace`; `docs/es/DEMO.md` §5). Regla de negocio: una correduría nunca puede saber lo que tiene otra (`context/situation.md:13`). Ref #6, #7 (definir una vez, todos los consumidores la leen).
 - **Qué resuelve:** la fuga entre corredurías y el desacuerdo Cobro vs lake.
 - **Impacto medido:** grupos entre corredurías 7 → 0 en ambas fechas. Cobro/lake 57/64 → 58/58 (2/11) y 58/65 → 58/58 (9/11). Paso del waterfall: +7 clientes, 37 miembros afectados.
 - **Cobertura de la POC:** hecho. Un módulo, tres consumidores (Cobro, `weekly-customers.sql`, `weekly-reminders.sql`). B1 parcial (identidad sí; adeudado/vencido no), B4 parcial (solo esta definición), E1 hecho.
@@ -53,8 +53,8 @@ La plataforma tiene la "Capa 01 System of Record" (Pólizas, Endosos, Parcialida
 - **Origen:** los dos Carlos Medina Torres (1960 y 1991) se volvían un cliente; el "no contactar" de uno bloqueaba al otro (`lab/captures/`; `poc/tests/test_identity.py`). Ref #14 (empezar con llave determinística y escalar lo ambiguo).
 - **Qué resuelve:** los homónimos dejan de unirse.
 - **Impacto medido:** paso del waterfall +5 clientes, 8 miembros, 6 sin fecha. Grupos unidos solo por nombre: 5 → 1.
-- **Cobertura de la POC:** hecho. Es el parámetro de la edición en vivo (`docs/RUNBOOK.es.md` §3).
-- **Evolución:** usar evidencia extra solo con evaluación (p. ej., misma póliza). Ver "lo que no hicimos" en `docs/PRESENTATION.es.md`.
+- **Cobertura de la POC:** hecho. Es el parámetro de la edición en vivo (`docs/es/RUNBOOK.md` §3).
+- **Evolución:** usar evidencia extra solo con evaluación (p. ej., misma póliza). Ver "lo que no hicimos" en `docs/es/PRESENTATION.md`.
 
 ## D5. Los casos ambiguos no se unen
 
@@ -117,7 +117,7 @@ La plataforma tiene la "Capa 01 System of Record" (Pólizas, Endosos, Parcialida
 - **Origen:** `changes/agent-pr-17/`. Ref #24, #25 (verificación determinística antes de aceptar el cambio de un agente), #16 (`Decimal`).
 - **Qué resuelve:** impedir que una aseguradora nueva cambie la identidad de los clientes existentes.
 - **Impacto medido:** 39 registros existentes cambian de id; 2 clientes unen corredurías; 6 de 12 cobros descartados (`evidence/pr17_check.txt`).
-- **Cobertura de la POC:** E3 hecho; veredicto en `docs/PR17_VERDICT.es.md`.
+- **Cobertura de la POC:** E3 hecho; veredicto en `docs/es/PR17_VERDICT.md`.
 - **Evolución:** toda importación nueva corre replay + regresión de identidad antes del merge. El sitio habla de muchas aseguradoras (GNP, Quálitas[^3]); cada una es un PR-17 en potencia.
 
 ---

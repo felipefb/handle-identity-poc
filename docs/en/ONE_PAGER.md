@@ -32,7 +32,7 @@ The same total (58) hides a different composition: 58 → 65 (separate brokers) 
 
 **Code, data, configuration, memory.** *Code* (`identity.py`): how to interpret the rule; changes rarely, with tests. *Configuration* (`registry.json`): the parameters; changes through a reviewed PR and the stamp changes with it. *Data*: captures (never rewritten), notes and "do not contact" (from the broker), id ledger, eval and golden. *Memory*: only what is derived and recomputable. Nothing the broker wrote lives only in memory.
 
-Details: `docs/DECISIONS.en.md`, `docs/COBERTURA.en.md`, `docs/DECISOES_HUMANAS.en.md`.
+Details: `docs/en/DECISIONS.md`, `docs/en/COBERTURA.md`, `docs/en/DECISOES_HUMANAS.md`.
 
 [^1]: usehandle.ai/pt/plataforma, read on 2026-12-08.
 [^2]: usehandle.ai/pt/agentes/validacao-de-pagamentos, read on 2026-12-08.

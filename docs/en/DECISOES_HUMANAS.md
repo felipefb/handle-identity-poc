@@ -18,14 +18,14 @@ Convention: numbers from `evidence/` unless stated otherwise. Each replay rewrit
 - **Agents' proposal:** go straight to implementation.
 - **Human intervention (question):** before unifying, map each rule against each source.
 - **Why:** you cannot move a rule to "a single place" without knowing how many places exist.
-- **Measured value:** map of rules × sources (summary in `docs/DECISIONS.en.md` D2). Findings: `rules/registry.json` was read by nobody (it already said `scope=broker`); "overdue" had 5 different versions.
+- **Measured value:** map of rules × sources (summary in `docs/en/DECISIONS.md` D2). Findings: `rules/registry.json` was read by nobody (it already said `scope=broker`); "overdue" had 5 different versions.
 
 ## 3. Run Cobro and the portal and look at the screen
 - **Context:** the analysis was only about code and files.
 - **Agents' proposal:** continue with static analysis.
 - **Human intervention (action):** started Cobro and the portal, opened João Pedro da Costa Lima's page and brought back the screen and the JSON. Logged into the carrier portal.
 - **Why:** a bug seen on screen is more convincing than a bug inferred from code, and it shows what the broker actually sees.
-- **Measured value:** Birch's 709.89 on Alder's page; receipt RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) shows as overdue in the list and not overdue in the detail; Birch total 59,113.15 = 15,040.88 USD + 44,072.27 BRL added without exchange rate (`docs/DEMO.en.md` §1). The login proved that the portal separates the brokers: the leak is in Cobro, not in the source. Afterwards: cross-broker groups 7 → 0.
+- **Measured value:** Birch's 709.89 on Alder's page; receipt RC-371499-03 (`evidence/overdue_versions.txt`, `python -I -X utf8 poc/checks/overdue_versions.py`) shows as overdue in the list and not overdue in the detail; Birch total 59,113.15 = 15,040.88 USD + 44,072.27 BRL added without exchange rate (`docs/en/DEMO.md` §1). The login proved that the portal separates the brokers: the leak is in Cobro, not in the source. Afterwards: cross-broker groups 7 → 0.
 
 ## 4. Choice of rule
 - **Context:** a rule had to be chosen for the POC.
@@ -39,7 +39,7 @@ Convention: numbers from `evidence/` unless stated otherwise. Each replay rewrit
 - **Agents' proposal:** standard normalization.
 - **Human intervention (strategy):** compare names without accents.
 - **Why:** the same person appears with and without accents in different sources.
-- **Measured value:** combined with the encoding finding: without explicit UTF-8, the original code counted 58/59 customers on Windows and 57/58 in the container (`docs/DEMO.en.md`, "If something fails"). Today 0 names with "Ã" (test T15), same count in both environments.
+- **Measured value:** combined with the encoding finding: without explicit UTF-8, the original code counted 58/59 customers on Windows and 57/58 in the container (`docs/en/DEMO.md`, "If something fails"). Today 0 names with "Ã" (test T15), same count in both environments.
 
 ## 6. Patterns from a previous project
 - **Context:** the rule needed outputs that an operator could understand.
@@ -84,11 +84,11 @@ Convention: numbers from `evidence/` unless stated otherwise. Each replay rewrit
 
 ## 12. Review against Handle's site
 - **Human intervention (action):** asked for a review of the solution against the platform's public pages.
-- **Measured value:** the POC was positioned on layer 1's Customers object, and three gaps entered the six-month direction in order: "paid" only with carrier confirmation, household before the voice channel, phone/email only as support (`docs/DECISIONS.en.md` L1-L3).
+- **Measured value:** the POC was positioned on layer 1's Customers object, and three gaps entered the six-month direction in order: "paid" only with carrier confirmation, household before the voice channel, phone/email only as support (`docs/en/DECISIONS.md` L1-L3).
 
 ## 13. Explicit record of judgment
 - **Human intervention (strategy):** asked for this document and the origin / what it solves / impact / coverage / evolution pattern in every decision.
-- **Value:** every decision has an owner and a traceable number (`docs/DECISIONS.en.md`, `docs/COBERTURA.en.md`).
+- **Value:** every decision has an owner and a traceable number (`docs/en/DECISIONS.md`, `docs/en/COBERTURA.md`).
 
 ---
 

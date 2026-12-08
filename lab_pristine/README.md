@@ -2,7 +2,7 @@
 
 Spend **about four hours** exploring and building a small proof of concept. Choose what is worth proving. We are interested in your judgment, not a prescribed implementation.
 
-**Start with** this brief (`README.md`), `cobro/README.md`, `ops/tickets.md` and `context/questions.md`.
+**Start with** this brief (`docs/en/README.md`), `cobro/README.md`, `ops/tickets.md` and `context/questions.md`.
 
 Pick **one of these areas** and go deep: customer identity and what brokers added; background jobs and actions; or definitions and the numbers brokers see. Everything else is optional reference. Read `cobro/JOBS.md` for the jobs area and `context/definitions.md` for the definitions area.
 

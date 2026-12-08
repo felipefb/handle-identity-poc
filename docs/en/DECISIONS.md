@@ -4,7 +4,7 @@ ADR = a short record of an architecture decision: context, choice and consequenc
 
 Conventions:
 - Numbers from `evidence/replay_v1.md` / `evidence/replay_v2.md`, unless stated otherwise. "2 Nov" and "9 Nov" are the two captures.
-- "Ref #n" points to `docs/REFERENCES.en.md`.
+- "Ref #n" points to `docs/en/REFERENCES.md`.
 - "Brief bullets" = the 5 items of "A useful result shows" in `docs/staff-engineer-takehome/README.md`: (B1) what the product can say; (B2) actions that wait for a person; (B3) job guarantees; (B4) definitions and owners; (B5) what to build first. "Deliverables" = (E1) POC, (E2) one page, (E3) PR-17 verdict.
 - Files cited as `file:line` are relative to `lab/`.
 - "Site" = Handle public pages read on 2026-12-08 (footnotes at the end).
@@ -26,7 +26,7 @@ The platform has "Layer 01 System of Record" (Policies, Endorsements, Installmen
 
 ## D1. Text normalization (names)
 
-- **Origin:** on Windows, without explicit UTF-8, the original code reads "JoÃ£o" and counts 58/59 customers instead of 57/58 (reproducible by running `lab_pristine/cobro/app.py` without `-X utf8`; see "If something fails" in `docs/DEMO.en.md`). Question 7 in `context/questions.md` (Ana Paula's spellings). Prior practice: a deterministic resolver I used before versioned normalization as its own rule.
+- **Origin:** on Windows, without explicit UTF-8, the original code reads "JoÃ£o" and counts 58/59 customers instead of 57/58 (reproducible by running `lab_pristine/cobro/app.py` without `-X utf8`; see "If something fails" in `docs/en/DEMO.md`). Question 7 in `context/questions.md` (Ana Paula's spellings). Prior practice: a deterministic resolver I used before versioned normalization as its own rule.
 - **What it solves:** the same name written with accents, without accents, or in "SURNAME, Name" order (CRM) produces the same key. Rule `name_norm.v2`: explicit UTF-8, no accents, lowercase, sorted words, particles kept.
 - **Measured impact:** no number of its own in the replay. Test T15 guarantees 0 names with "Ã"; v1 and v2 normalize the 146 names the same way (tests T2 and T15 in `poc/tests/test_identity.py`; `make test`).
 - **POC coverage:** done for the lab names. Contributes to B1 and E1.
@@ -34,7 +34,7 @@ The platform has "Layer 01 System of Record" (Policies, Endorsements, Installmen
 
 ## D2. Key scoped by broker
 
-- **Origin:** `rules/registry.json:2-6` already said `scope=broker`, but nobody read it. Cobro merged without broker (57 customers on 2 Nov) and the lake with broker (64). Case João Pedro da Costa Lima: Birch's 709.89 on Alder's page (`make trace`; `docs/DEMO.en.md` §5). Business rule: a broker must never know what another one has (`context/situation.md:13`). Ref #6, #7 (define once, every consumer reads it).
+- **Origin:** `rules/registry.json:2-6` already said `scope=broker`, but nobody read it. Cobro merged without broker (57 customers on 2 Nov) and the lake with broker (64). Case João Pedro da Costa Lima: Birch's 709.89 on Alder's page (`make trace`; `docs/en/DEMO.md` §5). Business rule: a broker must never know what another one has (`context/situation.md:13`). Ref #6, #7 (define once, every consumer reads it).
 - **What it solves:** leakage across brokers and the Cobro vs lake disagreement.
 - **Measured impact:** cross-broker groups 7 → 0 on both dates. Cobro/lake 57/64 → 58/58 (2 Nov) and 58/65 → 58/58 (9 Nov). Waterfall step: +7 customers, 37 members affected.
 - **POC coverage:** done. One module, three consumers (Cobro, `weekly-customers.sql`, `weekly-reminders.sql`). B1 partial (identity yes; owed/overdue no), B4 partial (only this definition), E1 done.
@@ -53,8 +53,8 @@ The platform has "Layer 01 System of Record" (Policies, Endorsements, Installmen
 - **Origin:** the two Carlos Medina Torres (1960 and 1991) became one customer; one's "do not contact" blocked the other (`lab/captures/`; `poc/tests/test_identity.py`). Ref #14 (start with a deterministic key and escalate the ambiguous).
 - **What it solves:** namesakes are no longer merged.
 - **Measured impact:** waterfall step +5 customers, 8 members, 6 without a date. Groups merged by name only: 5 → 1.
-- **POC coverage:** done. It is the parameter of the live edit (`docs/RUNBOOK.en.md` §3).
-- **Evolution:** use extra evidence only with evaluation (e.g. same policy). See "what we did not do" in `docs/PRESENTATION.en.md`.
+- **POC coverage:** done. It is the parameter of the live edit (`docs/en/RUNBOOK.md` §3).
+- **Evolution:** use extra evidence only with evaluation (e.g. same policy). See "what we did not do" in `docs/en/PRESENTATION.md`.
 
 ## D5. Ambiguous cases do not merge
 
@@ -117,7 +117,7 @@ The platform has "Layer 01 System of Record" (Policies, Endorsements, Installmen
 - **Origin:** `changes/agent-pr-17/`. Ref #24, #25 (deterministic check before accepting an agent's change), #16 (`Decimal`).
 - **What it solves:** preventing a new carrier from changing the identity of existing customers.
 - **Measured impact:** 39 existing records change id; 2 customers merge brokers; 6 of 12 charges dropped (`evidence/pr17_check.txt`).
-- **POC coverage:** E3 done; verdict in `docs/PR17_VERDICT.en.md`.
+- **POC coverage:** E3 done; verdict in `docs/en/PR17_VERDICT.md`.
 - **Evolution:** every new import runs replay + identity regression before merge. The site talks about many carriers (GNP, Quálitas[^3]); each one is a potential PR-17.
 
 ---
