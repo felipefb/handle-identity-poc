@@ -1,0 +1,31 @@
+contact_id,carrier,policy_number,relationship,note,premium,currency
+C-7725,Cumbre Seguros,L-1008,,Premium awaiting confirmation.,1886,USD
+C-6031,Cumbre Seguros,L-1282,payer,Broker checking renewal terms.,2572,USD
+C-4196,Cumbre Seguros,L-734,client,Renewal call booked.,1200,USD
+C-8414,Delta Norte,L-1145,client,Annual review due.,2229,EUR
+C-5370,Delta Norte,L-871,payer,Schedule requested by email.,1543,EUR
+C-6370,aurora,123,client,Copy received; check deductible.,15392.34,BRL
+C-7181,aurora,123,client,Renewal quote requested.,,BRL
+C-3154,aurora,1922,client,Renewal quote requested.,4871.26,BRL
+C-1096,aurora,5209,client,Renewal quote requested.,8163.28,BRL
+C-1976,aurora,5209,insured,Copy received; check deductible.,,BRL
+C-7725,aurora,6219,insured,Copy received; check deductible.,610.00,BRL
+C-1773,aurora,7431,insured,Copy received; check deductible.,780.00,BRL
+C-1773,aurora,7536,payer,Insured entered from schedule.,26843.16,BRL
+C-3231,aurora,8163,,Awaiting document from client.,7209.76,BRL
+C-1181,aurora,847,,Awaiting document from client.,4367.42,BRL
+C-4123,aurora,847,payer,Insured entered from schedule.,7284.63,BRL
+C-6974,aurora,8638,payer,Insured entered from schedule.,,BRL
+C-3264,aurora,9237,,Awaiting document from client.,6827.43,BRL
+C-6974,brujula,P-1296,payer,Insured entered from schedule.,,USD
+C-3844,brujula,P-3013,client,Renewal quote requested.,1897.83,USD
+C-6370,brujula,P-3879,insured,Copy received; check deductible.,3617.94,USD
+C-8152,brujula,P-4399,insured,Copy received; check deductible.,763.29,USD
+C-4123,brujula,P-4453,client,Insured entered from schedule.,11397.84,USD
+C-7725,brujula,P-6256,insured,Copy received; check deductible.,,USD
+C-1181,brujula,P-6412,client,Renewal quote requested.,,USD
+C-1976,brujula,P-8254,client,Insured entered from schedule.,4982.68,USD
+C-3231,brujula,P-8805,,Awaiting document from client.,1735.31,USD
+C-7181,brujula,P-9098,,Awaiting document from client.,1159.18,USD
+C-3264,brujula,P-9178,,Awaiting document from client.,1971.32,USD
+C-3154,brujula,P-9740,client,Renewal quote requested.,1283.26,USD

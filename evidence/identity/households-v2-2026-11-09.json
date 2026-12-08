@@ -1,0 +1,226 @@
+{
+  "as_of": "2026-11-09",
+  "items": [
+    {
+      "address_norm": "calle la huerta 122 bairro santa lume",
+      "broker": "alder",
+      "customer_ids": [
+        "cust-518a24160b9f",
+        "cust-be374d7e8321"
+      ],
+      "customer_keys": [
+        "alder|tax:DF811123W",
+        "alder|tax:DF940302G"
+      ],
+      "members": {
+        "alder|tax:DF811123W": [
+          "aurora/alder/CLI-652492",
+          "brujula/alder/AL-17958"
+        ],
+        "alder|tax:DF940302G": [
+          "aurora/alder/CLI-743560",
+          "brujula/alder/AL-51051"
+        ]
+      },
+      "same_name_household": true,
+      "same_names": [
+        "diaz ferrer valeria"
+      ]
+    },
+    {
+      "address_norm": "calle la huerta 311 vila do porto",
+      "broker": "alder",
+      "customer_ids": [
+        "cust-0658d31a117c",
+        "cust-6cc9b9ae4b11"
+      ],
+      "customer_keys": [
+        "alder|name:cruz de la m ortega|1984-03-17",
+        "alder|tax:CO840317D"
+      ],
+      "members": {
+        "alder|name:cruz de la m ortega|1984-03-17": [
+          "brujula/alder/AL-95553"
+        ],
+        "alder|tax:CO840317D": [
+          "aurora/alder/CLI-996833"
+        ]
+      },
+      "same_name_household": false,
+      "same_names": []
+    },
+    {
+      "address_norm": "calle la huerta 491 bairro santa lume",
+      "broker": "alder",
+      "customer_ids": [
+        "cust-04a7ca43bb22",
+        "cust-6e7931705a2c"
+      ],
+      "customer_keys": [
+        "alder|tax:MT600126Q",
+        "alder|tax:MT9110036"
+      ],
+      "members": {
+        "alder|tax:MT600126Q": [
+          "aurora/alder/CLI-324848",
+          "brujula/alder/AL-50939"
+        ],
+        "alder|tax:MT9110036": [
+          "aurora/alder/CLI-964112",
+          "brujula/alder/AL-64524"
+        ]
+      },
+      "same_name_household": true,
+      "same_names": [
+        "carlos medina torres"
+      ]
+    },
+    {
+      "address_norm": "pasaje del molino 290 barrio del parque",
+      "broker": "alder",
+      "customer_ids": [
+        "cust-5ea96f07d47d",
+        "cust-ff01e7e502b0"
+      ],
+      "customer_keys": [
+        "alder|tax:PD880412O",
+        "alder|tax:TA040217U"
+      ],
+      "members": {
+        "alder|tax:PD880412O": [
+          "aurora/alder/CLI-405838",
+          "brujula/alder/AL-54130"
+        ],
+        "alder|tax:TA040217U": [
+          "brujula/alder/AL-26021"
+        ]
+      },
+      "same_name_household": false,
+      "same_names": []
+    },
+    {
+      "address_norm": "travessa do cedro 574 barrio del parque",
+      "broker": "alder",
+      "customer_ids": [
+        "cust-65bf7e0ac25e",
+        "cust-6d3444b76ad9"
+      ],
+      "customer_keys": [
+        "alder|solo:aurora/CLI-917602",
+        "alder|solo:brujula/AL-93262"
+      ],
+      "members": {
+        "alder|solo:aurora/CLI-917602": [
+          "aurora/alder/CLI-917602"
+        ],
+        "alder|solo:brujula/AL-93262": [
+          "brujula/alder/AL-93262"
+        ]
+      },
+      "same_name_household": true,
+      "same_names": [
+        "castillo mora sofia"
+      ]
+    },
+    {
+      "address_norm": "calle del olmo 608 barrio las brisas",
+      "broker": "birch",
+      "customer_ids": [
+        "cust-227dc3c4530e",
+        "cust-57763ec64231"
+      ],
+      "customer_keys": [
+        "birch|solo:aurora/CLI-702899",
+        "birch|solo:brujula/BI-17679"
+      ],
+      "members": {
+        "birch|solo:aurora/CLI-702899": [
+          "aurora/birch/CLI-702899"
+        ],
+        "birch|solo:brujula/BI-17679": [
+          "brujula/birch/BI-17679"
+        ]
+      },
+      "same_name_household": true,
+      "same_names": [
+        "ferreira rodrigo"
+      ]
+    },
+    {
+      "address_norm": "calle la huerta 311 vila do porto",
+      "broker": "birch",
+      "customer_ids": [
+        "cust-2daa97a8c69e",
+        "cust-509fef9a74bc"
+      ],
+      "customer_keys": [
+        "birch|name:cruz de la m ortega|1984-03-17",
+        "birch|tax:CO840317D"
+      ],
+      "members": {
+        "birch|name:cruz de la m ortega|1984-03-17": [
+          "brujula/birch/BI-74957"
+        ],
+        "birch|tax:CO840317D": [
+          "aurora/birch/CLI-212973"
+        ]
+      },
+      "same_name_household": false,
+      "same_names": []
+    },
+    {
+      "address_norm": "rua das amendoeiras 563 vila do porto",
+      "broker": "birch",
+      "customer_ids": [
+        "cust-5d750a57dc1c",
+        "cust-898f41e79508",
+        "cust-b582031dc093"
+      ],
+      "customer_keys": [
+        "birch|name:lopes moreira r|1983-07-19",
+        "birch|tax:ML830719L",
+        "birch|tax:OF070524G"
+      ],
+      "members": {
+        "birch|name:lopes moreira r|1983-07-19": [
+          "brujula/birch/BI-18868"
+        ],
+        "birch|tax:ML830719L": [
+          "aurora/birch/CLI-637057"
+        ],
+        "birch|tax:OF070524G": [
+          "brujula/birch/BI-52026"
+        ]
+      },
+      "same_name_household": false,
+      "same_names": []
+    },
+    {
+      "address_norm": "rua das amendoeiras 619 barrio las brisas",
+      "broker": "birch",
+      "customer_ids": [
+        "cust-a0444cfdcb78",
+        "cust-ea1338eaa002"
+      ],
+      "customer_keys": [
+        "birch|tax:RS570816F",
+        "birch|tax:RS890227T"
+      ],
+      "members": {
+        "birch|tax:RS570816F": [
+          "aurora/birch/CLI-297293",
+          "brujula/birch/BI-77546"
+        ],
+        "birch|tax:RS890227T": [
+          "aurora/birch/CLI-169304"
+        ]
+      },
+      "same_name_household": true,
+      "same_names": [
+        "ana paula ribeiro silva"
+      ]
+    }
+  ],
+  "note": "Household link (13.5 rule 3): ontology link, NOT identity. Same broker only. same_name_household = reminder may reach the wrong relative.",
+  "rule_version": "customer.key@v2#28d8795b"
+}

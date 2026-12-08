@@ -1,0 +1,120 @@
+﻿## docker build -t handle-identity .  /  docker run --rm --network none handle-identity  (2026-12-08T18:26:30)
+sha256:a964c311a292bbfe55d5e872de9cdb34311723e2b405ceca59706a005215cd6c
+python -I -X utf8 poc/replay/replay_identity.py --lab lab --pristine lab_pristine --versions v1 v2 --out evidence
+docker : {"counts": {"cobro_customers": 57, "cross_broker_groups": 7, "eval_original": {"correct": 45, "false_merge": 
+0, "false_split": 2, "missing": 3, "total": 50}, "lake_customers": 64, "largest_group": 11, "reminders_alder": 13, 
+"reminders_birch": 13}, "date": "2026-11-02", "ms": 230, "step": "baseline"}
+No linha:1 caractere:663
++ ... oding utf8; docker run --rm --network none handle-identity 2>&1 | Out ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"counts": {"co...p": "baseline"}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"counts": {"cobro_customers": 58, "cross_broker_groups": 7, "eval_original": {"correct": 48, "false_merge": 0, 
+"false_split": 2, "missing": 0, "total": 50}, "lake_customers": 65, "largest_group": 11, "reminders_alder": 14, 
+"reminders_birch": 16}, "date": "2026-11-09", "ms": 197, "step": "baseline"}
+{"counts": {"cobro": 57, "lake": 57}, "date": "2026-11-02", "ms": 213, "step": "version", "version": "v1"}
+{"counts": {"cobro": 58, "lake": 58}, "date": "2026-11-09", "ms": 211, "step": "version", "version": "v1"}
+{"counts": {"cobro": 58, "lake": 58}, "date": "2026-11-02", "ms": 286, "step": "version", "version": "v2"}
+{"counts": {"cobro": 58, "lake": 58}, "date": "2026-11-09", "ms": 324, "step": "version", "version": "v2"}
+{"ok": true, "idempotency_key": "56be314b816ce693e2acc95c004035994464120a7dd022e14d2fce4d35a18a93", "outputs": ["replay_v1.json", "replay_v2.json"]}
+python -I -X utf8 poc/checks/check_identity.py evidence/identity/summary.json poc/checks/expected_identity.json
+OK identity check
+python -I -X utf8 -m unittest discover -s poc/tests -v
+test_notes_survive_refresh_and_orphans_are_visible 
+(test_identity.BrokerNotesSurviveRefresh.test_notes_survive_refresh_and_orphans_are_visible) ... ok
+test_v1_unchanged (test_identity.DoNotContactByStableId.test_v1_unchanged) ... ok
+test_v2_blocks_renata_and_crm_flag (test_identity.DoNotContactByStableId.test_v2_blocks_renata_and_crm_flag) ... ok
+test_baseline_and_v1_numbers (test_identity.GoldenCounts.test_baseline_and_v1_numbers) ... ok
+test_golden_counts_both_dates (test_identity.GoldenCounts.test_golden_counts_both_dates) ... ok
+test_T6_T8_no_cross_broker_no_placeholder_group (test_identity.Groups.test_T6_T8_no_cross_broker_no_placeholder_group) 
+... ok
+test_T7_carlos_split_only_in_v2 (test_identity.Groups.test_T7_carlos_split_only_in_v2) ... ok
+test_T10_notes_v2 (test_identity.Ledger.test_T10_notes_v2) ... ok
+test_T11_key_moves_agree (test_identity.Ledger.test_T11_key_moves_agree) ... ok
+test_T9_stable_ids_never_reassigned (test_identity.Ledger.test_T9_stable_ids_never_reassigned) ... ok
+test_ledger_recompute_is_byte_identical (test_identity.Ledger.test_ledger_recompute_is_byte_identical) ... ok
+test_amounts_match_raw_and_no_fx (test_identity.Money.test_amounts_match_raw_and_no_fx) ... ok
+test_brl_decimal_comma_parsed (test_identity.Money.test_brl_decimal_comma_parsed) ... ok
+test_trace_never_mixes_currencies (test_identity.Money.test_trace_never_mixes_currencies) ... ok
+test_address_alone_never_joins (test_identity.NameAddress.test_address_alone_never_joins)
+Without a full-fit documented anchor (or with a date conflict) the address does nothing. ... ok
+test_clara_and_elena_resolved_by_name_address 
+(test_identity.NameAddress.test_clara_and_elena_resolved_by_name_address) ... ok
+test_households_never_cross_brokers (test_identity.NameAddress.test_households_never_cross_brokers) ... ok
+test_normalize_address (test_identity.NameAddress.test_normalize_address) ... ok
+test_same_address_conflicting_dates_never_merged 
+(test_identity.NameAddress.test_same_address_conflicting_dates_never_merged) ... ok
+test_v1_ignores_address (test_identity.NameAddress.test_v1_ignores_address) ... ok
+test_T16_v1_reminders_equal_baseline (test_identity.Parity.test_T16_v1_reminders_equal_baseline) ... ok
+test_T1_v1_equals_original_dn7 (test_identity.Parity.test_T1_v1_equals_original_dn7) ... ok
+test_T5_cobro_equals_lake (test_identity.Parity.test_T5_cobro_equals_lake) ... ok
+test_T12_replay_idempotent_and_check_green (test_identity.Replay.test_T12_replay_idempotent_and_check_green) ... ok
+test_stamp_in_every_output (test_identity.Replay.test_stamp_in_every_output) ... ok
+test_T13_stamp_changes_with_params (test_identity.Rule.test_T13_stamp_changes_with_params) ... ok
+test_T14_invalid_registry_fails_loud (test_identity.Rule.test_T14_invalid_registry_fails_loud) ... ok
+test_T15_utf8_no_mojibake (test_identity.Rule.test_T15_utf8_no_mojibake) ... ok
+test_T2_normalize_name (test_identity.Rule.test_T2_normalize_name) ... ok
+test_T3_validate_tax_id (test_identity.Rule.test_T3_validate_tax_id) ... ok
+test_T4_customer_key (test_identity.Rule.test_T4_customer_key) ... ok
+test_initials (test_identity.TaxIdFit.test_initials) ... ok
+test_lake_uses_the_same_fit_decisions (test_identity.TaxIdFit.test_lake_uses_the_same_fit_decisions) ... ok
+test_review_queue_only_rule6_and_raw_fields_untouched 
+(test_identity.TaxIdFit.test_review_queue_only_rule6_and_raw_fields_untouched) ... ok
+test_rule1_full_fit_hugo_daniel (test_identity.TaxIdFit.test_rule1_full_fit_hugo_daniel) ... ok
+test_rule2_inferred_tax_id_andres_joao_pedro (test_identity.TaxIdFit.test_rule2_inferred_tax_id_andres_joao_pedro) ... 
+ok
+test_rule3_not_owned_clara_elena_sergio (test_identity.TaxIdFit.test_rule3_not_owned_clara_elena_sergio) ... ok
+test_rule4_reassigned_both_carlos (test_identity.TaxIdFit.test_rule4_reassigned_both_carlos) ... ok
+test_rule5_valeria_aurora_without_date (test_identity.TaxIdFit.test_rule5_valeria_aurora_without_date) ... ok
+test_rule6_valeria_ana_paula_crm (test_identity.TaxIdFit.test_rule6_valeria_ana_paula_crm)
+In the lab data both CRM records have an alternative tax id with full fit, so rule 4 applies. ... ok
+test_v1_has_no_fit_effects (test_identity.TaxIdFit.test_v1_has_no_fit_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 5.194s
+
+OK
+python -I -X utf8 poc/trace.py --customer "Joao Pedro da Costa Lima" --as-of 2026-11-09 --rule-version v2
+# trace 'Joao Pedro da Costa Lima' as_of=2026-11-09 rule=customer.key@v2#28d8795b -> 2 customer(s)
+
+## cust-0ea73c42bb46 "João Pedro da Costa Lima" brokers=['alder']
+screen balance (Cobro /customers page, float sum, currencies mixed): 249.75
+balance from raw files (Decimal, per currency, no FX): 249.75 BRL; amount unknown (shown as 0.00 by Cobro): brujula:alder:P-4948:RC-673617-04='TBD'
+receipts (outstanding):
+  aurora:alder:000123:10927504 84,75 BRL due 2026-11-07  <- fixtures/aurora/2026-11-09/cobrancas.csv line 5
+  aurora:alder:000123:CB-62047 -85,00 BRL due 2026-10-20  <- fixtures/aurora/2026-11-09/cobrancas.csv line 6
+  aurora:alder:000123:CB-62049 250,00 BRL due 2026-10-20  <- fixtures/aurora/2026-11-09/cobrancas.csv line 8
+  brujula:alder:P-4948:RC-673617-04 TBD USD due 2026-11-01  <- captures/2026-11-09/brujula/alder/receipts.json records[30]
+policies:
+  aurora:alder:000123 holder=aurora/alder/CLI-763599 motor  <- fixtures/aurora/2026-11-09/apolices.csv line 2
+  brujula:alder:P-4948 holder=brujula/alder/AL-44482 health  <- captures/2026-11-09/brujula/alder/policies.json records[6]
+member records -> key:
+  aurora/alder/CLI-763599 name='Joao Pedro Da Costa Lima' tax='CL780624F' birth='1978-06-24' address='Calle del Olmo 273, Vila do Porto'  <- fixtures/aurora/2026-11-09/pessoas.csv line 17
+      key='alder|tax:CL780624F' (resolved/tax_id_fit)
+  brujula/alder/AL-44482 name='João Pedro da Costa Lima' tax='' birth='1978-06-24' address='Calle del Olmo 273, Vila do Porto'  <- captures/2026-11-09/brujula/alder/customers.json records[9]
+      key='alder|tax:CL780624F' (resolved/name_birth_matches_documented_record)
+      inferred_tax_id=CL780624F (derived, raw tax unchanged; from_member=aurora/alder/CLI-763599, reason=name_birth_matches_documented_record, rule=customer.key@v2#28d8795b)
+  crm/alder/C-9451 name='DA COSTA LIMA, João Pedro' tax='CL780624F' birth='1978-06-24'  <- fixtures/crm/alder/2026-11-09/contacts.csv line 25
+      key='alder|tax:CL780624F' (resolved/tax_id_fit)
+
+## cust-80e62256b8e4 "João Pedro da Costa Lima" brokers=['birch']
+screen balance (Cobro /customers page, float sum, currencies mixed): 3,050.42
+balance from raw files (Decimal, per currency, no FX): 2340.53 BRL, 709.89 USD; amount unknown (shown as 0.00 by Cobro): brujula:birch:P-1296:RC-371499-04='TBD', aurora:birch:008638:24695404='A DEFINIR'
+receipts (outstanding):
+  aurora:birch:008638:24695403 2340,53 BRL due 2026-10-16  <- fixtures/aurora/2026-11-09/cobrancas.csv line 85
+  aurora:birch:008638:24695404 A DEFINIR BRL due 2026-11-16  <- fixtures/aurora/2026-11-09/cobrancas.csv line 86
+  brujula:birch:P-1296:RC-371499-03 709.89 USD due 2026-10-26  <- captures/2026-11-09/brujula/birch/receipts.json records[2]
+  brujula:birch:P-1296:RC-371499-04 TBD USD due 2026-11-01  <- captures/2026-11-09/brujula/birch/receipts.json records[3]
+policies:
+  aurora:birch:008638 holder=aurora/birch/CLI-844741 life  <- fixtures/aurora/2026-11-09/apolices.csv line 23
+  brujula:birch:P-1296 holder=brujula/birch/BI-41846 health  <- captures/2026-11-09/brujula/birch/policies.json records[0]
+member records -> key:
+  aurora/birch/CLI-844741 name='Joao Pedro Da Costa Lima' tax='CL780624F' birth='1978-06-24' address='Calle del Olmo 273, Vila do Porto'  <- fixtures/aurora/2026-11-09/pessoas.csv line 47
+      key='birch|tax:CL780624F' (resolved/tax_id_fit)
+  brujula/birch/BI-41846 name='João Pedro da Costa Lima' tax='' birth='1978-06-24' address='Calle del Olmo 273, Vila do Porto'  <- captures/2026-11-09/brujula/birch/customers.json records[7]
+      key='birch|tax:CL780624F' (resolved/name_birth_matches_documented_record)
+      inferred_tax_id=CL780624F (derived, raw tax unchanged; from_member=aurora/birch/CLI-844741, reason=name_birth_matches_documented_record, rule=customer.key@v2#28d8795b)
+  crm/birch/C-6974 name='DA COSTA LIMA, João Pedro' tax='CL780624F' birth='1978-06-24'  <- fixtures/crm/birch/2026-11-09/contacts.csv line 20
+      key='birch|tax:CL780624F' (resolved/tax_id_fit)
+exit=0

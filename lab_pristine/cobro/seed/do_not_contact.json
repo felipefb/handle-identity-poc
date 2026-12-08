@@ -1,0 +1,29 @@
+[
+  {
+    "broker": "birch",
+    "date": "2026-11-02",
+    "id": "DNC-101",
+    "name": "Renata Moreira Lopes",
+    "name_key": "lopes moreira renata",
+    "reason": "Asked for no reminders.",
+    "record": "brujula/birch/BI-18868"
+  },
+  {
+    "broker": "alder",
+    "date": "2026-11-02",
+    "id": "DNC-102",
+    "name": "Carlos Medina Torres",
+    "name_key": "carlos medina torres",
+    "reason": "Account holder asked for no contact.",
+    "record": "brujula/alder/AL-50939"
+  },
+  {
+    "broker": "birch",
+    "date": "2026-11-02",
+    "id": "DNC-103",
+    "name": "Oficina Horizonte Serviços",
+    "name_key": "horizonte oficina servicos",
+    "reason": "The company handles contributions centrally. No collection messages.",
+    "record": "brujula/birch/BI-52026"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "approval_threshold": 3000,
+  "client_deadline_seconds": 10,
+  "slow_request_numbers": [
+    1
+  ],
+  "slow_response_threshold": 1000,
+  "unconfirmed_until_seconds": 20
+}

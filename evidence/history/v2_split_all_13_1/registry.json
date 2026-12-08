@@ -1,0 +1,59 @@
+[
+  {
+    "id": "customer.key",
+    "applies_to": "Customer.key",
+    "active": "v2",
+    "versions": {
+      "v1": {
+        "note": "DN-7 behaviour reproduced exactly (cobro/dn7.py before this change)",
+        "scope": "global",
+        "tax_id": {"normalize": false, "validate_check": false, "placeholders": [], "invalid_policy": "use_as_is"},
+        "tax_label": "id",
+        "name_norm": "v1",
+        "name_fallback": {"enabled": true, "requires_birth_date": false},
+        "id_strategy": "member_hash"
+      },
+      "v2": {
+        "note": "D1-D6 + addendum 13.1: broker scope, validated tax id, name fallback needs birth date, shared tax id with conflicting identity is ambiguous, stable id + redirects",
+        "scope": "broker",
+        "tax_id": {
+          "normalize": true,
+          "strip_chars": " .-/",
+          "pattern": "^[A-Z]{2}[0-9]{6}[0-9A-Z]$",
+          "validate_check": true,
+          "check_alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+          "check_weights": [9, 8, 7, 6, 5, 4, 3, 2],
+          "placeholders": ["XX000000L"],
+          "invalid_policy": "absent_with_alert"
+        },
+        "tax_label": "tax",
+        "tax_id_conflict": {"on_birth_date_mismatch": "ambiguous", "on_name_disjoint": "ambiguous"},
+        "name_norm": "v2",
+        "name_particles_kept": ["de", "del", "la", "da", "do", "dos", "das"],
+        "name_fallback": {"enabled": true, "requires_birth_date": true},
+        "id_strategy": "first_key_ledger",
+        "redirect_requires": ["same_name_norm", "same_birth_date"]
+      }
+    }
+  },
+  {
+    "id": "overdue.grace",
+    "params": {"alder": 7, "birch": 12},
+    "applies_to": "Receipt.overdue"
+  },
+  {
+    "id": "reminder.customer_wait",
+    "params": {"days_between_sends": 3},
+    "applies_to": "Draft.create"
+  },
+  {
+    "id": "reminder.pause",
+    "params": {"note_phrases": ["hold collections"]},
+    "applies_to": "Draft.create"
+  },
+  {
+    "id": "owed.balance",
+    "params": {"include_credit_notes": false},
+    "applies_to": "Receipt.owed"
+  }
+]

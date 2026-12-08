@@ -1,0 +1,24 @@
+{
+  "idempotency_key": "3a198ff5ab9a2522410d243b0bd0719a9f7ea6f62d42d8882d5c2129c75ba54e",
+  "inputs": {
+    "2026-11-02": {
+      "captures/2026-11-02/brujula/alder/customers.json": "3115eec5bb8006a4966709fdfd3346505d27d5f755ae24d9d04d3485098a611d",
+      "captures/2026-11-02/brujula/birch/customers.json": "a0f3eb224ccbd810e04d45af2e165fd36ad5f0a9b0bb4a41e5f8b0b060fd0eee",
+      "fixtures/aurora/2026-11-02/pessoas.csv": "379a7c08d7646f00dd47cff53a89cd93fd556249437fa687f5a90cca3b1b690f",
+      "fixtures/crm/alder/2026-11-02/contacts.csv": "8f0620af162199c5182bd56c33257a7ca78734e00d585290caeb2a981a5e3492",
+      "fixtures/crm/birch/2026-11-02/contacts.csv": "8f18430b308a824965675c99ac77c0fb4066a39771288160713038d3189c7fc4"
+    },
+    "2026-11-09": {
+      "captures/2026-11-09/brujula/alder/customers.json": "44ecfce128e3d8445af9fe440c1eb0a361e883456c909949c4001453de767204",
+      "captures/2026-11-09/brujula/birch/customers.json": "a0f3eb224ccbd810e04d45af2e165fd36ad5f0a9b0bb4a41e5f8b0b060fd0eee",
+      "fixtures/aurora/2026-11-09/pessoas.csv": "379a7c08d7646f00dd47cff53a89cd93fd556249437fa687f5a90cca3b1b690f",
+      "fixtures/crm/alder/2026-11-09/contacts.csv": "0bc7327fd1f70b3272fb0b3094082f2145c83aa62dad8a64a840b637b7aa7e64",
+      "fixtures/crm/birch/2026-11-09/contacts.csv": "5249fe4a4bb269d3f154e75e84e30164489db1944b6400658defd345405070a0"
+    }
+  },
+  "rules": {
+    "v1": "customer.key@v1#b7bfe05e",
+    "v2": "customer.key@v2#ea7c1d7d"
+  },
+  "script": "replay_identity/1"
+}

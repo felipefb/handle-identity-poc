@@ -1,0 +1,39 @@
+activity_id,date,contact_id,carrier,policy_number,receipt_ref,type,text
+ACT-581126,2026-07-08,C-4125,aurora,6823,,note,Renewal follow-up next week.
+ACT-212630,2026-07-09,C-9174,aurora,847,,call,Discussed renewal dates.
+ACT-590485,2026-07-10,C-1502,aurora,6508,,email,Client asked about changing cover.
+ACT-855754,2026-07-10,C-7567,brujula,P-8254,,note,Asked for a shorter subject line.
+ACT-293730,2026-07-11,C-9739,brujula,P-2437,,email,Sent policy schedule.
+ACT-340425,2026-07-11,C-8759,aurora,7388,,email,Client asked about changing cover.
+ACT-443204,2026-07-20,C-7567,brujula,P-8254,,note,Renewal follow-up next week.
+ACT-173218,2026-07-23,C-9739,brujula,P-2437,,note,Renewal follow-up next week.
+ACT-685850,2026-07-23,C-4909,brujula,P-6412,,email,Sent renewal options.
+ACT-731587,2026-07-29,C-1502,aurora,6508,,note,Renewal follow-up next week.
+ACT-375997,2026-08-01,C-4816,aurora,5209,,email,Sent renewal options.
+ACT-536475,2026-08-01,C-9451,brujula,P-4948,,call,Confirmed document delivery.
+ACT-545949,2026-08-04,C-6450,brujula,P-3347,,call,Discussed renewal dates.
+ACT-101729,2026-08-08,C-9427,aurora,123,,note,Asked for a shorter subject line.
+ACT-129738,2026-08-10,C-1502,brujula,P-2780,,note,Address confirmed; documents still pending.
+ACT-283047,2026-08-12,C-6450,brujula,P-3347,,note,Address confirmed; documents still pending.
+ACT-378604,2026-08-20,C-7782,brujula,P-3879,,email,Sent renewal options.
+ACT-739188,2026-08-21,C-6450,aurora,847,,email,Sent policy schedule.
+ACT-301748,2026-08-22,C-7567,brujula,P-8254,,call,Discussed renewal dates.
+ACT-720532,2026-08-25,C-8759,aurora,7388,,call,Discussed renewal dates.
+ACT-354269,2026-09-07,C-9739,brujula,P-2437,,note,Address confirmed; documents still pending.
+ACT-472235,2026-09-07,C-9427,aurora,123,,call,Requested updated coverage details.
+ACT-954551,2026-09-08,C-9739,brujula,P-2437,,call,Requested updated coverage details.
+ACT-182540,2026-09-15,C-1502,aurora,6508,,call,Requested updated coverage details.
+ACT-361910,2026-09-18,C-9739,brujula,P-2437,,call,Requested updated coverage details.
+ACT-654828,2026-09-22,C-4816,brujula,P-7517,,note,Renewal follow-up next week.
+ACT-934801,2026-09-26,C-7567,brujula,P-8254,,note,Renewal follow-up next week.
+ACT-300228,2026-09-30,C-1502,aurora,6508,,call,Confirmed document delivery.
+ACT-567935,2026-09-30,C-6450,brujula,P-3347,,call,Discussed renewal dates.
+ACT-806318,2026-10-10,C-9759,aurora,5209,,email,Client asked about changing cover.
+ACT-793446,2026-10-12,C-4816,aurora,5209,,email,Client asked about changing cover.
+ACT-370880,2026-10-16,C-9451,brujula,P-4948,,email,Sent policy schedule.
+ACT-838087,2026-10-21,C-7567,brujula,P-8254,,email,Sent policy schedule.
+ACT-226913,2026-10-22,C-6450,aurora,847,,note,Asked for a shorter subject line.
+ACT-505671,2026-10-28,C-6450,aurora,847,,email,Sent renewal options.
+ACT-601328,2026-10-28,C-6747,brujula,P-7140,,call,Requested updated coverage details.
+PAY-781224,2026-10-29,C-7567,brujula,P-8254,RC-175993-02,payment_claim,Client reports a transfer; bank proof is pending.
+PAY-332601,2026-11-01,C-9427,aurora,123,87793902,payment_claim,Account holder says the installment was paid by transfer.

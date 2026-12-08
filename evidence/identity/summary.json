@@ -1,0 +1,548 @@
+{
+  "baseline": {
+    "2026-11-02": {
+      "cobro_customers": 57,
+      "cross_broker_groups": 7,
+      "eval_original": {
+        "correct": 45,
+        "false_merge": 0,
+        "false_split": 2,
+        "missing": 3,
+        "total": 50
+      },
+      "lake_customers": 64,
+      "largest_group": 11,
+      "reminders_alder": 13,
+      "reminders_birch": 13
+    },
+    "2026-11-09": {
+      "cobro_customers": 58,
+      "cross_broker_groups": 7,
+      "eval_original": {
+        "correct": 48,
+        "false_merge": 0,
+        "false_split": 2,
+        "missing": 0,
+        "total": 50
+      },
+      "lake_customers": 65,
+      "largest_group": 11,
+      "reminders_alder": 14,
+      "reminders_birch": 16
+    }
+  },
+  "idempotency_key": "56be314b816ce693e2acc95c004035994464120a7dd022e14d2fce4d35a18a93",
+  "script": "replay_identity/1",
+  "versions": {
+    "v1": {
+      "2026-11-02": {
+        "cobro_customers": 57,
+        "cross_broker_groups": 7,
+        "drafts": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 25,
+          "orphan": 0,
+          "redirected": 0,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 11,
+            "false_merge": 21,
+            "false_split": 12,
+            "missing": 0,
+            "total": 44
+          },
+          "original": {
+            "correct": 45,
+            "false_merge": 0,
+            "false_split": 2,
+            "missing": 3,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 43,
+            "false_merge": 2,
+            "false_split": 2,
+            "missing": 3,
+            "total": 50
+          }
+        },
+        "households": null,
+        "keys_with_changed_id": null,
+        "lake_customers": 57,
+        "largest_group": 11,
+        "members_with_changed_id": null,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 0,
+          "total": 4
+        },
+        "outcome": {
+          "ambiguous": 9,
+          "resolved": 137
+        },
+        "outcomes": {
+          "automatic": 146,
+          "categories": {
+            "auto:name_matches_tax_group": 9,
+            "auto:name_only": 8,
+            "auto:tax_ok": 129
+          },
+          "inferred_tax_id": 0,
+          "quality_flags": {},
+          "review": 0,
+          "split_with_quality_flag": 0,
+          "total": 146,
+          "unresolved": 0
+        },
+        "parity_with_baseline": true,
+        "quality_flags": {},
+        "records_without_birth_date": null,
+        "reminders_alder": 13,
+        "reminders_birch": 13,
+        "reminders_impact": {
+          "alder": {
+            "allowed": 13,
+            "dnc_blocked": 0,
+            "eligible": 13,
+            "paused": 0,
+            "recipient_changed": 0,
+            "review": 0,
+            "sendable": 13
+          },
+          "birch": {
+            "allowed": 13,
+            "dnc_blocked": 1,
+            "eligible": 13,
+            "paused": 0,
+            "recipient_changed": 0,
+            "review": 0,
+            "sendable": 12
+          }
+        },
+        "review_queue": 0,
+        "rule_version": "customer.key@v1#b7bfe05e",
+        "same_name_households": null,
+        "stamps_agree": true,
+        "waterfall": null
+      },
+      "2026-11-09": {
+        "cobro_customers": 58,
+        "cross_broker_groups": 7,
+        "drafts": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 24,
+          "orphan": 1,
+          "redirected": 2,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 11,
+            "false_merge": 21,
+            "false_split": 12,
+            "missing": 0,
+            "total": 44
+          },
+          "original": {
+            "correct": 48,
+            "false_merge": 0,
+            "false_split": 2,
+            "missing": 0,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 46,
+            "false_merge": 2,
+            "false_split": 2,
+            "missing": 0,
+            "total": 50
+          }
+        },
+        "households": null,
+        "keys_with_changed_id": 3,
+        "lake_customers": 58,
+        "largest_group": 11,
+        "members_with_changed_id": 6,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 3,
+          "orphan": 2,
+          "redirected": 1,
+          "total": 5
+        },
+        "outcome": {
+          "ambiguous": 10,
+          "resolved": 136
+        },
+        "outcomes": {
+          "automatic": 146,
+          "categories": {
+            "auto:name_matches_tax_group": 10,
+            "auto:name_only": 8,
+            "auto:tax_ok": 128
+          },
+          "inferred_tax_id": 0,
+          "quality_flags": {},
+          "review": 0,
+          "split_with_quality_flag": 0,
+          "total": 146,
+          "unresolved": 0
+        },
+        "parity_with_baseline": true,
+        "quality_flags": {},
+        "records_without_birth_date": null,
+        "reminders_alder": 14,
+        "reminders_birch": 16,
+        "reminders_impact": {
+          "alder": {
+            "allowed": 14,
+            "dnc_blocked": 1,
+            "eligible": 14,
+            "paused": 0,
+            "recipient_changed": 0,
+            "review": 0,
+            "sendable": 13
+          },
+          "birch": {
+            "allowed": 16,
+            "dnc_blocked": 2,
+            "eligible": 16,
+            "paused": 0,
+            "recipient_changed": 0,
+            "review": 0,
+            "sendable": 14
+          }
+        },
+        "review_queue": 0,
+        "rule_version": "customer.key@v1#b7bfe05e",
+        "same_name_households": null,
+        "stamps_agree": true,
+        "waterfall": null
+      }
+    },
+    "v2": {
+      "2026-11-02": {
+        "cobro_customers": 58,
+        "cross_broker_groups": 0,
+        "drafts": {
+          "alerted": 9,
+          "mislinked": 0,
+          "ok": 16,
+          "orphan": 0,
+          "redirected": 16,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 43,
+            "false_merge": 0,
+            "false_split": 1,
+            "missing": 0,
+            "total": 44
+          },
+          "original": {
+            "correct": 41,
+            "false_merge": 0,
+            "false_split": 6,
+            "missing": 3,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 43,
+            "false_merge": 0,
+            "false_split": 4,
+            "missing": 3,
+            "total": 50
+          }
+        },
+        "households": 10,
+        "keys_with_changed_id": null,
+        "lake_customers": 58,
+        "largest_group": 5,
+        "members_with_changed_id": null,
+        "name_only_groups": 1,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 4,
+          "total": 4
+        },
+        "outcome": {
+          "resolved": 140,
+          "unresolved": 6
+        },
+        "outcomes": {
+          "automatic": 140,
+          "categories": {
+            "auto:name_address_match": 2,
+            "auto:name_birth_date": 7,
+            "auto:name_birth_matches_documented_record": 20,
+            "auto:tax_id_fit": 94,
+            "auto:tax_id_initials_fit_no_date": 14,
+            "auto:tax_id_reassigned_by_fit": 3,
+            "unresolved": 6
+          },
+          "inferred_tax_id": 25,
+          "quality_flags": {
+            "tax_id_not_owned": 3,
+            "tax_id_reassigned": 3
+          },
+          "review": 0,
+          "split_with_quality_flag": 0,
+          "total": 146,
+          "unresolved": 6
+        },
+        "parity_with_baseline": null,
+        "quality_flags": {
+          "tax_id_not_owned": 3,
+          "tax_id_reassigned": 3
+        },
+        "records_without_birth_date": 22,
+        "reminders_alder": 13,
+        "reminders_birch": 11,
+        "reminders_impact": {
+          "alder": {
+            "allowed": 13,
+            "dnc_blocked": 0,
+            "eligible": 13,
+            "paused": 0,
+            "recipient_changed": 5,
+            "review": 0,
+            "sendable": 13
+          },
+          "birch": {
+            "allowed": 11,
+            "dnc_blocked": 3,
+            "eligible": 11,
+            "paused": 0,
+            "recipient_changed": 4,
+            "review": 0,
+            "sendable": 8
+          }
+        },
+        "review_queue": 0,
+        "rule_version": "customer.key@v2#28d8795b",
+        "same_name_households": 5,
+        "stamps_agree": true,
+        "waterfall": [
+          {
+            "affected_without_birth_date": 0,
+            "customers": 57,
+            "delta": null,
+            "label": "baseline DN-7 (= v1)",
+            "members_affected": 0,
+            "step": "baseline"
+          },
+          {
+            "affected_without_birth_date": 6,
+            "customers": 64,
+            "delta": 7,
+            "label": "escopo por corretora",
+            "members_affected": 37,
+            "step": "broker_scope"
+          },
+          {
+            "affected_without_birth_date": 0,
+            "customers": 68,
+            "delta": 4,
+            "label": "documento valido (placeholder/digito errado = sem documento)",
+            "members_affected": 12,
+            "step": "valid_tax_id"
+          },
+          {
+            "affected_without_birth_date": 6,
+            "customers": 73,
+            "delta": 5,
+            "label": "fallback por nome exige data de nascimento",
+            "members_affected": 8,
+            "step": "name_birth_date"
+          },
+          {
+            "affected_without_birth_date": 8,
+            "customers": 60,
+            "delta": -13,
+            "label": "conferencia documento x nome/data (13.3)",
+            "members_affected": 72,
+            "step": "tax_id_fit"
+          },
+          {
+            "affected_without_birth_date": 2,
+            "customers": 58,
+            "delta": -2,
+            "label": "+ nome+endereço (13.5)",
+            "members_affected": 6,
+            "step": "name_address"
+          }
+        ]
+      },
+      "2026-11-09": {
+        "cobro_customers": 58,
+        "cross_broker_groups": 0,
+        "drafts": {
+          "alerted": 10,
+          "mislinked": 0,
+          "ok": 15,
+          "orphan": 0,
+          "redirected": 15,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 43,
+            "false_merge": 0,
+            "false_split": 1,
+            "missing": 0,
+            "total": 44
+          },
+          "original": {
+            "correct": 44,
+            "false_merge": 0,
+            "false_split": 6,
+            "missing": 0,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 46,
+            "false_merge": 0,
+            "false_split": 4,
+            "missing": 0,
+            "total": 50
+          }
+        },
+        "households": 9,
+        "keys_with_changed_id": 0,
+        "lake_customers": 58,
+        "largest_group": 5,
+        "members_with_changed_id": 1,
+        "name_only_groups": 1,
+        "notes": {
+          "alerted": 1,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 4,
+          "total": 5
+        },
+        "outcome": {
+          "resolved": 140,
+          "unresolved": 6
+        },
+        "outcomes": {
+          "automatic": 140,
+          "categories": {
+            "auto:name_address_match": 2,
+            "auto:name_birth_date": 6,
+            "auto:name_birth_matches_documented_record": 21,
+            "auto:tax_id_fit": 94,
+            "auto:tax_id_initials_fit_no_date": 14,
+            "auto:tax_id_reassigned_by_fit": 3,
+            "unresolved": 6
+          },
+          "inferred_tax_id": 26,
+          "quality_flags": {
+            "tax_id_not_owned": 3,
+            "tax_id_reassigned": 3
+          },
+          "review": 0,
+          "split_with_quality_flag": 0,
+          "total": 146,
+          "unresolved": 6
+        },
+        "parity_with_baseline": null,
+        "quality_flags": {
+          "tax_id_not_owned": 3,
+          "tax_id_reassigned": 3
+        },
+        "records_without_birth_date": 22,
+        "reminders_alder": 14,
+        "reminders_birch": 15,
+        "reminders_impact": {
+          "alder": {
+            "allowed": 14,
+            "dnc_blocked": 2,
+            "eligible": 14,
+            "paused": 0,
+            "recipient_changed": 4,
+            "review": 0,
+            "sendable": 12
+          },
+          "birch": {
+            "allowed": 15,
+            "dnc_blocked": 5,
+            "eligible": 15,
+            "paused": 0,
+            "recipient_changed": 5,
+            "review": 0,
+            "sendable": 10
+          }
+        },
+        "review_queue": 0,
+        "rule_version": "customer.key@v2#28d8795b",
+        "same_name_households": 5,
+        "stamps_agree": true,
+        "waterfall": [
+          {
+            "affected_without_birth_date": 0,
+            "customers": 58,
+            "delta": null,
+            "label": "baseline DN-7 (= v1)",
+            "members_affected": 0,
+            "step": "baseline"
+          },
+          {
+            "affected_without_birth_date": 6,
+            "customers": 65,
+            "delta": 7,
+            "label": "escopo por corretora",
+            "members_affected": 37,
+            "step": "broker_scope"
+          },
+          {
+            "affected_without_birth_date": 0,
+            "customers": 69,
+            "delta": 4,
+            "label": "documento valido (placeholder/digito errado = sem documento)",
+            "members_affected": 12,
+            "step": "valid_tax_id"
+          },
+          {
+            "affected_without_birth_date": 6,
+            "customers": 74,
+            "delta": 5,
+            "label": "fallback por nome exige data de nascimento",
+            "members_affected": 8,
+            "step": "name_birth_date"
+          },
+          {
+            "affected_without_birth_date": 8,
+            "customers": 60,
+            "delta": -14,
+            "label": "conferencia documento x nome/data (13.3)",
+            "members_affected": 75,
+            "step": "tax_id_fit"
+          },
+          {
+            "affected_without_birth_date": 2,
+            "customers": 58,
+            "delta": -2,
+            "label": "+ nome+endereço (13.5)",
+            "members_affected": 6,
+            "step": "name_address"
+          }
+        ]
+      }
+    }
+  }
+}

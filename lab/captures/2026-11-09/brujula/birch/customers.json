@@ -1,0 +1,207 @@
+{
+  "broker": "birch",
+  "carrier": "brujula",
+  "records": [
+    {
+      "address": "Calle del Olmo 608, Barrio Las Brisas",
+      "birth_date": null,
+      "customer_reference": "BI-17679",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Rodrigo Ferreira",
+      "phone": "+9997634192058",
+      "tax_id": null
+    },
+    {
+      "address": "Calle del Olmo 135, Barrio Las Brisas",
+      "birth_date": null,
+      "customer_reference": "BI-18195",
+      "email": "clara.aguilar@oficina.example",
+      "kind": "person",
+      "name": "Clara Aguilar Molina",
+      "phone": "+9996192317041",
+      "tax_id": "CP801012G"
+    },
+    {
+      "address": "Rua das Amendoeiras 563, Vila do Porto",
+      "birth_date": "1983-07-19",
+      "customer_reference": "BI-18868",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "R. Moreira Lopes",
+      "phone": "+9997634192058",
+      "tax_id": "MA830719L"
+    },
+    {
+      "address": "Calle del Olmo 266, Bairro Santa Lume",
+      "birth_date": null,
+      "customer_reference": "BI-25390",
+      "email": "vieira.eduardo@buzon.example",
+      "kind": "person",
+      "name": "Eduardo Matos Vieira",
+      "phone": "+9997473247252",
+      "tax_id": "MV880820C"
+    },
+    {
+      "address": "Calle La Huerta 342, Barrio Las Brisas",
+      "birth_date": "1991-06-22",
+      "customer_reference": "BI-29465",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Paola Suárez León",
+      "phone": "+9997634192058",
+      "tax_id": "XX000000L"
+    },
+    {
+      "address": "Rua do Farol 573, Bairro Santa Lume",
+      "birth_date": "1972-03-28",
+      "customer_reference": "BI-34719",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Diego Núñez Soto",
+      "phone": "+9996125312702",
+      "tax_id": "NS720328M"
+    },
+    {
+      "address": "Rua do Farol 779, Barrio Las Brisas",
+      "birth_date": "1977-01-31",
+      "customer_reference": "BI-35691",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Sergio Luna Ortega",
+      "phone": "+9997634192058",
+      "tax_id": "LO770131J"
+    },
+    {
+      "address": "Calle del Olmo 273, Vila do Porto",
+      "birth_date": "1978-06-24",
+      "customer_reference": "BI-41846",
+      "email": "lima.joao@oficina.example",
+      "kind": "person",
+      "name": "João Pedro da Costa Lima",
+      "phone": "+9998960816352",
+      "tax_id": null
+    },
+    {
+      "address": "Rua das Amendoeiras 563, Vila do Porto",
+      "birth_date": "2007-05-24",
+      "customer_reference": "BI-52026",
+      "email": "rlopes41@buzon.example",
+      "kind": "company",
+      "name": "Oficina Horizonte Serviços",
+      "phone": "+9991793964442",
+      "tax_id": "OF070524G"
+    },
+    {
+      "address": "Camino del Estero 21, Barrio del Parque",
+      "birth_date": "1990-04-17",
+      "customer_reference": "BI-55916",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Natalia Romero Salcedo",
+      "phone": "+9997634192058",
+      "tax_id": "RS900417N"
+    },
+    {
+      "address": "Rua das Amendoeiras 396, Barrio del Parque",
+      "birth_date": "1980-10-12",
+      "customer_reference": "BI-57822",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "D. Cabrera Paz",
+      "phone": "+9997634192058",
+      "tax_id": "CP801012G"
+    },
+    {
+      "address": "Rua das Amendoeiras 540, Vila do Porto",
+      "birth_date": "1986-12-02",
+      "customer_reference": "BI-63058",
+      "email": "rafael.alves@buzon.example",
+      "kind": "person",
+      "name": "Rafael dos Santos Alves",
+      "phone": "+9993046415077",
+      "tax_id": "SA8612029"
+    },
+    {
+      "address": "Rua do Farol 308, Barrio del Parque",
+      "birth_date": "1984-12-07",
+      "customer_reference": "BI-71914",
+      "email": "mariana.tc@oficina.example",
+      "kind": "person",
+      "name": "Mariana Teixeira Cruz",
+      "phone": "+9999374330524",
+      "tax_id": null
+    },
+    {
+      "address": "Calle La Huerta 311, Vila do Porto",
+      "birth_date": "1984-03-17",
+      "customer_reference": "BI-74957",
+      "email": "mortega34@correo.example",
+      "kind": "person",
+      "name": "M. de la Cruz Ortega",
+      "phone": "+9994436877032",
+      "tax_id": null
+    },
+    {
+      "address": "Rua das Amendoeiras 619, Barrio Las Brisas",
+      "birth_date": "1957-08-16",
+      "customer_reference": "BI-77546",
+      "email": "ana.ribeiro@buzon.example",
+      "kind": "person",
+      "name": "Ana Paula Ribeiro Silva",
+      "phone": "+9997945498625",
+      "tax_id": "RS570816F"
+    },
+    {
+      "address": "Camino del Estero 305, Vila do Porto",
+      "birth_date": "1983-07-19",
+      "customer_reference": "BI-77748",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Luis Herrera Campos",
+      "phone": "+9997634192058",
+      "tax_id": "HC830719C"
+    },
+    {
+      "address": "Rua das Amendoeiras 108, Barrio Las Brisas",
+      "birth_date": "1987-02-23",
+      "customer_reference": "BI-78185",
+      "email": "santos.isabel@correo.example",
+      "kind": "person",
+      "name": "Isabel Vega Santos",
+      "phone": "+9993553298959",
+      "tax_id": null
+    },
+    {
+      "address": "Calle del Olmo 725, Vila do Porto",
+      "birth_date": "2001-11-12",
+      "customer_reference": "BI-82499",
+      "email": "clara.distribuidora@correo.example",
+      "kind": "company",
+      "name": "Distribuidora Pedra Clara",
+      "phone": "+9992031255696",
+      "tax_id": "DI011112V"
+    },
+    {
+      "address": "Camino del Estero 735, Vila do Porto",
+      "birth_date": "1990-09-08",
+      "customer_reference": "BI-89550",
+      "email": "luci.fdez@buzon.example",
+      "kind": "person",
+      "name": "Lucía Fernández Rojas",
+      "phone": "+9998247660949",
+      "tax_id": "FR900908Y"
+    },
+    {
+      "address": "Calle del Olmo 684, Barrio Las Brisas",
+      "birth_date": "1987-02-23",
+      "customer_reference": "BI-97995",
+      "email": "office@birch.example",
+      "kind": "person",
+      "name": "Felipe Rocha Nunes",
+      "phone": "+9997634192058",
+      "tax_id": "RN8702235"
+    }
+  ],
+  "source_as_of": "2026-11-02"
+}

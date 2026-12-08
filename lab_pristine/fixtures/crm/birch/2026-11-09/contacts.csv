@@ -1,0 +1,27 @@
+contact_id,full_name,tax_id,birth_date,email,phone,company_name,type,do_not_contact,updated_at
+C-1096,"RIBEIRO SILVA, Ana Paula",RS890227T,16/08/1957,anapaula.rs.45@correo.example,+9997945498625,,person,N,2026-04-28
+C-1181,"DOS SANTOS ALVES, Rafael",SA8612029,,rafa.alves@correo.example,+9993046415077,,person,,2026-09-11
+C-1773,"CABRERA PAZ, Daniel",CP801012G,12/10/1980,paz.daniel.7@caixa.example,+9996681068567,,person,N,2026-11-05
+C-1976,"ROCHA NUNES, Felipe",RN8702235,23/02/1987,felipe.rn.2@buzon.example,+9997994555201,,person,N,2026-11-05
+C-2036,Costura Boa Linha,CO1308069,06/08/2013,linha.costura@buzon.example,+9998782945823,Costura Boa Linha,company,N,2026-08-11
+C-2840,"BARBOSA DIAS, Henrique",BD910622I,22/06/1991,dias.henrique@caixa.example,+9994902686938,,person,N,2026-04-14
+C-3154,"LUNA ORTEGA, Sergio",LO770131J,,ortega.sergio@caixa.example,+9997123319994,,person,Y,2026-06-28
+C-3231,"FERNÁNDEZ ROJAS, Lucía",FR900908Y,,luci.fdez@buzon.example,+9998247660949,,person,,2026-05-07
+C-3264,"TEIXEIRA CRUZ, Mariana",TC841207W,07/12/1984,mariana.cruz@oficina.example,+9999374330524,,person,N,2026-09-11
+C-3443,"DOS SANTOS ALVES, Rafael",SA8612029,,rafa.alves@caixa.example,+9999252901816,,person,Y,2026-11-08
+C-3839,"VEGA SANTOS, Isabel",VS8702239,23/02/1987,isabel.vega@correo.example,+9993566586063,,person,N,2026-11-08
+C-3844,"RIBEIRO SILVA, Ana Paula",RS570816F,,ana.ribeiro@caixa.example,+9997945498625,,person,,2026-09-22
+C-4123,Luis Herrera Campos,,19/07/1983,luis.campos.3@correo.example,+9993849507241,,person,N,2026-11-09
+C-4196,"SUÁREZ LEÓN, Paola",SL910622J,22/06/1991,paola.leon@buzon.example,+9999818284797,,person,N,2026-05-08
+C-4830,Oficina Horizonte Serviços,OF070524G,24/05/2007,oservicos91@oficina.example,+9999213351922,Oficina Horizonte Serviços,company,N,2026-04-19
+C-5370,"MENDOZA SOLÍS, Teresa",,05/09/1979,solis.teresa@buzon.example,+9999388982732,,person,N,2026-05-02
+C-6031,"MATOS VIEIRA, Eduardo",MV880820C,20/08/1988,eduardo.vieira@caixa.example,+9997473247252,,person,N,2026-09-03
+C-6370,"MOREIRA LOPES, Renata",ML830719L,19/07/1983,rlopes41@buzon.example,+9991793964442,,person,N,2026-11-05
+C-6974,"DA COSTA LIMA, João Pedro",CL780624F,24/06/1978,joaopedro@oficina.example,+9998960816352,,person,N,2026-06-27
+C-7151,Natalia Romero Salcedo,RS900417N,17/04/1990,nati.romero@correo.example,+9998617903506,,person,N,2026-05-30
+C-7181,"DE LA CRUZ ORTEGA, Marina",CO840317D,17/03/1984,mortega82.6@correo.example,+9994436877032,,person,N,2026-11-05
+C-7725,"VEGA SANTOS, Isabel",VS8702239,23/02/1987,isabel.vega.3@caixa.example,+9993553298959,,person,N,2026-11-05
+C-8152,"AGUILAR MOLINA, Clara",AM860504Q,04/05/1986,clara.aguilar@oficina.example,+9996192317041,,person,N,2026-06-27
+C-8414,"FERREIRA, Rodrigo",,,office@birch.example,+9997634192058,,person,,2026-05-07
+C-9674,"LUNA ORTEGA, Sergio",LO770131J,,sergio.luna@correo.example,+9991049030667,,person,N,2026-11-08
+C-9908,Distribuidora Pedra Clara,DI011112V,12/11/2001,distribuidora.clara@caixa.example,+9992031255696,Distribuidora Pedra Clara,company,N,2026-07-15

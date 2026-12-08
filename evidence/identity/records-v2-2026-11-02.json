@@ -1,0 +1,1303 @@
+[
+  {
+    "customer_id": "cust-38a4b9d63d68",
+    "key": "alder|tax:VM8804126",
+    "member": "aurora/alder/CLI-117644",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-bcf3896ad199",
+    "key": "alder|tax:AL921105S",
+    "member": "aurora/alder/CLI-147603",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1c28ade938c3",
+    "key": "alder|tax:AR800406U",
+    "member": "aurora/alder/CLI-150790",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e6894b685d2f",
+    "key": "alder|tax:NG850519U",
+    "member": "aurora/alder/CLI-226122",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff01e7e502b0",
+    "key": "alder|tax:TA040217U",
+    "member": "aurora/alder/CLI-280312",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-04a7ca43bb22",
+    "key": "alder|tax:MT600126Q",
+    "member": "aurora/alder/CLI-324848",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-b3fd916b813d",
+    "key": "alder|tax:TR990709S",
+    "member": "aurora/alder/CLI-340829",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5ea96f07d47d",
+    "key": "alder|tax:PD880412O",
+    "member": "aurora/alder/CLI-405838",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff462c5a0be4",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-3007",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "PS890714M"
+    },
+    "key": "alder|tax:PS890714M",
+    "member": "aurora/alder/CLI-561732",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-0573ceb3d4cd",
+    "key": "alder|tax:SR921105M",
+    "member": "aurora/alder/CLI-620288",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-be374d7e8321",
+    "key": "alder|tax:DF811123W",
+    "member": "aurora/alder/CLI-652492",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ad6e4ba43d61",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-1774",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "OX7602215"
+    },
+    "key": "alder|tax:OX7602215",
+    "member": "aurora/alder/CLI-675726",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-f0c41c3b2a01",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-5811",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "MR890714N"
+    },
+    "key": "alder|tax:MR890714N",
+    "member": "aurora/alder/CLI-690108",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-61d768216eab",
+    "key": "alder|tax:SX740613A",
+    "member": "aurora/alder/CLI-738450",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-518a24160b9f",
+    "key": "alder|tax:DF940302G",
+    "member": "aurora/alder/CLI-743560",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0ea73c42bb46",
+    "key": "alder|tax:CL780624F",
+    "member": "aurora/alder/CLI-763599",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-b563dc16856e",
+    "key": "alder|tax:VI160115F",
+    "member": "aurora/alder/CLI-870561",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-65bf7e0ac25e",
+    "key": "alder|solo:aurora/CLI-917602",
+    "member": "aurora/alder/CLI-917602",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-5e5cb103f9b5",
+    "key": "alder|tax:FR900908Y",
+    "member": "aurora/alder/CLI-926906",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-82aec671820c",
+    "inferred_tax_id": {
+      "from_member": "brujula/alder/AL-69410",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "RP871218X"
+    },
+    "key": "alder|tax:RP871218X",
+    "member": "aurora/alder/CLI-927716",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-6e7931705a2c",
+    "key": "alder|tax:MT9110036",
+    "member": "aurora/alder/CLI-964112",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-eff704400f89",
+    "key": "alder|tax:SA8612029",
+    "member": "aurora/alder/CLI-993752",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0658d31a117c",
+    "key": "alder|tax:CO840317D",
+    "member": "aurora/alder/CLI-996833",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e90d8d8b2946",
+    "key": "birch|tax:SA8612029",
+    "member": "aurora/birch/CLI-114254",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-39f7a8208868",
+    "key": "birch|name:mendoza solis teresa|1979-09-05",
+    "member": "aurora/birch/CLI-168006",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-a0444cfdcb78",
+    "key": "birch|tax:RS890227T",
+    "member": "aurora/birch/CLI-169304",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1c26efa7aae1",
+    "key": "birch|tax:CP801012G",
+    "member": "aurora/birch/CLI-208968",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-509fef9a74bc",
+    "key": "birch|tax:CO840317D",
+    "member": "aurora/birch/CLI-212973",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6f6a010189ad",
+    "key": "birch|tax:RS900417N",
+    "member": "aurora/birch/CLI-231993",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ea1338eaa002",
+    "key": "birch|tax:RS570816F",
+    "member": "aurora/birch/CLI-297293",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-aa1d8386df72",
+    "inferred_tax_id": {
+      "from_member": "crm/birch/C-2840",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "BD910622I"
+    },
+    "key": "birch|tax:BD910622I",
+    "member": "aurora/birch/CLI-297365",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-6b4cfddecaa3",
+    "key": "birch|tax:HC830719C",
+    "member": "aurora/birch/CLI-305491",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-c5036564cd30",
+    "inferred_tax_id": {
+      "from_member": "crm/birch/C-4196",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "SL910622J"
+    },
+    "key": "birch|tax:SL910622J",
+    "member": "aurora/birch/CLI-385437",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-0cc1ca8c23ee",
+    "key": "birch|tax:DI011112V",
+    "member": "aurora/birch/CLI-410471",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-3a81d46c9b85",
+    "key": "birch|tax:MV880820C",
+    "member": "aurora/birch/CLI-479073",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-f27e8612ec29",
+    "key": "birch|tax:CO1308069",
+    "member": "aurora/birch/CLI-558119",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4a959fd5af88",
+    "key": "birch|tax:FR900908Y",
+    "member": "aurora/birch/CLI-572763",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4cfe35727e34",
+    "key": "birch|tax:TC841207W",
+    "member": "aurora/birch/CLI-619556",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-a4ebfa9148ad",
+    "key": "birch|tax:AM860504Q",
+    "member": "aurora/birch/CLI-632100",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-898f41e79508",
+    "key": "birch|tax:ML830719L",
+    "member": "aurora/birch/CLI-637057",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6416053c9597",
+    "inferred_tax_id": {
+      "from_member": "brujula/birch/BI-35691",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "LO770131J"
+    },
+    "key": "birch|tax:LO770131J",
+    "member": "aurora/birch/CLI-692775",
+    "quality_flag": "tax_id_not_owned",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-227dc3c4530e",
+    "key": "birch|solo:aurora/CLI-702899",
+    "member": "aurora/birch/CLI-702899",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-d865c84357dd",
+    "key": "birch|tax:VS8702239",
+    "member": "aurora/birch/CLI-743895",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ba5cd9600026",
+    "key": "birch|tax:NS720328M",
+    "member": "aurora/birch/CLI-754718",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5d750a57dc1c",
+    "key": "birch|tax:OF070524G",
+    "member": "aurora/birch/CLI-820206",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-80e62256b8e4",
+    "key": "birch|tax:CL780624F",
+    "member": "aurora/birch/CLI-844741",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1145d0e8ed7b",
+    "key": "birch|tax:RN8702235",
+    "member": "aurora/birch/CLI-974557",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ad6e4ba43d61",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-1774",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "OX7602215"
+    },
+    "key": "alder|tax:OX7602215",
+    "member": "brujula/alder/AL-10145",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-be374d7e8321",
+    "key": "alder|tax:DF811123W",
+    "member": "brujula/alder/AL-17958",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-20576dd63fbc",
+    "key": "alder|tax:FV820830O",
+    "member": "brujula/alder/AL-21609",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff01e7e502b0",
+    "key": "alder|tax:TA040217U",
+    "member": "brujula/alder/AL-26021",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e6894b685d2f",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-226122",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "NG850519U",
+      "via": "name_address_match"
+    },
+    "key": "alder|tax:NG850519U",
+    "member": "brujula/alder/AL-30461",
+    "quality_flag": "tax_id_not_owned",
+    "reason": "name_address_match",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-eff704400f89",
+    "key": "alder|tax:SA8612029",
+    "member": "brujula/alder/AL-30604",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6ad1753eeb71",
+    "key": "alder|name:i molina vargas|1988-04-12",
+    "member": "brujula/alder/AL-39174",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "bad_check"
+  },
+  {
+    "customer_id": "cust-5e5cb103f9b5",
+    "key": "alder|tax:FR900908Y",
+    "member": "brujula/alder/AL-40613",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff462c5a0be4",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-3007",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "PS890714M"
+    },
+    "key": "alder|tax:PS890714M",
+    "member": "brujula/alder/AL-41588",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-0ea73c42bb46",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-763599",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "CL780624F"
+    },
+    "key": "alder|tax:CL780624F",
+    "member": "brujula/alder/AL-44482",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-b563dc16856e",
+    "key": "alder|tax:VI160115F",
+    "member": "brujula/alder/AL-45377",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-bcf3896ad199",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-147603",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "AL921105S"
+    },
+    "key": "alder|tax:AL921105S",
+    "member": "brujula/alder/AL-46328",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-61d768216eab",
+    "key": "alder|tax:SX740613A",
+    "member": "brujula/alder/AL-48662",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1c28ade938c3",
+    "key": "alder|tax:AR800406U",
+    "member": "brujula/alder/AL-50336",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-04a7ca43bb22",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-324848",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "MT600126Q"
+    },
+    "key": "alder|tax:MT600126Q",
+    "member": "brujula/alder/AL-50939",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-518a24160b9f",
+    "key": "alder|tax:DF940302G",
+    "member": "brujula/alder/AL-51051",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5ea96f07d47d",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-405838",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "PD880412O"
+    },
+    "key": "alder|tax:PD880412O",
+    "member": "brujula/alder/AL-54130",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "bad_check"
+  },
+  {
+    "customer_id": "cust-6e7931705a2c",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-964112",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "MT9110036"
+    },
+    "key": "alder|tax:MT9110036",
+    "member": "brujula/alder/AL-64524",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-9cb9f5a6c575",
+    "key": "alder|tax:PA1109212",
+    "member": "brujula/alder/AL-64704",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0573ceb3d4cd",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-620288",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "SR921105M"
+    },
+    "key": "alder|tax:SR921105M",
+    "member": "brujula/alder/AL-65851",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "bad_check"
+  },
+  {
+    "customer_id": "cust-82aec671820c",
+    "key": "alder|tax:RP871218X",
+    "member": "brujula/alder/AL-69410",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-f0c41c3b2a01",
+    "inferred_tax_id": {
+      "from_member": "crm/alder/C-5811",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "MR890714N"
+    },
+    "key": "alder|tax:MR890714N",
+    "member": "brujula/alder/AL-74586",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-b3fd916b813d",
+    "key": "alder|tax:TR990709S",
+    "member": "brujula/alder/AL-89354",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6d3444b76ad9",
+    "key": "alder|solo:brujula/AL-93262",
+    "member": "brujula/alder/AL-93262",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-6cc9b9ae4b11",
+    "key": "alder|name:cruz de la m ortega|1984-03-17",
+    "member": "brujula/alder/AL-95553",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-57763ec64231",
+    "key": "birch|solo:brujula/BI-17679",
+    "member": "brujula/birch/BI-17679",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-a4ebfa9148ad",
+    "inferred_tax_id": {
+      "from_member": "aurora/birch/CLI-632100",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "AM860504Q",
+      "via": "name_address_match"
+    },
+    "key": "birch|tax:AM860504Q",
+    "member": "brujula/birch/BI-18195",
+    "quality_flag": "tax_id_not_owned",
+    "reason": "name_address_match",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-b582031dc093",
+    "key": "birch|name:lopes moreira r|1983-07-19",
+    "member": "brujula/birch/BI-18868",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "bad_check"
+  },
+  {
+    "customer_id": "cust-3a81d46c9b85",
+    "key": "birch|tax:MV880820C",
+    "member": "brujula/birch/BI-25390",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-c5036564cd30",
+    "inferred_tax_id": {
+      "from_member": "crm/birch/C-4196",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "SL910622J"
+    },
+    "key": "birch|tax:SL910622J",
+    "member": "brujula/birch/BI-29465",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-ba5cd9600026",
+    "key": "birch|tax:NS720328M",
+    "member": "brujula/birch/BI-34719",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6416053c9597",
+    "key": "birch|tax:LO770131J",
+    "member": "brujula/birch/BI-35691",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-80e62256b8e4",
+    "inferred_tax_id": {
+      "from_member": "aurora/birch/CLI-844741",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "CL780624F"
+    },
+    "key": "birch|tax:CL780624F",
+    "member": "brujula/birch/BI-41846",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-5d750a57dc1c",
+    "key": "birch|tax:OF070524G",
+    "member": "brujula/birch/BI-52026",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6f6a010189ad",
+    "key": "birch|tax:RS900417N",
+    "member": "brujula/birch/BI-55916",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1c26efa7aae1",
+    "key": "birch|tax:CP801012G",
+    "member": "brujula/birch/BI-57822",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e90d8d8b2946",
+    "key": "birch|tax:SA8612029",
+    "member": "brujula/birch/BI-63058",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4cfe35727e34",
+    "inferred_tax_id": {
+      "from_member": "aurora/birch/CLI-619556",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "TC841207W"
+    },
+    "key": "birch|tax:TC841207W",
+    "member": "brujula/birch/BI-71914",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-2daa97a8c69e",
+    "key": "birch|name:cruz de la m ortega|1984-03-17",
+    "member": "brujula/birch/BI-74957",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-ea1338eaa002",
+    "key": "birch|tax:RS570816F",
+    "member": "brujula/birch/BI-77546",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6b4cfddecaa3",
+    "key": "birch|tax:HC830719C",
+    "member": "brujula/birch/BI-77748",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-d865c84357dd",
+    "inferred_tax_id": {
+      "from_member": "aurora/birch/CLI-743895",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "VS8702239"
+    },
+    "key": "birch|tax:VS8702239",
+    "member": "brujula/birch/BI-78185",
+    "reason": "name_birth_matches_documented_record",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-0cc1ca8c23ee",
+    "key": "birch|tax:DI011112V",
+    "member": "brujula/birch/BI-82499",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4a959fd5af88",
+    "key": "birch|tax:FR900908Y",
+    "member": "brujula/birch/BI-89550",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1145d0e8ed7b",
+    "key": "birch|tax:RN8702235",
+    "member": "brujula/birch/BI-97995",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-61d768216eab",
+    "key": "alder|tax:SX740613A",
+    "member": "crm/alder/C-1502",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ad6e4ba43d61",
+    "key": "alder|tax:OX7602215",
+    "member": "crm/alder/C-1774",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-9cb9f5a6c575",
+    "key": "alder|tax:PA1109212",
+    "member": "crm/alder/C-2086",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff462c5a0be4",
+    "key": "alder|tax:PS890714M",
+    "member": "crm/alder/C-3007",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-c2e21da2cf4f",
+    "key": "alder|solo:crm/C-3383",
+    "member": "crm/alder/C-3383",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-e6894b685d2f",
+    "key": "alder|tax:NG850519U",
+    "member": "crm/alder/C-3817",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-82aec671820c",
+    "key": "alder|tax:RP871218X",
+    "member": "crm/alder/C-3831",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-b563dc16856e",
+    "key": "alder|tax:VI160115F",
+    "member": "crm/alder/C-4125",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-82aec671820c",
+    "key": "alder|tax:RP871218X",
+    "member": "crm/alder/C-4816",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0658d31a117c",
+    "key": "alder|tax:CO840317D",
+    "member": "crm/alder/C-4909",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-f0c41c3b2a01",
+    "key": "alder|tax:MR890714N",
+    "member": "crm/alder/C-5811",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-518a24160b9f",
+    "key": "alder|tax:DF940302G",
+    "member": "crm/alder/C-6350",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-b3fd916b813d",
+    "key": "alder|tax:TR990709S",
+    "member": "crm/alder/C-6450",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-04a7ca43bb22",
+    "key": "alder|tax:MT600126Q",
+    "member": "crm/alder/C-6747",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-38a4b9d63d68",
+    "key": "alder|tax:VM8804126",
+    "member": "crm/alder/C-7567",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ff01e7e502b0",
+    "key": "alder|tax:TA040217U",
+    "member": "crm/alder/C-7782",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-518a24160b9f",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-743560",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "DF940302G"
+    },
+    "key": "alder|tax:DF940302G",
+    "member": "crm/alder/C-7845",
+    "quality_flag": "tax_id_reassigned",
+    "reason": "tax_id_reassigned_by_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5e5cb103f9b5",
+    "key": "alder|tax:FR900908Y",
+    "member": "crm/alder/C-8193",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5ea96f07d47d",
+    "key": "alder|tax:PD880412O",
+    "member": "crm/alder/C-8718",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5e5cb103f9b5",
+    "key": "alder|tax:FR900908Y",
+    "member": "crm/alder/C-8759",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-eff704400f89",
+    "key": "alder|tax:SA8612029",
+    "member": "crm/alder/C-9174",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-20576dd63fbc",
+    "key": "alder|tax:FV820830O",
+    "member": "crm/alder/C-9408",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-bcf3896ad199",
+    "key": "alder|tax:AL921105S",
+    "member": "crm/alder/C-9427",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0ea73c42bb46",
+    "key": "alder|tax:CL780624F",
+    "member": "crm/alder/C-9451",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-01cbbfee4e09",
+    "key": "alder|name:delgado mateo vera|1993-01-09",
+    "member": "crm/alder/C-9735",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "placeholder"
+  },
+  {
+    "customer_id": "cust-0573ceb3d4cd",
+    "key": "alder|tax:SR921105M",
+    "member": "crm/alder/C-9739",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-04a7ca43bb22",
+    "inferred_tax_id": {
+      "from_member": "aurora/alder/CLI-324848",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "MT600126Q"
+    },
+    "key": "alder|tax:MT600126Q",
+    "member": "crm/alder/C-9759",
+    "quality_flag": "tax_id_reassigned",
+    "reason": "tax_id_reassigned_by_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-518a24160b9f",
+    "key": "alder|tax:DF940302G",
+    "member": "crm/alder/C-9898",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ea1338eaa002",
+    "inferred_tax_id": {
+      "from_member": "aurora/birch/CLI-297293",
+      "rule_version": "customer.key@v2#28d8795b",
+      "value": "RS570816F"
+    },
+    "key": "birch|tax:RS570816F",
+    "member": "crm/birch/C-1096",
+    "quality_flag": "tax_id_reassigned",
+    "reason": "tax_id_reassigned_by_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e90d8d8b2946",
+    "key": "birch|tax:SA8612029",
+    "member": "crm/birch/C-1181",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1c26efa7aae1",
+    "key": "birch|tax:CP801012G",
+    "member": "crm/birch/C-1773",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-1145d0e8ed7b",
+    "key": "birch|tax:RN8702235",
+    "member": "crm/birch/C-1976",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-f27e8612ec29",
+    "key": "birch|tax:CO1308069",
+    "member": "crm/birch/C-2036",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-aa1d8386df72",
+    "key": "birch|tax:BD910622I",
+    "member": "crm/birch/C-2840",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6416053c9597",
+    "key": "birch|tax:LO770131J",
+    "member": "crm/birch/C-3154",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4a959fd5af88",
+    "key": "birch|tax:FR900908Y",
+    "member": "crm/birch/C-3231",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-4cfe35727e34",
+    "key": "birch|tax:TC841207W",
+    "member": "crm/birch/C-3264",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-e90d8d8b2946",
+    "key": "birch|tax:SA8612029",
+    "member": "crm/birch/C-3443",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-d865c84357dd",
+    "key": "birch|tax:VS8702239",
+    "member": "crm/birch/C-3839",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-ea1338eaa002",
+    "key": "birch|tax:RS570816F",
+    "member": "crm/birch/C-3844",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6b4cfddecaa3",
+    "key": "birch|tax:HC830719C",
+    "member": "crm/birch/C-4123",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-c5036564cd30",
+    "key": "birch|tax:SL910622J",
+    "member": "crm/birch/C-4196",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-5d750a57dc1c",
+    "key": "birch|tax:OF070524G",
+    "member": "crm/birch/C-4830",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-39f7a8208868",
+    "key": "birch|name:mendoza solis teresa|1979-09-05",
+    "member": "crm/birch/C-5370",
+    "reason": "name_birth_date",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-3a81d46c9b85",
+    "key": "birch|tax:MV880820C",
+    "member": "crm/birch/C-6031",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-898f41e79508",
+    "key": "birch|tax:ML830719L",
+    "member": "crm/birch/C-6370",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-80e62256b8e4",
+    "key": "birch|tax:CL780624F",
+    "member": "crm/birch/C-6974",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-6f6a010189ad",
+    "key": "birch|tax:RS900417N",
+    "member": "crm/birch/C-7151",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-509fef9a74bc",
+    "key": "birch|tax:CO840317D",
+    "member": "crm/birch/C-7181",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-d865c84357dd",
+    "key": "birch|tax:VS8702239",
+    "member": "crm/birch/C-7725",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-a4ebfa9148ad",
+    "key": "birch|tax:AM860504Q",
+    "member": "crm/birch/C-8152",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-097432db99da",
+    "key": "birch|solo:crm/C-8414",
+    "member": "crm/birch/C-8414",
+    "reason": "no_tax_no_birth_date",
+    "status": "unresolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "cust-6416053c9597",
+    "key": "birch|tax:LO770131J",
+    "member": "crm/birch/C-9674",
+    "reason": "tax_id_initials_fit_no_date",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "cust-0cc1ca8c23ee",
+    "key": "birch|tax:DI011112V",
+    "member": "crm/birch/C-9908",
+    "reason": "tax_id_fit",
+    "status": "resolved",
+    "tax_reason": "ok"
+  }
+]

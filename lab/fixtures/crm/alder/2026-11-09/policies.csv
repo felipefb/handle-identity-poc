@@ -1,0 +1,29 @@
+contact_id,carrier,policy_number,relationship,note,premium,currency
+C-4816,Cumbre Seguros,Z-1008,,Premium awaiting confirmation.,1886,USD
+C-7845,Cumbre Seguros,Z-1282,payer,Broker checking renewal terms.,2572,USD
+C-5811,Cumbre Seguros,Z-734,client,Renewal call booked.,1200,USD
+C-9898,Delta Norte,Z-1145,client,Annual review due.,2229,EUR
+C-9735,Delta Norte,Z-871,payer,Schedule requested by email.,1543,EUR
+C-9427,aurora,123,insured,Copy received; check deductible.,7391.44,BRL
+C-9451,aurora,123,client,Renewal quote requested.,,BRL
+C-4816,aurora,5209,insured,Copy received; check deductible.,,BRL
+C-9759,aurora,5209,client,Renewal quote requested.,5206.47,BRL
+C-1774,aurora,5797,,Awaiting document from client.,3167.54,BRL
+C-1502,aurora,6508,client,Renewal quote requested.,6282.76,BRL
+C-9898,aurora,6823,payer,Insured entered from schedule.,17682.32,BRL
+C-8759,aurora,7388,,Awaiting document from client.,4940.63,BRL
+C-7567,aurora,847,payer,Insured entered from schedule.,12875.34,BRL
+C-9174,aurora,847,,Awaiting document from client.,3672.82,BRL
+C-4909,aurora,9225,payer,Insured entered from schedule.,,BRL
+C-7845,aurora,9249,insured,Copy received; check deductible.,2127.49,BRL
+C-9739,brujula,P-2437,,Awaiting document from client.,1141.61,USD
+C-1502,brujula,P-2780,client,Renewal quote requested.,905.12,USD
+C-9408,brujula,P-3264,client,Copy received; check deductible.,2736.31,USD
+C-9427,brujula,P-3347,client,Insured entered from schedule.,14352.60,USD
+C-8718,brujula,P-3879,client,Copy received; check deductible.,3921.54,USD
+C-9451,brujula,P-4948,payer,Insured entered from schedule.,,USD
+C-4909,brujula,P-6412,client,Renewal quote requested.,,USD
+C-6747,brujula,P-7140,client,Renewal quote requested.,764.92,USD
+C-4816,brujula,P-7517,insured,Copy received; check deductible.,,USD
+C-9898,brujula,P-7534,client,Renewal quote requested.,831.42,USD
+C-8759,brujula,P-7932,,Awaiting document from client.,2180.16,USD

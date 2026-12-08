@@ -1,0 +1,276 @@
+{
+  "baseline": {
+    "2026-11-02": {
+      "cobro_customers": 57,
+      "cross_broker_groups": 7,
+      "eval_original": {
+        "correct": 45,
+        "false_merge": 0,
+        "false_split": 2,
+        "missing": 3,
+        "total": 50
+      },
+      "lake_customers": 64,
+      "largest_group": 11,
+      "reminders_alder": 13,
+      "reminders_birch": 13
+    },
+    "2026-11-09": {
+      "cobro_customers": 58,
+      "cross_broker_groups": 7,
+      "eval_original": {
+        "correct": 48,
+        "false_merge": 0,
+        "false_split": 2,
+        "missing": 0,
+        "total": 50
+      },
+      "lake_customers": 65,
+      "largest_group": 11,
+      "reminders_alder": 14,
+      "reminders_birch": 16
+    }
+  },
+  "idempotency_key": "3a198ff5ab9a2522410d243b0bd0719a9f7ea6f62d42d8882d5c2129c75ba54e",
+  "script": "replay_identity/1",
+  "versions": {
+    "v1": {
+      "2026-11-02": {
+        "cobro_customers": 57,
+        "cross_broker_groups": 7,
+        "drafts": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 25,
+          "orphan": 0,
+          "redirected": 0,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 7,
+            "false_merge": 18,
+            "false_split": 1,
+            "missing": 0,
+            "total": 26
+          },
+          "original": {
+            "correct": 45,
+            "false_merge": 0,
+            "false_split": 2,
+            "missing": 3,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 43,
+            "false_merge": 2,
+            "false_split": 2,
+            "missing": 3,
+            "total": 50
+          }
+        },
+        "keys_with_changed_id": null,
+        "lake_customers": 57,
+        "largest_group": 11,
+        "members_with_changed_id": null,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 0,
+          "total": 4
+        },
+        "outcome": {
+          "ambiguous": 9,
+          "resolved": 137
+        },
+        "parity_with_baseline": true,
+        "reminders_alder": 13,
+        "reminders_birch": 13,
+        "review_queue": 0,
+        "rule_version": "customer.key@v1#b7bfe05e",
+        "stamps_agree": true
+      },
+      "2026-11-09": {
+        "cobro_customers": 58,
+        "cross_broker_groups": 7,
+        "drafts": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 24,
+          "orphan": 1,
+          "redirected": 2,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 7,
+            "false_merge": 18,
+            "false_split": 1,
+            "missing": 0,
+            "total": 26
+          },
+          "original": {
+            "correct": 48,
+            "false_merge": 0,
+            "false_split": 2,
+            "missing": 0,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 46,
+            "false_merge": 2,
+            "false_split": 2,
+            "missing": 0,
+            "total": 50
+          }
+        },
+        "keys_with_changed_id": 3,
+        "lake_customers": 58,
+        "largest_group": 11,
+        "members_with_changed_id": 6,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 3,
+          "orphan": 2,
+          "redirected": 1,
+          "total": 5
+        },
+        "outcome": {
+          "ambiguous": 10,
+          "resolved": 136
+        },
+        "parity_with_baseline": true,
+        "reminders_alder": 14,
+        "reminders_birch": 16,
+        "review_queue": 0,
+        "rule_version": "customer.key@v1#b7bfe05e",
+        "stamps_agree": true
+      }
+    },
+    "v2": {
+      "2026-11-02": {
+        "cobro_customers": 85,
+        "cross_broker_groups": 0,
+        "drafts": {
+          "alerted": 9,
+          "mislinked": 0,
+          "ok": 16,
+          "orphan": 0,
+          "redirected": 16,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 25,
+            "false_merge": 0,
+            "false_split": 1,
+            "missing": 0,
+            "total": 26
+          },
+          "original": {
+            "correct": 38,
+            "false_merge": 0,
+            "false_split": 9,
+            "missing": 3,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 40,
+            "false_merge": 0,
+            "false_split": 7,
+            "missing": 3,
+            "total": 50
+          }
+        },
+        "keys_with_changed_id": null,
+        "lake_customers": 85,
+        "largest_group": 4,
+        "members_with_changed_id": null,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 0,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 4,
+          "total": 4
+        },
+        "outcome": {
+          "ambiguous": 37,
+          "resolved": 103,
+          "unresolved": 6
+        },
+        "parity_with_baseline": null,
+        "reminders_alder": 13,
+        "reminders_birch": 13,
+        "review_queue": 37,
+        "rule_version": "customer.key@v2#ea7c1d7d",
+        "stamps_agree": true
+      },
+      "2026-11-09": {
+        "cobro_customers": 86,
+        "cross_broker_groups": 0,
+        "drafts": {
+          "alerted": 10,
+          "mislinked": 0,
+          "ok": 15,
+          "orphan": 0,
+          "redirected": 15,
+          "total": 25
+        },
+        "eval": {
+          "extended": {
+            "correct": 25,
+            "false_merge": 0,
+            "false_split": 1,
+            "missing": 0,
+            "total": 26
+          },
+          "original": {
+            "correct": 41,
+            "false_merge": 0,
+            "false_split": 9,
+            "missing": 0,
+            "total": 50
+          },
+          "original_relabeled": {
+            "correct": 43,
+            "false_merge": 0,
+            "false_split": 7,
+            "missing": 0,
+            "total": 50
+          }
+        },
+        "keys_with_changed_id": 0,
+        "lake_customers": 86,
+        "largest_group": 4,
+        "members_with_changed_id": 2,
+        "name_only_groups": 5,
+        "notes": {
+          "alerted": 1,
+          "mislinked": 0,
+          "ok": 4,
+          "orphan": 0,
+          "redirected": 4,
+          "total": 5
+        },
+        "outcome": {
+          "ambiguous": 38,
+          "resolved": 102,
+          "unresolved": 6
+        },
+        "parity_with_baseline": null,
+        "reminders_alder": 14,
+        "reminders_birch": 17,
+        "review_queue": 38,
+        "rule_version": "customer.key@v2#ea7c1d7d",
+        "stamps_agree": true
+      }
+    }
+  }
+}

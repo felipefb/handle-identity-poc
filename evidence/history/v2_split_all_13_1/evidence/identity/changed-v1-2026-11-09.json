@@ -1,0 +1,15 @@
+{
+  "keys": [
+    "id:AR800406U",
+    "id:HC830719C",
+    "id:RP871218X"
+  ],
+  "members": [
+    "aurora/alder/CLI-150790",
+    "aurora/birch/CLI-305491",
+    "brujula/birch/BI-77748",
+    "crm/alder/C-3831",
+    "crm/alder/C-4816",
+    "crm/birch/C-4123"
+  ]
+}

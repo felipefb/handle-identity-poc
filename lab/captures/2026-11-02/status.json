@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-11-02",
+  "captures": [
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "alder",
+      "carrier": "brujula",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    },
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "birch",
+      "carrier": "brujula",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    },
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "alder",
+      "carrier": "aurora",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    },
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "birch",
+      "carrier": "aurora",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    },
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "alder",
+      "carrier": "crm",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    },
+    {
+      "attempted_at": "2026-11-02T02:00:00Z",
+      "broker": "birch",
+      "carrier": "crm",
+      "date": "2026-11-02",
+      "source_as_of": "2026-11-02",
+      "status": "ok"
+    }
+  ]
+}

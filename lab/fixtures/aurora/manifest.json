@@ -1,0 +1,22 @@
+{
+  "carrier": "Aurora Demo",
+  "carrier_id": "aurora",
+  "currency": "BRL",
+  "delimiter": ";",
+  "versions": {
+    "2026-11-02": {
+      "files": [
+        "2026-11-02/pessoas.csv",
+        "2026-11-02/apolices.csv",
+        "2026-11-02/cobrancas.csv"
+      ]
+    },
+    "2026-11-09": {
+      "files": [
+        "2026-11-09/pessoas.csv",
+        "2026-11-09/apolices.csv",
+        "2026-11-09/cobrancas.csv"
+      ]
+    }
+  }
+}

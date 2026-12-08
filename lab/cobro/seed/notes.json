@@ -1,0 +1,37 @@
+[
+  {
+    "author": "Broker staff",
+    "customer_id": "customer-9de28e9cff9c",
+    "date": "2026-11-02",
+    "id": "NOTE-101",
+    "text": "Preferred callback after 16:00; ask before sending documents."
+  },
+  {
+    "author": "Broker staff",
+    "customer_id": "customer-29df2f7fc8b0",
+    "date": "2026-11-02",
+    "id": "NOTE-102",
+    "text": "Renewal discussion scheduled; send a short summary first."
+  },
+  {
+    "author": "Broker staff",
+    "customer_id": "customer-e1befcaf629b",
+    "date": "2026-11-02",
+    "id": "NOTE-103",
+    "text": "Discuss the workshop cover with the account holder before renewal."
+  },
+  {
+    "author": "Broker staff",
+    "customer_id": "customer-cff3a2197d88",
+    "date": "2026-11-02",
+    "id": "NOTE-104",
+    "text": "Send the revised schedule before arranging the next appointment."
+  },
+  {
+    "author": "Broker staff",
+    "customer_id": "customer-8359a1bdabf8",
+    "date": "2026-11-09",
+    "id": "NOTE-105",
+    "text": "Disputed, do not chase. Await broker review."
+  }
+]

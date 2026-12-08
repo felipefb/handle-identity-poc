@@ -1,0 +1,487 @@
+{
+  "as_of": "2026-11-09",
+  "brokers": {
+    "alder": {
+      "allowed": 14,
+      "customers": [
+        {
+          "contact": "miguel.cano.47@oficina.example",
+          "contact_v1": [
+            "miguel.cano.47@oficina.example"
+          ],
+          "customer_id": "customer-089801142d90",
+          "dnc_blocked": false,
+          "name": "Valeria Díaz Ferrer",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:009249:45386401"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "mortega34@correo.example",
+          "contact_v1": [
+            "mortega34@correo.example"
+          ],
+          "customer_id": "customer-0d7e84f163e3",
+          "dnc_blocked": false,
+          "name": "M. de la Cruz Ortega",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-6412:RC-62052",
+            "brujula:alder:P-6412:RC-62053",
+            "brujula:alder:P-6412:RC-978479-05"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "admin.laslomas@correo.example",
+          "contact_v1": [
+            "admin.laslomas@correo.example"
+          ],
+          "customer_id": "customer-0e135ea01895",
+          "dnc_blocked": false,
+          "name": "Vivero Las Lomas",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-7534:RC-817353-01"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "carlos.mt.36@correo.example",
+          "contact_v1": [
+            "carlos.mt.36@correo.example"
+          ],
+          "customer_id": "customer-127e2b863106",
+          "dnc_blocked": true,
+          "name": "Carlos Medina Torres",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:005209:91876603"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "cobros.arrayan@caixa.example",
+          "contact_v1": [
+            "cobros.arrayan@caixa.example"
+          ],
+          "customer_id": "customer-3f2aad1fbb49",
+          "dnc_blocked": false,
+          "name": "Talleres del Arrayán",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-3879:RC-172385-04"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@alder.example",
+          "contact_v1": [
+            "office@alder.example"
+          ],
+          "customer_id": "customer-457651256aea",
+          "dnc_blocked": false,
+          "name": "María José Serrano Ruiz",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-2437:RC-526104-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@alder.example",
+          "contact_v1": [
+            "office@alder.example"
+          ],
+          "customer_id": "customer-669889846740",
+          "dnc_blocked": false,
+          "name": "Gabriel Soto",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-2780:RC-999548-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "joaopedro@correo.example",
+          "contact_v1": [
+            "joaopedro@correo.example"
+          ],
+          "customer_id": "customer-7a92357c5d71",
+          "dnc_blocked": false,
+          "name": "Joao Pedro Da Costa Lima",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:000123:10927504",
+            "aurora:alder:000123:CB-62049"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@alder.example",
+          "contact_v1": [
+            "office@alder.example"
+          ],
+          "customer_id": "customer-8359a1bdabf8",
+          "dnc_blocked": false,
+          "name": "Pedro Almeida Reis",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-3544:RC-633566-03"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "transportes.ribera@buzon.example",
+          "contact_v1": [
+            "transportes.ribera@buzon.example"
+          ],
+          "customer_id": "customer-8a5d7c88c5ed",
+          "dnc_blocked": false,
+          "name": "Transportes La Ribera",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-3347:RC-941093-10"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "rafa.alves@buzon.example",
+          "contact_v1": [
+            "rafa.alves@buzon.example"
+          ],
+          "customer_id": "customer-a3cdf0f98ea3",
+          "dnc_blocked": false,
+          "name": "Rafael dos Santos Alves",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:847:29382801"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "marina.cruz@correo.example",
+          "contact_v1": [
+            "marina.cruz@correo.example"
+          ],
+          "customer_id": "customer-bca858e3c0dc",
+          "dnc_blocked": false,
+          "name": "Marina De La Cruz Ortega",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:009225:91702603"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "luci.fdez@buzon.example",
+          "contact_v1": [
+            "luci.fdez@buzon.example"
+          ],
+          "customer_id": "customer-c8e12f13c782",
+          "dnc_blocked": false,
+          "name": "Lucía Fernández Rojas",
+          "paused": false,
+          "receipts": [
+            "aurora:alder:007388:66599902",
+            "brujula:alder:P-7932:RC-474589-03"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "adela.rios@buzon.example",
+          "contact_v1": [
+            "adela.rios@buzon.example"
+          ],
+          "customer_id": "customer-e1befcaf629b",
+          "dnc_blocked": false,
+          "name": "Adela Ríos Peña",
+          "paused": false,
+          "receipts": [
+            "brujula:alder:P-8254:RC-175993-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        }
+      ],
+      "dnc_blocked": 1,
+      "eligible": 14,
+      "paused": 0,
+      "recipient_changed": 0,
+      "review": 0,
+      "sendable": 13
+    },
+    "birch": {
+      "allowed": 16,
+      "customers": [
+        {
+          "contact": "clara.aguilar@oficina.example",
+          "contact_v1": [
+            "clara.aguilar@oficina.example"
+          ],
+          "customer_id": "customer-16f8682485be",
+          "dnc_blocked": false,
+          "name": "D. Cabrera Paz",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:007431:881007431",
+            "aurora:birch:007536:22423910",
+            "brujula:birch:P-4399:RC-641911-01"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "santos.isabel@correo.example",
+          "contact_v1": [
+            "santos.isabel@correo.example"
+          ],
+          "customer_id": "customer-3b6070336689",
+          "dnc_blocked": false,
+          "name": "Isabel Vega Santos",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-6256:RC-945047-04"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "mariana.tc@oficina.example",
+          "contact_v1": [
+            "mariana.tc@oficina.example"
+          ],
+          "customer_id": "customer-3f179b6ca222",
+          "dnc_blocked": false,
+          "name": "Mariana Teixeira Cruz",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-9178:RC-425072-03",
+            "brujula:birch:P-9178:RC-425072-04"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "lima.joao@oficina.example",
+          "contact_v1": [
+            "lima.joao@oficina.example"
+          ],
+          "customer_id": "customer-5dfce41240f6",
+          "dnc_blocked": false,
+          "name": "João Pedro da Costa Lima",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-1296:RC-371499-03"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "joaopedro@correo.example",
+          "contact_v1": [
+            "joaopedro@correo.example"
+          ],
+          "customer_id": "customer-7a92357c5d71",
+          "dnc_blocked": false,
+          "name": "Joao Pedro Da Costa Lima",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:008638:24695403"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "clara.distribuidora@correo.example",
+          "contact_v1": [
+            "clara.distribuidora@correo.example"
+          ],
+          "customer_id": "customer-80975382e27c",
+          "dnc_blocked": false,
+          "name": "Distribuidora Pedra Clara",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-4453:RC-339911-06"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@birch.example",
+          "contact_v1": [
+            "office@birch.example"
+          ],
+          "customer_id": "customer-822b300814c5",
+          "dnc_blocked": false,
+          "name": "Sergio Luna Ortega",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-9740:RC-475176-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "rafa.alves@buzon.example",
+          "contact_v1": [
+            "rafa.alves@buzon.example"
+          ],
+          "customer_id": "customer-a3cdf0f98ea3",
+          "dnc_blocked": false,
+          "name": "Rafael dos Santos Alves",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:847:35257701",
+            "brujula:birch:P-6412:RC-978479-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "noreply@avisos.example",
+          "contact_v1": [
+            "noreply@avisos.example"
+          ],
+          "customer_id": "customer-a811e5748dab",
+          "dnc_blocked": false,
+          "name": "Luis Herrera Campos",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:000847:54302102"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@birch.example",
+          "contact_v1": [
+            "office@birch.example"
+          ],
+          "customer_id": "customer-ad3460119e9f",
+          "dnc_blocked": false,
+          "name": "R. Moreira Lopes",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-3879:RC-172385-06"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "marina.cruz@correo.example",
+          "contact_v1": [
+            "marina.cruz@correo.example"
+          ],
+          "customer_id": "customer-bca858e3c0dc",
+          "dnc_blocked": false,
+          "name": "Marina De La Cruz Ortega",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:000123:10927505"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "isabel.vega.3@caixa.example",
+          "contact_v1": [
+            "isabel.vega.3@caixa.example"
+          ],
+          "customer_id": "customer-be05a0e09439",
+          "dnc_blocked": false,
+          "name": "Isabel Vega Santos",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:006219:881006219"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "ana.ribeiro@caixa.example",
+          "contact_v1": [
+            "ana.ribeiro@caixa.example"
+          ],
+          "customer_id": "customer-c4242c4e2fcc",
+          "dnc_blocked": false,
+          "name": "Ana Paula Ribeiro Silva",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-3013:RC-494840-03"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "luci.fdez@buzon.example",
+          "contact_v1": [
+            "luci.fdez@buzon.example"
+          ],
+          "customer_id": "customer-c8e12f13c782",
+          "dnc_blocked": false,
+          "name": "Lucía Fernández Rojas",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:008163:19523003",
+            "brujula:birch:P-8805:RC-610461-02"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "office@birch.example",
+          "contact_v1": [
+            "office@birch.example"
+          ],
+          "customer_id": "customer-dd26121be872",
+          "dnc_blocked": true,
+          "name": "Renata Moreira Lopes",
+          "paused": false,
+          "receipts": [
+            "aurora:birch:123:87793905"
+          ],
+          "recipient_changed": false,
+          "review": false
+        },
+        {
+          "contact": "financeiro.horizonte@oficina.example",
+          "contact_v1": [
+            "financeiro.horizonte@oficina.example"
+          ],
+          "customer_id": "customer-e588ee2d5fb7",
+          "dnc_blocked": true,
+          "name": "Oficina Horizonte Serviços",
+          "paused": false,
+          "receipts": [
+            "brujula:birch:P-8254:RC-175993-03"
+          ],
+          "recipient_changed": false,
+          "review": false
+        }
+      ],
+      "dnc_blocked": 2,
+      "eligible": 16,
+      "paused": 0,
+      "recipient_changed": 0,
+      "review": 0,
+      "sendable": 14
+    }
+  },
+  "rule_version": "customer.key@v1#b7bfe05e"
+}

@@ -1,0 +1,147 @@
+{
+  "drafts": [
+    {
+      "customer_id": "customer-127e2b863106",
+      "final": null,
+      "id": "DR-211",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-5dfce41240f6",
+      "final": null,
+      "id": "DR-213",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-5dfce41240f6",
+      "final": null,
+      "id": "DR-226",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-0d7e84f163e3",
+      "final": null,
+      "id": "DR-227",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-c3a8753d4bc2",
+      "final": null,
+      "id": "DR-228",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-c8e12f13c782",
+      "final": null,
+      "id": "DR-230",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-c8e12f13c782",
+      "final": null,
+      "id": "DR-231",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-16f8682485be",
+      "final": null,
+      "id": "DR-233",
+      "result": "alerted",
+      "status": "retired"
+    },
+    {
+      "customer_id": "customer-7a92357c5d71",
+      "final": null,
+      "id": "DR-248",
+      "result": "alerted",
+      "status": "retired"
+    }
+  ],
+  "identity": [
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/alder/CLI-561732",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/alder/CLI-675726",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/alder/CLI-690108",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/birch/CLI-168006",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/birch/CLI-297365",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "aurora/birch/CLI-385437",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "brujula/alder/AL-10145",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_bad_check",
+      "member": "brujula/alder/AL-39174",
+      "raw": "AM8804126"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "brujula/alder/AL-41588",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_bad_check",
+      "member": "brujula/alder/AL-54130",
+      "raw": "PD881412O"
+    },
+    {
+      "kind": "tax_bad_check",
+      "member": "brujula/alder/AL-65851",
+      "raw": "SR9211050"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "brujula/alder/AL-74586",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_bad_check",
+      "member": "brujula/birch/BI-18868",
+      "raw": "MA830719L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "brujula/birch/BI-29465",
+      "raw": "XX000000L"
+    },
+    {
+      "kind": "tax_placeholder",
+      "member": "crm/alder/C-9735",
+      "raw": "XX000000L"
+    }
+  ],
+  "ledger": [],
+  "notes": [],
+  "rule_version": "customer.key@v2#ea7c1d7d"
+}

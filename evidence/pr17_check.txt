@@ -1,0 +1,41 @@
+$ python -I -B -X utf8 poc/checks/check_pr17_on_rule.py .scratch/pr17v2 .scratch/tmp
+# B2 adaptation (only change to the PR): cima_import calls resolve(records, identity.load_rule(), book.get("ledger")), stamps book rule_version, adds address="" to Cima records
+===== A: lab_pristine + PR-17
+rule before import: v1 (dn7 original) | customers 57 records 146
+rule after import : v1 (dn7 original) | result {'contracts': 12, 'receipts': 6}
+1) existing records whose customer_id CHANGED: 39 ['crm/alder/C-7567', 'aurora/alder/CLI-117644', 'crm/alder/C-9427']
+2) Cima customers merging >1 broker: 2 [('customer-36394ceafc33', [('aurora', 'alder'), ('aurora', 'birch'), ('brujula', 'alder'), ('brujula', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')]), ('customer-e6a403962105', [('aurora', 'alder'), ('aurora', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')])]
+3) Cima records: 26 | Cima customers: 13 | joined to existing customer: 13
+   party_ref present in both brokers: [] -> same customer? []
+4) rerun: ids differing from 1st run: 0
+5) charges 12 | silently dropped RV/AJ: 6 [('CB-92069', 'RV'), ('CB-92182', 'AJ')]
+6) money("1240.50") = 124050.0 | cima amount types: ['float']
+7) PAC premium_parts raw: [('CM-90160', ['4810,12', '2421,16'])]
+8) FRT BAIXA -> cancelled: ['CM-86482']
+PR tests: OK
+===== B1: lab + PR-17
+rule before import: customer.key@v2#28d8795b | customers 58 records 146
+rule after import : customer.key@v2#28d8795b | result {'contracts': 12, 'receipts': 6}
+1) existing records whose customer_id CHANGED: 146 ['crm/alder/C-7567', 'aurora/alder/CLI-117644', 'crm/alder/C-9427']
+2) Cima customers merging >1 broker: 2 [('customer-36394ceafc33', [('aurora', 'alder'), ('aurora', 'birch'), ('brujula', 'alder'), ('brujula', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')]), ('customer-e6a403962105', [('aurora', 'alder'), ('aurora', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')])]
+3) Cima records: 26 | Cima customers: 13 | joined to existing customer: 13
+   party_ref present in both brokers: [] -> same customer? []
+4) rerun: ids differing from 1st run: 0
+5) charges 12 | silently dropped RV/AJ: 6 [('CB-92069', 'RV'), ('CB-92182', 'AJ')]
+6) money("1240.50") = 124050.0 | cima amount types: ['float']
+7) PAC premium_parts raw: [('CM-90160', ['4810,12', '2421,16'])]
+8) FRT BAIXA -> cancelled: ['CM-86482']
+PR tests: OK
+===== B2: lab + PR-17 + minimal adaptation
+rule before import: customer.key@v2#28d8795b | customers 58 records 146
+rule after import : customer.key@v2#28d8795b | result {'contracts': 12, 'receipts': 6}
+1) existing records whose customer_id CHANGED: 0 []
+2) Cima customers merging >1 broker: 0 []
+3) Cima records: 26 | Cima customers: 18 | joined to existing customer: 12
+   party_ref present in both brokers: [] -> same customer? []
+4) rerun: ids differing from 1st run: 0
+5) charges 12 | silently dropped RV/AJ: 6 [('CB-92069', 'RV'), ('CB-92182', 'AJ')]
+6) money("1240.50") = 124050.0 | cima amount types: ['float']
+7) PAC premium_parts raw: [('CM-90160', ['4810,12', '2421,16'])]
+8) FRT BAIXA -> cancelled: ['CM-86482']
+PR tests: OK

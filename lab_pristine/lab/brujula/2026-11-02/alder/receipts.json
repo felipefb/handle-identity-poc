@@ -1,0 +1,524 @@
+{
+  "broker": "alder",
+  "carrier": "brujula",
+  "records": [
+    {
+      "amount": "374.87",
+      "currency": "USD",
+      "due_date": "2026-09-27",
+      "paid_on": "2026-09-29",
+      "policy_number": "P-2437",
+      "receipt_number": "RC-526104-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "374.87",
+      "currency": "USD",
+      "due_date": "2026-10-27",
+      "policy_number": "P-2437",
+      "receipt_number": "RC-526104-02",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "374.87",
+      "currency": "USD",
+      "due_date": "2026-11-27",
+      "policy_number": "P-2437",
+      "receipt_number": "RC-526104-03",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "452.56",
+      "currency": "USD",
+      "due_date": "2026-10-02",
+      "paid_on": "2026-10-04",
+      "policy_number": "P-2780",
+      "receipt_number": "RC-999548-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "452.56",
+      "currency": "USD",
+      "due_date": "2026-11-02",
+      "policy_number": "P-2780",
+      "receipt_number": "RC-999548-02",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "2736.31",
+      "currency": "USD",
+      "due_date": "2026-11-01",
+      "policy_number": "P-3264",
+      "receipt_number": "RC-689660-01",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-01-21",
+      "paid_on": "2026-01-23",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-02-21",
+      "paid_on": "2026-02-24",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-03-21",
+      "paid_on": "2026-03-25",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-03",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-04-21",
+      "paid_on": "2026-04-26",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-04",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-05-21",
+      "paid_on": "2026-05-22",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-05",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-06-21",
+      "paid_on": "2026-06-23",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-06",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-07-21",
+      "paid_on": "2026-07-24",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-07",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-08-21",
+      "paid_on": "2026-08-25",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-08",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-09-21",
+      "paid_on": "2026-09-26",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-09",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-10-21",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-10",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-11-21",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-11",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "1196.05",
+      "currency": "USD",
+      "due_date": "2026-12-21",
+      "policy_number": "P-3347",
+      "receipt_number": "RC-941093-12",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "496.85",
+      "currency": "USD",
+      "due_date": "2026-08-28",
+      "paid_on": "2026-08-30",
+      "policy_number": "P-3544",
+      "receipt_number": "RC-633566-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "496.85",
+      "currency": "USD",
+      "due_date": "2026-09-28",
+      "policy_number": "P-3544",
+      "receipt_number": "RC-633566-02",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "496.85",
+      "currency": "USD",
+      "due_date": "2026-10-28",
+      "policy_number": "P-3544",
+      "receipt_number": "RC-633566-03",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "496.85",
+      "currency": "USD",
+      "due_date": "2026-11-28",
+      "policy_number": "P-3544",
+      "receipt_number": "RC-633566-04",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-07-18",
+      "paid_on": "2026-07-20",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-08-18",
+      "paid_on": "2026-08-21",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-09-18",
+      "paid_on": "2026-09-22",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-03",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-10-18",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-04",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-11-18",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-05",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "653.59",
+      "currency": "USD",
+      "due_date": "2026-12-18",
+      "policy_number": "P-3879",
+      "receipt_number": "RC-172385-06",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "408.17",
+      "currency": "USD",
+      "due_date": "2026-08-11",
+      "paid_on": "2026-08-13",
+      "policy_number": "P-4948",
+      "receipt_number": "RC-673617-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "408.17",
+      "currency": "USD",
+      "due_date": "2026-09-11",
+      "paid_on": "2026-09-14",
+      "policy_number": "P-4948",
+      "receipt_number": "RC-673617-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "408.17",
+      "currency": "USD",
+      "due_date": "2026-10-11",
+      "paid_on": "2026-10-15",
+      "policy_number": "P-4948",
+      "receipt_number": "RC-673617-03",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "TBD",
+      "currency": "USD",
+      "due_date": "2026-11-01",
+      "policy_number": "P-4948",
+      "receipt_number": "RC-673617-04",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "1450.00",
+      "currency": "USD",
+      "due_date": "2026-10-15",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-62051",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "3600.00",
+      "currency": "USD",
+      "due_date": "2026-10-15",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-62052",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "410.00",
+      "currency": "USD",
+      "due_date": "2026-10-15",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-62053",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "461.70",
+      "currency": "USD",
+      "due_date": "2026-08-05",
+      "paid_on": "2026-08-07",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-978479-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "461.70",
+      "currency": "USD",
+      "due_date": "2026-09-05",
+      "paid_on": "2026-09-08",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-978479-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "461.70",
+      "currency": "USD",
+      "due_date": "2026-10-05",
+      "paid_on": "2026-10-09",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-978479-03",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "461.70",
+      "currency": "USD",
+      "due_date": "2026-11-05",
+      "policy_number": "P-6412",
+      "receipt_number": "RC-978479-04",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "382.46",
+      "currency": "USD",
+      "due_date": "2026-10-14",
+      "paid_on": "2026-10-16",
+      "policy_number": "P-7140",
+      "receipt_number": "RC-978444-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "382.46",
+      "currency": "USD",
+      "due_date": "2026-11-14",
+      "policy_number": "P-7140",
+      "receipt_number": "RC-978444-02",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-06-09",
+      "paid_on": "2026-06-11",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-07-09",
+      "paid_on": "2026-07-12",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-08-09",
+      "paid_on": "2026-08-13",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-03",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-09-09",
+      "paid_on": "2026-09-14",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-04",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-10-09",
+      "paid_on": "2026-10-10",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-05",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "237.85",
+      "currency": "USD",
+      "due_date": "2026-11-09",
+      "policy_number": "P-7517",
+      "receipt_number": "RC-627542-06",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "545.04",
+      "currency": "USD",
+      "due_date": "2026-08-22",
+      "paid_on": "2026-08-24",
+      "policy_number": "P-7932",
+      "receipt_number": "RC-474589-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "545.04",
+      "currency": "USD",
+      "due_date": "2026-09-22",
+      "paid_on": "2026-09-25",
+      "policy_number": "P-7932",
+      "receipt_number": "RC-474589-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "545.04",
+      "currency": "USD",
+      "due_date": "2026-10-22",
+      "policy_number": "P-7932",
+      "receipt_number": "RC-474589-03",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "545.04",
+      "currency": "USD",
+      "due_date": "2026-11-22",
+      "policy_number": "P-7932",
+      "receipt_number": "RC-474589-04",
+      "revision": 1,
+      "status": "outstanding"
+    },
+    {
+      "amount": "324.41",
+      "currency": "USD",
+      "due_date": "2026-09-12",
+      "paid_on": "2026-09-14",
+      "policy_number": "P-8254",
+      "receipt_number": "RC-175993-01",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "324.41",
+      "currency": "USD",
+      "due_date": "2026-10-12",
+      "paid_on": "2026-10-15",
+      "policy_number": "P-8254",
+      "receipt_number": "RC-175993-02",
+      "revision": 1,
+      "status": "paid"
+    },
+    {
+      "amount": "324.41",
+      "currency": "USD",
+      "due_date": "2026-11-12",
+      "policy_number": "P-8254",
+      "receipt_number": "RC-175993-03",
+      "revision": 1,
+      "status": "outstanding"
+    }
+  ],
+  "source_as_of": "2026-11-02"
+}

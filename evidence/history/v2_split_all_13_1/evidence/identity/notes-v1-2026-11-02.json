@@ -1,0 +1,39 @@
+{
+  "alerted": 0,
+  "kind": "notes",
+  "mislinked": 0,
+  "ok": 4,
+  "orphan": 0,
+  "redirected": 0,
+  "rows": [
+    {
+      "customer_id": "customer-9de28e9cff9c",
+      "final": "customer-9de28e9cff9c",
+      "id": "NOTE-101",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-29df2f7fc8b0",
+      "final": "customer-29df2f7fc8b0",
+      "id": "NOTE-102",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-e1befcaf629b",
+      "final": "customer-e1befcaf629b",
+      "id": "NOTE-103",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-cff3a2197d88",
+      "final": "customer-cff3a2197d88",
+      "id": "NOTE-104",
+      "result": "ok",
+      "status": "ok"
+    }
+  ],
+  "total": 4
+}

@@ -1,0 +1,651 @@
+{
+  "as_of": "2026-11-02",
+  "items": [
+    {
+      "birth_date": "1989-07-14",
+      "candidates": [
+        "alder|tax:PS890714M"
+      ],
+      "member": "aurora/alder/CLI-561732",
+      "name_norm": "andres ponce salas",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "",
+          "member": "aurora/alder/CLI-652492",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1981-11-23",
+          "member": "brujula/alder/AL-17958",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1994-03-02",
+          "member": "crm/alder/C-7845",
+          "name_norm": "diaz ferrer valeria"
+        }
+      ],
+      "member": "aurora/alder/CLI-652492",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:DF811123W"
+    },
+    {
+      "birth_date": "1976-02-21",
+      "candidates": [
+        "alder|tax:OX7602215"
+      ],
+      "member": "aurora/alder/CLI-675726",
+      "name_norm": "beatriz oliveira",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1989-07-14",
+      "candidates": [
+        "alder|tax:MR890714N"
+      ],
+      "member": "aurora/alder/CLI-690108",
+      "name_norm": "camila mendez rivas",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1987-12-18",
+      "candidates": [
+        "alder|tax:RP871218X"
+      ],
+      "member": "aurora/alder/CLI-927716",
+      "name_norm": "ana belen pena ramos",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "1991-10-03",
+          "member": "aurora/alder/CLI-964112",
+          "name_norm": "carlos medina torres"
+        },
+        {
+          "birth_date": "1960-01-26",
+          "member": "crm/alder/C-9759",
+          "name_norm": "carlos medina torres"
+        }
+      ],
+      "member": "aurora/alder/CLI-964112",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:MT9110036"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "1989-02-27",
+          "member": "aurora/birch/CLI-169304",
+          "name_norm": "ana paula ribeiro silva"
+        },
+        {
+          "birth_date": "1957-08-16",
+          "member": "crm/birch/C-1096",
+          "name_norm": "ana paula ribeiro silva"
+        }
+      ],
+      "member": "aurora/birch/CLI-169304",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RS890227T"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1980-10-12",
+          "member": "aurora/birch/CLI-208968",
+          "name_norm": "cabrera daniel paz"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/birch/BI-18195",
+          "name_norm": "aguilar clara molina"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "brujula/birch/BI-57822",
+          "name_norm": "cabrera d paz"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "crm/birch/C-1773",
+          "name_norm": "cabrera daniel paz"
+        }
+      ],
+      "member": "aurora/birch/CLI-208968",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:CP801012G"
+    },
+    {
+      "birth_date": "1991-06-22",
+      "candidates": [
+        "birch|tax:BD910622I"
+      ],
+      "member": "aurora/birch/CLI-297365",
+      "name_norm": "barbosa dias henrique",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1991-06-22",
+      "candidates": [
+        "birch|tax:SL910622J"
+      ],
+      "member": "aurora/birch/CLI-385437",
+      "name_norm": "leon paola suarez",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date",
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1977-01-31",
+          "member": "aurora/birch/CLI-692775",
+          "name_norm": "luna ortega sergio"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "aurora/birch/CLI-974557",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "brujula/birch/BI-97995",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "crm/birch/C-1976",
+          "name_norm": "felipe nunes rocha"
+        }
+      ],
+      "member": "aurora/birch/CLI-692775",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RN8702235"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date",
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1977-01-31",
+          "member": "aurora/birch/CLI-692775",
+          "name_norm": "luna ortega sergio"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "aurora/birch/CLI-974557",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "brujula/birch/BI-97995",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "crm/birch/C-1976",
+          "name_norm": "felipe nunes rocha"
+        }
+      ],
+      "member": "aurora/birch/CLI-974557",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RN8702235"
+    },
+    {
+      "birth_date": "1976-02-21",
+      "candidates": [
+        "alder|tax:OX7602215"
+      ],
+      "member": "brujula/alder/AL-10145",
+      "name_norm": "beatriz oliveira",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "",
+          "member": "aurora/alder/CLI-652492",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1981-11-23",
+          "member": "brujula/alder/AL-17958",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1994-03-02",
+          "member": "crm/alder/C-7845",
+          "name_norm": "diaz ferrer valeria"
+        }
+      ],
+      "member": "brujula/alder/AL-17958",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:DF811123W"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1982-08-30",
+          "member": "brujula/alder/AL-21609",
+          "name_norm": "fuentes hugo vidal"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/alder/AL-30461",
+          "name_norm": "elena gil navarro"
+        },
+        {
+          "birth_date": "1982-08-30",
+          "member": "crm/alder/C-9408",
+          "name_norm": "fuentes hugo vidal"
+        }
+      ],
+      "member": "brujula/alder/AL-21609",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:FV820830O"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1982-08-30",
+          "member": "brujula/alder/AL-21609",
+          "name_norm": "fuentes hugo vidal"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/alder/AL-30461",
+          "name_norm": "elena gil navarro"
+        },
+        {
+          "birth_date": "1982-08-30",
+          "member": "crm/alder/C-9408",
+          "name_norm": "fuentes hugo vidal"
+        }
+      ],
+      "member": "brujula/alder/AL-30461",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:FV820830O"
+    },
+    {
+      "birth_date": "1989-07-14",
+      "candidates": [
+        "alder|tax:PS890714M"
+      ],
+      "member": "brujula/alder/AL-41588",
+      "name_norm": "andres ponce salas",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1978-06-24",
+      "candidates": [
+        "alder|tax:CL780624F"
+      ],
+      "member": "brujula/alder/AL-44482",
+      "name_norm": "costa da joao lima pedro",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1992-11-05",
+      "candidates": [
+        "alder|tax:AL921105S"
+      ],
+      "member": "brujula/alder/AL-46328",
+      "name_norm": "acosta leal tomas",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1960-01-26",
+      "candidates": [
+        "alder|tax:MT600126Q"
+      ],
+      "member": "brujula/alder/AL-50939",
+      "name_norm": "carlos medina torres",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1988-04-12",
+      "candidates": [
+        "alder|tax:PD880412O"
+      ],
+      "member": "brujula/alder/AL-54130",
+      "name_norm": "bruno duarte pereira",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1991-10-03",
+      "candidates": [
+        "alder|tax:MT600126Q"
+      ],
+      "member": "brujula/alder/AL-64524",
+      "name_norm": "carlos medina torres",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1992-11-05",
+      "candidates": [
+        "alder|tax:SR921105M"
+      ],
+      "member": "brujula/alder/AL-65851",
+      "name_norm": "jose maria ruiz serrano",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1989-07-14",
+      "candidates": [
+        "alder|tax:MR890714N"
+      ],
+      "member": "brujula/alder/AL-74586",
+      "name_norm": "camila mendez rivas",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1980-10-12",
+          "member": "aurora/birch/CLI-208968",
+          "name_norm": "cabrera daniel paz"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/birch/BI-18195",
+          "name_norm": "aguilar clara molina"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "brujula/birch/BI-57822",
+          "name_norm": "cabrera d paz"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "crm/birch/C-1773",
+          "name_norm": "cabrera daniel paz"
+        }
+      ],
+      "member": "brujula/birch/BI-18195",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:CP801012G"
+    },
+    {
+      "birth_date": "1991-06-22",
+      "candidates": [
+        "birch|tax:SL910622J"
+      ],
+      "member": "brujula/birch/BI-29465",
+      "name_norm": "leon paola suarez",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1978-06-24",
+      "candidates": [
+        "birch|tax:CL780624F"
+      ],
+      "member": "brujula/birch/BI-41846",
+      "name_norm": "costa da joao lima pedro",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1980-10-12",
+          "member": "aurora/birch/CLI-208968",
+          "name_norm": "cabrera daniel paz"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/birch/BI-18195",
+          "name_norm": "aguilar clara molina"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "brujula/birch/BI-57822",
+          "name_norm": "cabrera d paz"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "crm/birch/C-1773",
+          "name_norm": "cabrera daniel paz"
+        }
+      ],
+      "member": "brujula/birch/BI-57822",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:CP801012G"
+    },
+    {
+      "birth_date": "1984-12-07",
+      "candidates": [
+        "birch|tax:TC841207W"
+      ],
+      "member": "brujula/birch/BI-71914",
+      "name_norm": "cruz mariana teixeira",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "birth_date": "1987-02-23",
+      "candidates": [
+        "birch|tax:VS8702239"
+      ],
+      "member": "brujula/birch/BI-78185",
+      "name_norm": "isabel santos vega",
+      "reason": "name_matches_tax_group"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date",
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1977-01-31",
+          "member": "aurora/birch/CLI-692775",
+          "name_norm": "luna ortega sergio"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "aurora/birch/CLI-974557",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "brujula/birch/BI-97995",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "crm/birch/C-1976",
+          "name_norm": "felipe nunes rocha"
+        }
+      ],
+      "member": "brujula/birch/BI-97995",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RN8702235"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "",
+          "member": "aurora/alder/CLI-652492",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1981-11-23",
+          "member": "brujula/alder/AL-17958",
+          "name_norm": "diaz ferrer valeria"
+        },
+        {
+          "birth_date": "1994-03-02",
+          "member": "crm/alder/C-7845",
+          "name_norm": "diaz ferrer valeria"
+        }
+      ],
+      "member": "crm/alder/C-7845",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:DF811123W"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1982-08-30",
+          "member": "brujula/alder/AL-21609",
+          "name_norm": "fuentes hugo vidal"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/alder/AL-30461",
+          "name_norm": "elena gil navarro"
+        },
+        {
+          "birth_date": "1982-08-30",
+          "member": "crm/alder/C-9408",
+          "name_norm": "fuentes hugo vidal"
+        }
+      ],
+      "member": "crm/alder/C-9408",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:FV820830O"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "1991-10-03",
+          "member": "aurora/alder/CLI-964112",
+          "name_norm": "carlos medina torres"
+        },
+        {
+          "birth_date": "1960-01-26",
+          "member": "crm/alder/C-9759",
+          "name_norm": "carlos medina torres"
+        }
+      ],
+      "member": "crm/alder/C-9759",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "alder|tax:MT9110036"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date"
+      ],
+      "group": [
+        {
+          "birth_date": "1989-02-27",
+          "member": "aurora/birch/CLI-169304",
+          "name_norm": "ana paula ribeiro silva"
+        },
+        {
+          "birth_date": "1957-08-16",
+          "member": "crm/birch/C-1096",
+          "name_norm": "ana paula ribeiro silva"
+        }
+      ],
+      "member": "crm/birch/C-1096",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RS890227T"
+    },
+    {
+      "conflicting_fields": [
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1980-10-12",
+          "member": "aurora/birch/CLI-208968",
+          "name_norm": "cabrera daniel paz"
+        },
+        {
+          "birth_date": "",
+          "member": "brujula/birch/BI-18195",
+          "name_norm": "aguilar clara molina"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "brujula/birch/BI-57822",
+          "name_norm": "cabrera d paz"
+        },
+        {
+          "birth_date": "1980-10-12",
+          "member": "crm/birch/C-1773",
+          "name_norm": "cabrera daniel paz"
+        }
+      ],
+      "member": "crm/birch/C-1773",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:CP801012G"
+    },
+    {
+      "conflicting_fields": [
+        "birth_date",
+        "name"
+      ],
+      "group": [
+        {
+          "birth_date": "1977-01-31",
+          "member": "aurora/birch/CLI-692775",
+          "name_norm": "luna ortega sergio"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "aurora/birch/CLI-974557",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "brujula/birch/BI-97995",
+          "name_norm": "felipe nunes rocha"
+        },
+        {
+          "birth_date": "1987-02-23",
+          "member": "crm/birch/C-1976",
+          "name_norm": "felipe nunes rocha"
+        }
+      ],
+      "member": "crm/birch/C-1976",
+      "reason": "tax_id_shared_conflicting_identity",
+      "tax_group": "birch|tax:RN8702235"
+    }
+  ],
+  "rule_version": "customer.key@v2#ea7c1d7d"
+}

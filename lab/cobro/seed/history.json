@@ -1,0 +1,676 @@
+[
+  {
+    "channel": "email",
+    "contact": "marina.cruz@correo.example",
+    "date": "2026-10-20",
+    "id": "HIST-101",
+    "receipt_id": "brujula:alder:P-6412:RC-978479-03",
+    "status": "sent_in_demo"
+  },
+  {
+    "broker": "alder",
+    "channel": "email",
+    "contact": "pespigas93@correo.example",
+    "date": "2026-11-05",
+    "id": "HIST-108",
+    "receipt_id": "brujula:alder:P-3264:RC-689660-01",
+    "source_as_of": "2026-11-02",
+    "status": "sent_in_demo"
+  },
+  {
+    "amount": 374.87,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-2437:RC-526104-02",
+    "receipt_id": "brujula:alder:P-2437:RC-526104-02",
+    "status": "open"
+  },
+  {
+    "amount": 374.87,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-2437:RC-526104-03",
+    "receipt_id": "brujula:alder:P-2437:RC-526104-03",
+    "status": "open"
+  },
+  {
+    "amount": 452.56,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-2780:RC-999548-02",
+    "receipt_id": "brujula:alder:P-2780:RC-999548-02",
+    "status": "open"
+  },
+  {
+    "amount": 2736.31,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3264:RC-689660-01",
+    "receipt_id": "brujula:alder:P-3264:RC-689660-01",
+    "status": "open"
+  },
+  {
+    "amount": 1196.05,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3347:RC-941093-10",
+    "receipt_id": "brujula:alder:P-3347:RC-941093-10",
+    "status": "open"
+  },
+  {
+    "amount": 1196.05,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3347:RC-941093-11",
+    "receipt_id": "brujula:alder:P-3347:RC-941093-11",
+    "status": "open"
+  },
+  {
+    "amount": 1196.05,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3347:RC-941093-12",
+    "receipt_id": "brujula:alder:P-3347:RC-941093-12",
+    "status": "open"
+  },
+  {
+    "amount": 496.85,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3544:RC-633566-02",
+    "receipt_id": "brujula:alder:P-3544:RC-633566-02",
+    "status": "open"
+  },
+  {
+    "amount": 496.85,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3544:RC-633566-03",
+    "receipt_id": "brujula:alder:P-3544:RC-633566-03",
+    "status": "open"
+  },
+  {
+    "amount": 496.85,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3544:RC-633566-04",
+    "receipt_id": "brujula:alder:P-3544:RC-633566-04",
+    "status": "open"
+  },
+  {
+    "amount": 653.59,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3879:RC-172385-04",
+    "receipt_id": "brujula:alder:P-3879:RC-172385-04",
+    "status": "open"
+  },
+  {
+    "amount": 653.59,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3879:RC-172385-05",
+    "receipt_id": "brujula:alder:P-3879:RC-172385-05",
+    "status": "open"
+  },
+  {
+    "amount": 653.59,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-3879:RC-172385-06",
+    "receipt_id": "brujula:alder:P-3879:RC-172385-06",
+    "status": "open"
+  },
+  {
+    "amount": 1450.0,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-6412:RC-62051",
+    "receipt_id": "brujula:alder:P-6412:RC-62051",
+    "status": "open"
+  },
+  {
+    "amount": 3600.0,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-6412:RC-62052",
+    "receipt_id": "brujula:alder:P-6412:RC-62052",
+    "status": "open"
+  },
+  {
+    "amount": 410.0,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-6412:RC-62053",
+    "receipt_id": "brujula:alder:P-6412:RC-62053",
+    "status": "open"
+  },
+  {
+    "amount": 461.7,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-6412:RC-978479-04",
+    "receipt_id": "brujula:alder:P-6412:RC-978479-04",
+    "status": "open"
+  },
+  {
+    "amount": 382.46,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-7140:RC-978444-02",
+    "receipt_id": "brujula:alder:P-7140:RC-978444-02",
+    "status": "open"
+  },
+  {
+    "amount": 237.85,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-7517:RC-627542-06",
+    "receipt_id": "brujula:alder:P-7517:RC-627542-06",
+    "status": "open"
+  },
+  {
+    "amount": 545.04,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-7932:RC-474589-03",
+    "receipt_id": "brujula:alder:P-7932:RC-474589-03",
+    "status": "open"
+  },
+  {
+    "amount": 545.04,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-7932:RC-474589-04",
+    "receipt_id": "brujula:alder:P-7932:RC-474589-04",
+    "status": "open"
+  },
+  {
+    "amount": 324.41,
+    "broker": "alder",
+    "currency": "USD",
+    "id": "case-brujula:alder:P-8254:RC-175993-03",
+    "receipt_id": "brujula:alder:P-8254:RC-175993-03",
+    "status": "open"
+  },
+  {
+    "amount": 709.89,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-1296:RC-371499-03",
+    "receipt_id": "brujula:birch:P-1296:RC-371499-03",
+    "status": "open"
+  },
+  {
+    "amount": 632.61,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-3013:RC-494840-03",
+    "receipt_id": "brujula:birch:P-3013:RC-494840-03",
+    "status": "open"
+  },
+  {
+    "amount": 602.99,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-3879:RC-172385-06",
+    "receipt_id": "brujula:birch:P-3879:RC-172385-06",
+    "status": "open"
+  },
+  {
+    "amount": 763.29,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-4399:RC-641911-01",
+    "receipt_id": "brujula:birch:P-4399:RC-641911-01",
+    "status": "open"
+  },
+  {
+    "amount": 1424.73,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-4453:RC-339911-06",
+    "receipt_id": "brujula:birch:P-4453:RC-339911-06",
+    "status": "open"
+  },
+  {
+    "amount": 1424.73,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-4453:RC-339911-07",
+    "receipt_id": "brujula:birch:P-4453:RC-339911-07",
+    "status": "open"
+  },
+  {
+    "amount": 1424.73,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-4453:RC-339911-08",
+    "receipt_id": "brujula:birch:P-4453:RC-339911-08",
+    "status": "open"
+  },
+  {
+    "amount": 668.37,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-6256:RC-945047-04",
+    "receipt_id": "brujula:birch:P-6256:RC-945047-04",
+    "status": "open"
+  },
+  {
+    "amount": 772.89,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-6412:RC-978479-02",
+    "receipt_id": "brujula:birch:P-6412:RC-978479-02",
+    "status": "open"
+  },
+  {
+    "amount": 772.89,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-6412:RC-978479-03",
+    "receipt_id": "brujula:birch:P-6412:RC-978479-03",
+    "status": "open"
+  },
+  {
+    "amount": 1245.67,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-8254:RC-175993-03",
+    "receipt_id": "brujula:birch:P-8254:RC-175993-03",
+    "status": "open"
+  },
+  {
+    "amount": 1245.67,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-8254:RC-175993-04",
+    "receipt_id": "brujula:birch:P-8254:RC-175993-04",
+    "status": "open"
+  },
+  {
+    "amount": 572.77,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-8805:RC-610461-02",
+    "receipt_id": "brujula:birch:P-8805:RC-610461-02",
+    "status": "open"
+  },
+  {
+    "amount": 572.77,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-8805:RC-610461-03",
+    "receipt_id": "brujula:birch:P-8805:RC-610461-03",
+    "status": "open"
+  },
+  {
+    "amount": 579.59,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-9098:RC-388283-02",
+    "receipt_id": "brujula:birch:P-9098:RC-388283-02",
+    "status": "open"
+  },
+  {
+    "amount": 492.83,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-9178:RC-425072-03",
+    "receipt_id": "brujula:birch:P-9178:RC-425072-03",
+    "status": "open"
+  },
+  {
+    "amount": 492.83,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-9178:RC-425072-04",
+    "receipt_id": "brujula:birch:P-9178:RC-425072-04",
+    "status": "open"
+  },
+  {
+    "amount": 641.63,
+    "broker": "birch",
+    "currency": "USD",
+    "id": "case-brujula:birch:P-9740:RC-475176-02",
+    "receipt_id": "brujula:birch:P-9740:RC-475176-02",
+    "status": "open"
+  },
+  {
+    "amount": 1608.91,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:000123:10927503",
+    "receipt_id": "aurora:alder:000123:10927503",
+    "status": "open"
+  },
+  {
+    "amount": 720.0,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:000123:CB-62048",
+    "receipt_id": "aurora:alder:000123:CB-62048",
+    "status": "open"
+  },
+  {
+    "amount": 250.0,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:000123:CB-62049",
+    "receipt_id": "aurora:alder:000123:CB-62049",
+    "status": "open"
+  },
+  {
+    "amount": 2145.89,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:000847:54302105",
+    "receipt_id": "aurora:alder:000847:54302105",
+    "status": "open"
+  },
+  {
+    "amount": 2145.89,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:000847:54302106",
+    "receipt_id": "aurora:alder:000847:54302106",
+    "status": "open"
+  },
+  {
+    "amount": 1735.49,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:005209:91876603",
+    "receipt_id": "aurora:alder:005209:91876603",
+    "status": "open"
+  },
+  {
+    "amount": 1583.77,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:005797:52086701",
+    "receipt_id": "aurora:alder:005797:52086701",
+    "status": "open"
+  },
+  {
+    "amount": 1583.77,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:005797:52086702",
+    "receipt_id": "aurora:alder:005797:52086702",
+    "status": "open"
+  },
+  {
+    "amount": 1570.69,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:006508:59926804",
+    "receipt_id": "aurora:alder:006508:59926804",
+    "status": "open"
+  },
+  {
+    "amount": 2210.29,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:006823:36951607",
+    "receipt_id": "aurora:alder:006823:36951607",
+    "status": "open"
+  },
+  {
+    "amount": 2210.29,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:006823:36951608",
+    "receipt_id": "aurora:alder:006823:36951608",
+    "status": "open"
+  },
+  {
+    "amount": 1641.21,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:007388:66599902",
+    "receipt_id": "aurora:alder:007388:66599902",
+    "status": "open"
+  },
+  {
+    "amount": 1641.21,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:007388:66599903",
+    "receipt_id": "aurora:alder:007388:66599903",
+    "status": "open"
+  },
+  {
+    "amount": 2236.29,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:009225:91702603",
+    "receipt_id": "aurora:alder:009225:91702603",
+    "status": "open"
+  },
+  {
+    "amount": 2127.49,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:009249:45386401",
+    "receipt_id": "aurora:alder:009249:45386401",
+    "status": "open"
+  },
+  {
+    "amount": 1847.86,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:123:87793903",
+    "receipt_id": "aurora:alder:123:87793903",
+    "status": "open"
+  },
+  {
+    "amount": 1847.86,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:123:87793904",
+    "receipt_id": "aurora:alder:123:87793904",
+    "status": "open"
+  },
+  {
+    "amount": 1607.97,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:5209:91890403",
+    "receipt_id": "aurora:alder:5209:91890403",
+    "status": "open"
+  },
+  {
+    "amount": 1607.97,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:5209:91890404",
+    "receipt_id": "aurora:alder:5209:91890404",
+    "status": "open"
+  },
+  {
+    "amount": 1836.41,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:847:29382801",
+    "receipt_id": "aurora:alder:847:29382801",
+    "status": "open"
+  },
+  {
+    "amount": 1836.41,
+    "broker": "alder",
+    "currency": "BRL",
+    "id": "case-aurora:alder:847:29382802",
+    "receipt_id": "aurora:alder:847:29382802",
+    "status": "open"
+  },
+  {
+    "amount": 1680.46,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:000123:10927504",
+    "receipt_id": "aurora:birch:000123:10927504",
+    "status": "open"
+  },
+  {
+    "amount": 2428.21,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:000847:54302103",
+    "receipt_id": "aurora:birch:000847:54302103",
+    "status": "open"
+  },
+  {
+    "amount": 3417.29,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:001772:58103101",
+    "receipt_id": "aurora:birch:001772:58103101",
+    "status": "open"
+  },
+  {
+    "amount": 2435.63,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:001922:91919202",
+    "receipt_id": "aurora:birch:001922:91919202",
+    "status": "open"
+  },
+  {
+    "amount": 2040.82,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:005209:28935104",
+    "receipt_id": "aurora:birch:005209:28935104",
+    "status": "open"
+  },
+  {
+    "amount": 610.0,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:006219:881006219",
+    "receipt_id": "aurora:birch:006219:881006219",
+    "status": "open"
+  },
+  {
+    "amount": 780.0,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:007431:881007431",
+    "receipt_id": "aurora:birch:007431:881007431",
+    "status": "open"
+  },
+  {
+    "amount": 2236.93,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:007536:22423910",
+    "receipt_id": "aurora:birch:007536:22423910",
+    "status": "open"
+  },
+  {
+    "amount": 2236.93,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:007536:22423911",
+    "receipt_id": "aurora:birch:007536:22423911",
+    "status": "open"
+  },
+  {
+    "amount": 2236.93,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:007536:22423912",
+    "receipt_id": "aurora:birch:007536:22423912",
+    "status": "open"
+  },
+  {
+    "amount": 1798.19,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:008163:19523003",
+    "receipt_id": "aurora:birch:008163:19523003",
+    "status": "open"
+  },
+  {
+    "amount": 1798.19,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:008163:19523004",
+    "receipt_id": "aurora:birch:008163:19523004",
+    "status": "open"
+  },
+  {
+    "amount": 2340.53,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:008638:24695403",
+    "receipt_id": "aurora:birch:008638:24695403",
+    "status": "open"
+  },
+  {
+    "amount": 2275.81,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:009237:31912802",
+    "receipt_id": "aurora:birch:009237:31912802",
+    "status": "open"
+  },
+  {
+    "amount": 2275.81,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:009237:31912803",
+    "receipt_id": "aurora:birch:009237:31912803",
+    "status": "open"
+  },
+  {
+    "amount": 2565.39,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:123:87793905",
+    "receipt_id": "aurora:birch:123:87793905",
+    "status": "open"
+  },
+  {
+    "amount": 2565.39,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:123:87793906",
+    "receipt_id": "aurora:birch:123:87793906",
+    "status": "open"
+  },
+  {
+    "amount": 1991.17,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:5209:45191702",
+    "receipt_id": "aurora:birch:5209:45191702",
+    "status": "open"
+  },
+  {
+    "amount": 1991.17,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:5209:45191703",
+    "receipt_id": "aurora:birch:5209:45191703",
+    "status": "open"
+  },
+  {
+    "amount": 2183.71,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:847:35257701",
+    "receipt_id": "aurora:birch:847:35257701",
+    "status": "open"
+  },
+  {
+    "amount": 2183.71,
+    "broker": "birch",
+    "currency": "BRL",
+    "id": "case-aurora:birch:847:35257702",
+    "receipt_id": "aurora:birch:847:35257702",
+    "status": "open"
+  }
+]

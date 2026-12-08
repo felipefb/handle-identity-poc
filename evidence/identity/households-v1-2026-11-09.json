@@ -1,0 +1,6 @@
+{
+  "as_of": "2026-11-09",
+  "items": [],
+  "note": "Household link (13.5 rule 3): ontology link, NOT identity. Same broker only. same_name_household = reminder may reach the wrong relative.",
+  "rule_version": "customer.key@v1#b7bfe05e"
+}

@@ -1,0 +1,186 @@
+{
+  "alerted": 0,
+  "kind": "drafts",
+  "mislinked": 0,
+  "ok": 24,
+  "orphan": 1,
+  "redirected": 2,
+  "rows": [
+    {
+      "customer_id": "customer-ad3460119e9f",
+      "final": "customer-ad3460119e9f",
+      "id": "DR-210",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-127e2b863106",
+      "final": "customer-127e2b863106",
+      "id": "DR-211",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-a12a5b789d9c",
+      "final": "customer-a12a5b789d9c",
+      "id": "DR-212",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-5dfce41240f6",
+      "final": "customer-5dfce41240f6",
+      "id": "DR-213",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-36dc675898e4",
+      "final": "customer-36dc675898e4",
+      "id": "DR-214",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-457651256aea",
+      "final": "customer-457651256aea",
+      "id": "DR-215",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-457651256aea",
+      "final": "customer-457651256aea",
+      "id": "DR-216",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-669889846740",
+      "final": "customer-669889846740",
+      "id": "DR-217",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-1ae18021ea71",
+      "final": "customer-1ae18021ea71",
+      "id": "DR-218",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-8a5d7c88c5ed",
+      "final": "customer-8a5d7c88c5ed",
+      "id": "DR-219",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-8a5d7c88c5ed",
+      "final": "customer-8a5d7c88c5ed",
+      "id": "DR-220",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-8a5d7c88c5ed",
+      "final": "customer-8a5d7c88c5ed",
+      "id": "DR-221",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-9de28e9cff9c",
+      "final": "customer-8359a1bdabf8",
+      "id": "DR-222",
+      "result": "ok",
+      "status": "redirected"
+    },
+    {
+      "customer_id": "customer-9de28e9cff9c",
+      "final": "customer-8359a1bdabf8",
+      "id": "DR-223",
+      "result": "ok",
+      "status": "redirected"
+    },
+    {
+      "customer_id": "customer-3f2aad1fbb49",
+      "final": "customer-3f2aad1fbb49",
+      "id": "DR-224",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-3f2aad1fbb49",
+      "final": "customer-3f2aad1fbb49",
+      "id": "DR-225",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-5dfce41240f6",
+      "final": "customer-5dfce41240f6",
+      "id": "DR-226",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-0d7e84f163e3",
+      "final": "customer-0d7e84f163e3",
+      "id": "DR-227",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-c3a8753d4bc2",
+      "final": "customer-c3a8753d4bc2",
+      "id": "DR-228",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-29df2f7fc8b0",
+      "final": null,
+      "id": "DR-229",
+      "result": "orphan",
+      "status": "unknown"
+    },
+    {
+      "customer_id": "customer-c8e12f13c782",
+      "final": "customer-c8e12f13c782",
+      "id": "DR-230",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-c8e12f13c782",
+      "final": "customer-c8e12f13c782",
+      "id": "DR-231",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-e1befcaf629b",
+      "final": "customer-e1befcaf629b",
+      "id": "DR-232",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-16f8682485be",
+      "final": "customer-16f8682485be",
+      "id": "DR-233",
+      "result": "ok",
+      "status": "ok"
+    },
+    {
+      "customer_id": "customer-7a92357c5d71",
+      "final": "customer-7a92357c5d71",
+      "id": "DR-248",
+      "result": "ok",
+      "status": "ok"
+    }
+  ],
+  "total": 25
+}

@@ -1,0 +1,152 @@
+{
+  "broker": "alder",
+  "carrier": "brujula",
+  "records": [
+    {
+      "currency": "USD",
+      "customer_reference": "AL-65851",
+      "line_of_business": "accident",
+      "policy_number": "P-2437",
+      "premium": "1124.61",
+      "status": "active",
+      "term_end": "2027-09-27",
+      "term_start": "2026-09-27"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-48662",
+      "line_of_business": "motor",
+      "policy_number": "P-2780",
+      "premium": "905.12",
+      "status": "active",
+      "term_end": "2027-10-02",
+      "term_start": "2026-10-02"
+    },
+    {
+      "cancellation_effective_on": "2026-11-03",
+      "currency": "USD",
+      "customer_reference": "AL-64704",
+      "insured_name": "Hugo Fuentes Vidal",
+      "line_of_business": "fleet",
+      "policy_number": "P-3264",
+      "premium": "2736.31",
+      "status": "cancelled",
+      "term_end": "2027-11-01",
+      "term_start": "2026-11-01"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-89354",
+      "insured_name": "Tomás Acosta Leal",
+      "line_of_business": "group",
+      "policy_number": "P-3347",
+      "premium": "14352.60",
+      "status": "active",
+      "term_end": "2027-01-21",
+      "term_start": "2026-01-21"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-94726",
+      "line_of_business": "accident",
+      "policy_number": "P-3544",
+      "premium": "1987.40",
+      "status": "active",
+      "term_end": "2027-08-28",
+      "term_start": "2026-08-29"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-26021",
+      "insured_name": "Bruno Pereira Duarte",
+      "line_of_business": "fleet",
+      "policy_number": "P-3879",
+      "premium": "3921.54",
+      "status": "active",
+      "term_end": "2027-07-18",
+      "term_start": "2026-07-18"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-44482",
+      "line_of_business": "health",
+      "policy_number": "P-4948",
+      "premium": "1632.68",
+      "status": "active",
+      "term_end": "2027-08-11",
+      "term_start": "2026-08-11"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-95553",
+      "endorsements": [
+        {
+          "currency": "USD",
+          "description": "Additional cover during the current term",
+          "effective_on": "2026-11-06",
+          "number": "EN-62481",
+          "premium_delta": "84.75",
+          "receipt_reference": "RC-978479-05"
+        }
+      ],
+      "line_of_business": "motor",
+      "policy_number": "P-6412",
+      "premium": "1931.55",
+      "status": "active",
+      "term_end": "2027-08-05",
+      "term_start": "2026-08-05"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-50939",
+      "line_of_business": "motor",
+      "policy_number": "P-7140",
+      "premium": "764.92",
+      "status": "active",
+      "term_end": "2027-10-14",
+      "term_start": "2026-10-14"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-78526",
+      "line_of_business": "home",
+      "policy_number": "P-7517",
+      "premium": "1427.10",
+      "status": "active",
+      "term_end": "2027-06-09",
+      "term_start": "2026-06-09"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-45377",
+      "insured_name": "Valeria Díaz Ferrer",
+      "line_of_business": "group",
+      "policy_number": "P-7534",
+      "premium": "831.42",
+      "status": "active",
+      "term_end": "2027-11-06",
+      "term_start": "2026-11-06"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-40613",
+      "line_of_business": "accident",
+      "policy_number": "P-7932",
+      "premium": "2180.16",
+      "status": "active",
+      "term_end": "2027-08-22",
+      "term_start": "2026-08-22"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "AL-39174",
+      "line_of_business": "health",
+      "policy_number": "P-8254",
+      "premium": "973.23",
+      "status": "active",
+      "term_end": "2027-09-12",
+      "term_start": "2026-09-12"
+    }
+  ],
+  "source_as_of": "2026-11-09"
+}

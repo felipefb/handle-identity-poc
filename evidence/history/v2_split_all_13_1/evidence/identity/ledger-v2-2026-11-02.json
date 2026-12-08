@@ -1,0 +1,868 @@
+{
+  "alerts": [],
+  "as_of": "2026-11-02",
+  "dates": [
+    "2026-11-02"
+  ],
+  "ids": {
+    "alder|name:acosta leal tomas|1992-11-05": "cust-f9e39093cb98",
+    "alder|name:ana belen pena ramos|1987-12-18": "cust-88232e44e5c2",
+    "alder|name:andres ponce salas|1989-07-14": "cust-926358a2e90f",
+    "alder|name:beatriz oliveira|1976-02-21": "cust-5a9b304ac005",
+    "alder|name:bruno duarte pereira|1988-04-12": "cust-f36535f49773",
+    "alder|name:camila mendez rivas|1989-07-14": "cust-85b292fb7346",
+    "alder|name:carlos medina torres|1960-01-26": "cust-893f0c02319d",
+    "alder|name:carlos medina torres|1991-10-03": "cust-62920aa9eea3",
+    "alder|name:costa da joao lima pedro|1978-06-24": "cust-2d8e444b11a0",
+    "alder|name:cruz de la m ortega|1984-03-17": "cust-6cc9b9ae4b11",
+    "alder|name:delgado mateo vera|1993-01-09": "cust-01cbbfee4e09",
+    "alder|name:i molina vargas|1988-04-12": "cust-6ad1753eeb71",
+    "alder|name:jose maria ruiz serrano|1992-11-05": "cust-6260b476d1ac",
+    "alder|review:aurora/CLI-652492": "cust-61168c6a675d",
+    "alder|review:aurora/CLI-964112": "cust-922b85d920bf",
+    "alder|review:brujula/AL-17958": "cust-1278d5e30c29",
+    "alder|review:brujula/AL-21609": "cust-15d5555b34f7",
+    "alder|review:brujula/AL-30461": "cust-8f0a67fcad2b",
+    "alder|review:crm/C-7845": "cust-1e6072c298f4",
+    "alder|review:crm/C-9408": "cust-cda90596d33f",
+    "alder|review:crm/C-9759": "cust-02ef1592a92e",
+    "alder|solo:aurora/CLI-917602": "cust-65bf7e0ac25e",
+    "alder|solo:brujula/AL-93262": "cust-6d3444b76ad9",
+    "alder|solo:crm/C-3383": "cust-c2e21da2cf4f",
+    "alder|tax:AL921105S": "cust-bcf3896ad199",
+    "alder|tax:AR800406U": "cust-1c28ade938c3",
+    "alder|tax:CL780624F": "cust-0ea73c42bb46",
+    "alder|tax:CO840317D": "cust-0658d31a117c",
+    "alder|tax:DF940302G": "cust-518a24160b9f",
+    "alder|tax:FR900908Y": "cust-5e5cb103f9b5",
+    "alder|tax:MR890714N": "cust-f0c41c3b2a01",
+    "alder|tax:MT600126Q": "cust-04a7ca43bb22",
+    "alder|tax:NG850519U": "cust-e6894b685d2f",
+    "alder|tax:OX7602215": "cust-ad6e4ba43d61",
+    "alder|tax:PA1109212": "cust-9cb9f5a6c575",
+    "alder|tax:PD880412O": "cust-5ea96f07d47d",
+    "alder|tax:PS890714M": "cust-ff462c5a0be4",
+    "alder|tax:RP871218X": "cust-82aec671820c",
+    "alder|tax:SA8612029": "cust-eff704400f89",
+    "alder|tax:SR921105M": "cust-0573ceb3d4cd",
+    "alder|tax:SX740613A": "cust-61d768216eab",
+    "alder|tax:TA040217U": "cust-ff01e7e502b0",
+    "alder|tax:TR990709S": "cust-b3fd916b813d",
+    "alder|tax:VI160115F": "cust-b563dc16856e",
+    "alder|tax:VM8804126": "cust-38a4b9d63d68",
+    "birch|name:barbosa dias henrique|1991-06-22": "cust-42333ca57e31",
+    "birch|name:costa da joao lima pedro|1978-06-24": "cust-4e55f82a3814",
+    "birch|name:cruz de la m ortega|1984-03-17": "cust-2daa97a8c69e",
+    "birch|name:cruz mariana teixeira|1984-12-07": "cust-e3055d285eef",
+    "birch|name:isabel santos vega|1987-02-23": "cust-834e44571ef6",
+    "birch|name:leon paola suarez|1991-06-22": "cust-c42d5c36a439",
+    "birch|name:lopes moreira r|1983-07-19": "cust-b582031dc093",
+    "birch|name:mendoza solis teresa|1979-09-05": "cust-39f7a8208868",
+    "birch|review:aurora/CLI-169304": "cust-4126eb54e902",
+    "birch|review:aurora/CLI-208968": "cust-320fa145ea61",
+    "birch|review:aurora/CLI-692775": "cust-245fe7bf4aca",
+    "birch|review:aurora/CLI-974557": "cust-a9e19abe63d4",
+    "birch|review:brujula/BI-18195": "cust-6874503a5c74",
+    "birch|review:brujula/BI-57822": "cust-8b56beabd578",
+    "birch|review:brujula/BI-97995": "cust-b301076ed0a3",
+    "birch|review:crm/C-1096": "cust-e83343c07fa6",
+    "birch|review:crm/C-1773": "cust-0dd2371aa788",
+    "birch|review:crm/C-1976": "cust-f145fa74ee1d",
+    "birch|solo:aurora/CLI-702899": "cust-227dc3c4530e",
+    "birch|solo:brujula/BI-17679": "cust-57763ec64231",
+    "birch|solo:crm/C-8414": "cust-097432db99da",
+    "birch|tax:AM860504Q": "cust-a4ebfa9148ad",
+    "birch|tax:BD910622I": "cust-aa1d8386df72",
+    "birch|tax:CL780624F": "cust-80e62256b8e4",
+    "birch|tax:CO1308069": "cust-f27e8612ec29",
+    "birch|tax:CO840317D": "cust-509fef9a74bc",
+    "birch|tax:DI011112V": "cust-0cc1ca8c23ee",
+    "birch|tax:FR900908Y": "cust-4a959fd5af88",
+    "birch|tax:HC830719C": "cust-6b4cfddecaa3",
+    "birch|tax:LO770131J": "cust-6416053c9597",
+    "birch|tax:ML830719L": "cust-898f41e79508",
+    "birch|tax:MV880820C": "cust-3a81d46c9b85",
+    "birch|tax:NS720328M": "cust-ba5cd9600026",
+    "birch|tax:OF070524G": "cust-5d750a57dc1c",
+    "birch|tax:RS570816F": "cust-ea1338eaa002",
+    "birch|tax:RS900417N": "cust-6f6a010189ad",
+    "birch|tax:SA8612029": "cust-e90d8d8b2946",
+    "birch|tax:SL910622J": "cust-c5036564cd30",
+    "birch|tax:TC841207W": "cust-4cfe35727e34",
+    "birch|tax:VS8702239": "cust-d865c84357dd"
+  },
+  "inputs": {
+    "2026-11-02": {
+      "captures/2026-11-02/brujula/alder/customers.json": "3115eec5bb8006a4966709fdfd3346505d27d5f755ae24d9d04d3485098a611d",
+      "captures/2026-11-02/brujula/birch/customers.json": "a0f3eb224ccbd810e04d45af2e165fd36ad5f0a9b0bb4a41e5f8b0b060fd0eee",
+      "fixtures/aurora/2026-11-02/pessoas.csv": "379a7c08d7646f00dd47cff53a89cd93fd556249437fa687f5a90cca3b1b690f",
+      "fixtures/crm/alder/2026-11-02/contacts.csv": "8f0620af162199c5182bd56c33257a7ca78734e00d585290caeb2a981a5e3492",
+      "fixtures/crm/birch/2026-11-02/contacts.csv": "8f18430b308a824965675c99ac77c0fb4066a39771288160713038d3189c7fc4"
+    }
+  },
+  "live": {
+    "cust-01cbbfee4e09": [
+      "crm/alder/C-9735"
+    ],
+    "cust-02ef1592a92e": [
+      "crm/alder/C-9759"
+    ],
+    "cust-04a7ca43bb22": [
+      "aurora/alder/CLI-324848",
+      "crm/alder/C-6747"
+    ],
+    "cust-0573ceb3d4cd": [
+      "aurora/alder/CLI-620288",
+      "crm/alder/C-9739"
+    ],
+    "cust-0658d31a117c": [
+      "aurora/alder/CLI-996833",
+      "crm/alder/C-4909"
+    ],
+    "cust-097432db99da": [
+      "crm/birch/C-8414"
+    ],
+    "cust-0cc1ca8c23ee": [
+      "aurora/birch/CLI-410471",
+      "brujula/birch/BI-82499",
+      "crm/birch/C-9908"
+    ],
+    "cust-0dd2371aa788": [
+      "crm/birch/C-1773"
+    ],
+    "cust-0ea73c42bb46": [
+      "aurora/alder/CLI-763599",
+      "crm/alder/C-9451"
+    ],
+    "cust-1278d5e30c29": [
+      "brujula/alder/AL-17958"
+    ],
+    "cust-15d5555b34f7": [
+      "brujula/alder/AL-21609"
+    ],
+    "cust-1c28ade938c3": [
+      "aurora/alder/CLI-150790",
+      "brujula/alder/AL-50336"
+    ],
+    "cust-1e6072c298f4": [
+      "crm/alder/C-7845"
+    ],
+    "cust-227dc3c4530e": [
+      "aurora/birch/CLI-702899"
+    ],
+    "cust-245fe7bf4aca": [
+      "aurora/birch/CLI-692775"
+    ],
+    "cust-2d8e444b11a0": [
+      "brujula/alder/AL-44482"
+    ],
+    "cust-2daa97a8c69e": [
+      "brujula/birch/BI-74957"
+    ],
+    "cust-320fa145ea61": [
+      "aurora/birch/CLI-208968"
+    ],
+    "cust-38a4b9d63d68": [
+      "aurora/alder/CLI-117644",
+      "crm/alder/C-7567"
+    ],
+    "cust-39f7a8208868": [
+      "aurora/birch/CLI-168006",
+      "crm/birch/C-5370"
+    ],
+    "cust-3a81d46c9b85": [
+      "aurora/birch/CLI-479073",
+      "brujula/birch/BI-25390",
+      "crm/birch/C-6031"
+    ],
+    "cust-4126eb54e902": [
+      "aurora/birch/CLI-169304"
+    ],
+    "cust-42333ca57e31": [
+      "aurora/birch/CLI-297365"
+    ],
+    "cust-4a959fd5af88": [
+      "aurora/birch/CLI-572763",
+      "brujula/birch/BI-89550",
+      "crm/birch/C-3231"
+    ],
+    "cust-4cfe35727e34": [
+      "aurora/birch/CLI-619556",
+      "crm/birch/C-3264"
+    ],
+    "cust-4e55f82a3814": [
+      "brujula/birch/BI-41846"
+    ],
+    "cust-509fef9a74bc": [
+      "aurora/birch/CLI-212973",
+      "crm/birch/C-7181"
+    ],
+    "cust-518a24160b9f": [
+      "aurora/alder/CLI-743560",
+      "brujula/alder/AL-51051",
+      "crm/alder/C-6350",
+      "crm/alder/C-9898"
+    ],
+    "cust-57763ec64231": [
+      "brujula/birch/BI-17679"
+    ],
+    "cust-5a9b304ac005": [
+      "aurora/alder/CLI-675726",
+      "brujula/alder/AL-10145"
+    ],
+    "cust-5d750a57dc1c": [
+      "aurora/birch/CLI-820206",
+      "brujula/birch/BI-52026",
+      "crm/birch/C-4830"
+    ],
+    "cust-5e5cb103f9b5": [
+      "aurora/alder/CLI-926906",
+      "brujula/alder/AL-40613",
+      "crm/alder/C-8193",
+      "crm/alder/C-8759"
+    ],
+    "cust-5ea96f07d47d": [
+      "aurora/alder/CLI-405838",
+      "crm/alder/C-8718"
+    ],
+    "cust-61168c6a675d": [
+      "aurora/alder/CLI-652492"
+    ],
+    "cust-61d768216eab": [
+      "aurora/alder/CLI-738450",
+      "brujula/alder/AL-48662",
+      "crm/alder/C-1502"
+    ],
+    "cust-6260b476d1ac": [
+      "brujula/alder/AL-65851"
+    ],
+    "cust-62920aa9eea3": [
+      "brujula/alder/AL-64524"
+    ],
+    "cust-6416053c9597": [
+      "brujula/birch/BI-35691",
+      "crm/birch/C-3154",
+      "crm/birch/C-9674"
+    ],
+    "cust-65bf7e0ac25e": [
+      "aurora/alder/CLI-917602"
+    ],
+    "cust-6874503a5c74": [
+      "brujula/birch/BI-18195"
+    ],
+    "cust-6ad1753eeb71": [
+      "brujula/alder/AL-39174"
+    ],
+    "cust-6b4cfddecaa3": [
+      "aurora/birch/CLI-305491",
+      "brujula/birch/BI-77748",
+      "crm/birch/C-4123"
+    ],
+    "cust-6cc9b9ae4b11": [
+      "brujula/alder/AL-95553"
+    ],
+    "cust-6d3444b76ad9": [
+      "brujula/alder/AL-93262"
+    ],
+    "cust-6f6a010189ad": [
+      "aurora/birch/CLI-231993",
+      "brujula/birch/BI-55916",
+      "crm/birch/C-7151"
+    ],
+    "cust-80e62256b8e4": [
+      "aurora/birch/CLI-844741",
+      "crm/birch/C-6974"
+    ],
+    "cust-82aec671820c": [
+      "brujula/alder/AL-69410",
+      "crm/alder/C-3831",
+      "crm/alder/C-4816"
+    ],
+    "cust-834e44571ef6": [
+      "brujula/birch/BI-78185"
+    ],
+    "cust-85b292fb7346": [
+      "aurora/alder/CLI-690108",
+      "brujula/alder/AL-74586"
+    ],
+    "cust-88232e44e5c2": [
+      "aurora/alder/CLI-927716"
+    ],
+    "cust-893f0c02319d": [
+      "brujula/alder/AL-50939"
+    ],
+    "cust-898f41e79508": [
+      "aurora/birch/CLI-637057",
+      "crm/birch/C-6370"
+    ],
+    "cust-8b56beabd578": [
+      "brujula/birch/BI-57822"
+    ],
+    "cust-8f0a67fcad2b": [
+      "brujula/alder/AL-30461"
+    ],
+    "cust-922b85d920bf": [
+      "aurora/alder/CLI-964112"
+    ],
+    "cust-926358a2e90f": [
+      "aurora/alder/CLI-561732",
+      "brujula/alder/AL-41588"
+    ],
+    "cust-9cb9f5a6c575": [
+      "brujula/alder/AL-64704",
+      "crm/alder/C-2086"
+    ],
+    "cust-a4ebfa9148ad": [
+      "aurora/birch/CLI-632100",
+      "crm/birch/C-8152"
+    ],
+    "cust-a9e19abe63d4": [
+      "aurora/birch/CLI-974557"
+    ],
+    "cust-aa1d8386df72": [
+      "crm/birch/C-2840"
+    ],
+    "cust-ad6e4ba43d61": [
+      "crm/alder/C-1774"
+    ],
+    "cust-b301076ed0a3": [
+      "brujula/birch/BI-97995"
+    ],
+    "cust-b3fd916b813d": [
+      "aurora/alder/CLI-340829",
+      "brujula/alder/AL-89354",
+      "crm/alder/C-6450"
+    ],
+    "cust-b563dc16856e": [
+      "aurora/alder/CLI-870561",
+      "brujula/alder/AL-45377",
+      "crm/alder/C-4125"
+    ],
+    "cust-b582031dc093": [
+      "brujula/birch/BI-18868"
+    ],
+    "cust-ba5cd9600026": [
+      "aurora/birch/CLI-754718",
+      "brujula/birch/BI-34719"
+    ],
+    "cust-bcf3896ad199": [
+      "aurora/alder/CLI-147603",
+      "crm/alder/C-9427"
+    ],
+    "cust-c2e21da2cf4f": [
+      "crm/alder/C-3383"
+    ],
+    "cust-c42d5c36a439": [
+      "aurora/birch/CLI-385437",
+      "brujula/birch/BI-29465"
+    ],
+    "cust-c5036564cd30": [
+      "crm/birch/C-4196"
+    ],
+    "cust-cda90596d33f": [
+      "crm/alder/C-9408"
+    ],
+    "cust-d865c84357dd": [
+      "aurora/birch/CLI-743895",
+      "crm/birch/C-3839",
+      "crm/birch/C-7725"
+    ],
+    "cust-e3055d285eef": [
+      "brujula/birch/BI-71914"
+    ],
+    "cust-e6894b685d2f": [
+      "aurora/alder/CLI-226122",
+      "crm/alder/C-3817"
+    ],
+    "cust-e83343c07fa6": [
+      "crm/birch/C-1096"
+    ],
+    "cust-e90d8d8b2946": [
+      "aurora/birch/CLI-114254",
+      "brujula/birch/BI-63058",
+      "crm/birch/C-1181",
+      "crm/birch/C-3443"
+    ],
+    "cust-ea1338eaa002": [
+      "aurora/birch/CLI-297293",
+      "brujula/birch/BI-77546",
+      "crm/birch/C-3844"
+    ],
+    "cust-eff704400f89": [
+      "aurora/alder/CLI-993752",
+      "brujula/alder/AL-30604",
+      "crm/alder/C-9174"
+    ],
+    "cust-f0c41c3b2a01": [
+      "crm/alder/C-5811"
+    ],
+    "cust-f145fa74ee1d": [
+      "crm/birch/C-1976"
+    ],
+    "cust-f27e8612ec29": [
+      "aurora/birch/CLI-558119",
+      "crm/birch/C-2036"
+    ],
+    "cust-f36535f49773": [
+      "brujula/alder/AL-54130"
+    ],
+    "cust-f9e39093cb98": [
+      "brujula/alder/AL-46328"
+    ],
+    "cust-ff01e7e502b0": [
+      "aurora/alder/CLI-280312",
+      "brujula/alder/AL-26021",
+      "crm/alder/C-7782"
+    ],
+    "cust-ff462c5a0be4": [
+      "crm/alder/C-3007"
+    ]
+  },
+  "moves": [],
+  "redirects": {
+    "customer-0e135ea01895": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-b563dc16856e"
+    },
+    "customer-1ae18021ea71": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-9cb9f5a6c575"
+    },
+    "customer-253021fa5f55": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-3a81d46c9b85"
+    },
+    "customer-279a859e3025": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-ff462c5a0be4"
+    },
+    "customer-28adabc906a0": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-f0c41c3b2a01"
+    },
+    "customer-29df2f7fc8b0": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-82aec671820c"
+    },
+    "customer-36dc675898e4": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-5ea96f07d47d"
+    },
+    "customer-3b6070336689": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-834e44571ef6"
+    },
+    "customer-3f179b6ca222": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-e3055d285eef"
+    },
+    "customer-3f2aad1fbb49": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-ff01e7e502b0"
+    },
+    "customer-457651256aea": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-6260b476d1ac"
+    },
+    "customer-45e388475aba": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-ad6e4ba43d61"
+    },
+    "customer-51cd3a9081e1": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-6f6a010189ad"
+    },
+    "customer-5db9a0cbf126": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-0573ceb3d4cd"
+    },
+    "customer-5ea51b3cf5eb": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-88232e44e5c2"
+    },
+    "customer-5fbc13cbe3f8": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-518a24160b9f"
+    },
+    "customer-669889846740": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-61d768216eab"
+    },
+    "customer-75eebc28a3a5": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-38a4b9d63d68"
+    },
+    "customer-80975382e27c": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-0cc1ca8c23ee"
+    },
+    "customer-822b300814c5": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-6416053c9597"
+    },
+    "customer-8a5d7c88c5ed": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-b3fd916b813d"
+    },
+    "customer-9de28e9cff9c": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-1c28ade938c3"
+    },
+    "customer-a12a5b789d9c": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-4cfe35727e34"
+    },
+    "customer-a651d2768ecb": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-ba5cd9600026"
+    },
+    "customer-a84b81efbcd3": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-39f7a8208868"
+    },
+    "customer-ad3460119e9f": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-b582031dc093"
+    },
+    "customer-bdba41d79f8d": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-bcf3896ad199"
+    },
+    "customer-be05a0e09439": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-d865c84357dd"
+    },
+    "customer-c11897895cca": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-f9e39093cb98"
+    },
+    "customer-c4242c4e2fcc": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-ea1338eaa002"
+    },
+    "customer-cff3a2197d88": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-6b4cfddecaa3"
+    },
+    "customer-d6ce93035165": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-f27e8612ec29"
+    },
+    "customer-da4686874545": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-aa1d8386df72"
+    },
+    "customer-dac43727dc7a": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-04a7ca43bb22"
+    },
+    "customer-dd26121be872": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-898f41e79508"
+    },
+    "customer-e1befcaf629b": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-6ad1753eeb71"
+    },
+    "customer-e588ee2d5fb7": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-5d750a57dc1c"
+    },
+    "customer-e9af0b6f4f05": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-a4ebfa9148ad"
+    },
+    "customer-f3d7d7bb7426": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-c5036564cd30"
+    },
+    "customer-f6706ca7e722": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-f36535f49773"
+    },
+    "customer-fe489ce67309": {
+      "as_of": "2026-11-02",
+      "reason": "legacy_dn7",
+      "to": "cust-e6894b685d2f"
+    }
+  },
+  "retired": {
+    "customer-089801142d90": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-1278d5e30c29",
+        "cust-1e6072c298f4",
+        "cust-61168c6a675d"
+      ],
+      "members": [
+        "aurora/alder/CLI-652492",
+        "brujula/alder/AL-17958",
+        "crm/alder/C-7845"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-0d7e84f163e3": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-2daa97a8c69e",
+        "cust-6cc9b9ae4b11"
+      ],
+      "members": [
+        "brujula/alder/AL-95553",
+        "brujula/birch/BI-74957"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-127e2b863106": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-02ef1592a92e",
+        "cust-922b85d920bf"
+      ],
+      "members": [
+        "aurora/alder/CLI-964112",
+        "crm/alder/C-9759"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-16f8682485be": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-0dd2371aa788",
+        "cust-320fa145ea61",
+        "cust-6874503a5c74",
+        "cust-8b56beabd578"
+      ],
+      "members": [
+        "aurora/birch/CLI-208968",
+        "brujula/birch/BI-18195",
+        "brujula/birch/BI-57822",
+        "crm/birch/C-1773"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-291318bc17d3": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-245fe7bf4aca",
+        "cust-a9e19abe63d4",
+        "cust-b301076ed0a3",
+        "cust-f145fa74ee1d"
+      ],
+      "members": [
+        "aurora/birch/CLI-692775",
+        "aurora/birch/CLI-974557",
+        "brujula/birch/BI-97995",
+        "crm/birch/C-1976"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-5aba9d5dec3d": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-097432db99da",
+        "cust-227dc3c4530e",
+        "cust-57763ec64231"
+      ],
+      "members": [
+        "aurora/birch/CLI-702899",
+        "brujula/birch/BI-17679",
+        "crm/birch/C-8414"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-5dfce41240f6": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-2d8e444b11a0",
+        "cust-4e55f82a3814"
+      ],
+      "members": [
+        "brujula/alder/AL-44482",
+        "brujula/birch/BI-41846"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-7a92357c5d71": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-0ea73c42bb46",
+        "cust-80e62256b8e4"
+      ],
+      "members": [
+        "aurora/alder/CLI-763599",
+        "aurora/birch/CLI-844741",
+        "crm/alder/C-9451",
+        "crm/birch/C-6974"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-976002b73aa4": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-15d5555b34f7",
+        "cust-8f0a67fcad2b",
+        "cust-cda90596d33f"
+      ],
+      "members": [
+        "brujula/alder/AL-21609",
+        "brujula/alder/AL-30461",
+        "crm/alder/C-9408"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-97b00af5f65b": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-4126eb54e902",
+        "cust-e83343c07fa6"
+      ],
+      "members": [
+        "aurora/birch/CLI-169304",
+        "crm/birch/C-1096"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-a3cdf0f98ea3": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-e90d8d8b2946",
+        "cust-eff704400f89"
+      ],
+      "members": [
+        "aurora/alder/CLI-993752",
+        "aurora/birch/CLI-114254",
+        "brujula/alder/AL-30604",
+        "brujula/birch/BI-63058",
+        "crm/alder/C-9174",
+        "crm/birch/C-1181",
+        "crm/birch/C-3443"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-b3816b45847d": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-65bf7e0ac25e",
+        "cust-6d3444b76ad9",
+        "cust-c2e21da2cf4f"
+      ],
+      "members": [
+        "aurora/alder/CLI-917602",
+        "brujula/alder/AL-93262",
+        "crm/alder/C-3383"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-bca858e3c0dc": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-0658d31a117c",
+        "cust-509fef9a74bc"
+      ],
+      "members": [
+        "aurora/alder/CLI-996833",
+        "aurora/birch/CLI-212973",
+        "crm/alder/C-4909",
+        "crm/birch/C-7181"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-c3a8753d4bc2": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-62920aa9eea3",
+        "cust-893f0c02319d"
+      ],
+      "members": [
+        "brujula/alder/AL-50939",
+        "brujula/alder/AL-64524"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-c6484abc22d6": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-01cbbfee4e09",
+        "cust-39f7a8208868",
+        "cust-42333ca57e31",
+        "cust-5a9b304ac005",
+        "cust-85b292fb7346",
+        "cust-926358a2e90f",
+        "cust-c42d5c36a439"
+      ],
+      "members": [
+        "aurora/alder/CLI-561732",
+        "aurora/alder/CLI-675726",
+        "aurora/alder/CLI-690108",
+        "aurora/birch/CLI-168006",
+        "aurora/birch/CLI-297365",
+        "aurora/birch/CLI-385437",
+        "brujula/alder/AL-10145",
+        "brujula/alder/AL-41588",
+        "brujula/alder/AL-74586",
+        "brujula/birch/BI-29465",
+        "crm/alder/C-9735"
+      ],
+      "reason": "legacy_split"
+    },
+    "customer-c8e12f13c782": {
+      "as_of": "2026-11-02",
+      "candidates": [
+        "cust-4a959fd5af88",
+        "cust-5e5cb103f9b5"
+      ],
+      "members": [
+        "aurora/alder/CLI-926906",
+        "aurora/birch/CLI-572763",
+        "brujula/alder/AL-40613",
+        "brujula/birch/BI-89550",
+        "crm/alder/C-8193",
+        "crm/alder/C-8759",
+        "crm/birch/C-3231"
+      ],
+      "reason": "legacy_split"
+    }
+  },
+  "rule_version": "customer.key@v2#ea7c1d7d"
+}

@@ -1,0 +1,30 @@
+{
+  "drafts": [
+    {
+      "customer_id": "customer-29df2f7fc8b0",
+      "final": null,
+      "id": "DR-229",
+      "result": "orphan",
+      "status": "unknown"
+    }
+  ],
+  "identity": [],
+  "ledger": [],
+  "notes": [
+    {
+      "customer_id": "customer-29df2f7fc8b0",
+      "final": null,
+      "id": "NOTE-102",
+      "result": "orphan",
+      "status": "unknown"
+    },
+    {
+      "customer_id": "customer-cff3a2197d88",
+      "final": null,
+      "id": "NOTE-104",
+      "result": "orphan",
+      "status": "unknown"
+    }
+  ],
+  "rule_version": "customer.key@v1#b7bfe05e"
+}

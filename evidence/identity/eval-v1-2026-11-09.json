@@ -1,0 +1,302 @@
+{
+  "extended": {
+    "correct": 11,
+    "errors": [
+      {
+        "category": "homonym",
+        "expected": "different",
+        "left": "brujula/alder/AL-50939",
+        "predicted": "same",
+        "right": "brujula/alder/AL-64524"
+      },
+      {
+        "category": "placeholder",
+        "expected": "different",
+        "left": "aurora/alder/CLI-561732",
+        "predicted": "same",
+        "right": "aurora/alder/CLI-690108"
+      },
+      {
+        "category": "placeholder",
+        "expected": "different",
+        "left": "brujula/alder/AL-10145",
+        "predicted": "same",
+        "right": "brujula/alder/AL-41588"
+      },
+      {
+        "category": "placeholder",
+        "expected": "different",
+        "left": "crm/alder/C-9735",
+        "predicted": "same",
+        "right": "brujula/alder/AL-74586"
+      },
+      {
+        "category": "placeholder",
+        "expected": "different",
+        "left": "aurora/birch/CLI-297365",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-385437"
+      },
+      {
+        "category": "placeholder",
+        "expected": "different",
+        "left": "aurora/birch/CLI-168006",
+        "predicted": "same",
+        "right": "brujula/birch/BI-29465"
+      },
+      {
+        "category": "relabel",
+        "expected": "different",
+        "left": "brujula/birch/BI-18195",
+        "predicted": "same",
+        "right": "crm/birch/C-1773"
+      },
+      {
+        "category": "reused_tax",
+        "expected": "different",
+        "left": "brujula/birch/BI-18195",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-208968"
+      },
+      {
+        "category": "relabel",
+        "expected": "different",
+        "left": "brujula/alder/AL-30461",
+        "predicted": "same",
+        "right": "crm/alder/C-9408"
+      },
+      {
+        "category": "reused_tax",
+        "expected": "different",
+        "left": "brujula/alder/AL-30461",
+        "predicted": "same",
+        "right": "brujula/alder/AL-21609"
+      },
+      {
+        "category": "reused_tax",
+        "expected": "different",
+        "left": "aurora/birch/CLI-692775",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-974557"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "aurora/alder/CLI-763599",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-844741"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "aurora/alder/CLI-996833",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-212973"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "brujula/alder/AL-40613",
+        "predicted": "same",
+        "right": "brujula/birch/BI-89550"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "brujula/alder/AL-30604",
+        "predicted": "same",
+        "right": "brujula/birch/BI-63058"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "brujula/alder/AL-44482",
+        "predicted": "same",
+        "right": "brujula/birch/BI-41846"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "brujula/alder/AL-95553",
+        "predicted": "same",
+        "right": "brujula/birch/BI-74957"
+      },
+      {
+        "category": "cross_broker",
+        "expected": "different",
+        "left": "brujula/alder/AL-10145",
+        "predicted": "same",
+        "right": "brujula/birch/BI-29465"
+      },
+      {
+        "category": "known_split",
+        "expected": "same",
+        "left": "brujula/birch/BI-18868",
+        "predicted": "different",
+        "right": "aurora/birch/CLI-637057"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "different",
+        "left": "aurora/alder/CLI-964112",
+        "predicted": "same",
+        "right": "crm/alder/C-9759"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "different",
+        "left": "aurora/alder/CLI-652492",
+        "predicted": "same",
+        "right": "crm/alder/C-7845"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "different",
+        "left": "crm/birch/C-1096",
+        "predicted": "same",
+        "right": "aurora/birch/CLI-169304"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "same",
+        "left": "crm/alder/C-9759",
+        "predicted": "different",
+        "right": "aurora/alder/CLI-324848"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "same",
+        "left": "crm/alder/C-7845",
+        "predicted": "different",
+        "right": "crm/alder/C-6350"
+      },
+      {
+        "category": "reassigned_by_fit",
+        "expected": "same",
+        "left": "crm/birch/C-1096",
+        "predicted": "different",
+        "right": "aurora/birch/CLI-297293"
+      },
+      {
+        "category": "inferred_tax",
+        "expected": "same",
+        "left": "brujula/alder/AL-64524",
+        "predicted": "different",
+        "right": "aurora/alder/CLI-964112"
+      },
+      {
+        "category": "initials_fit_no_date",
+        "expected": "same",
+        "left": "brujula/alder/AL-50939",
+        "predicted": "different",
+        "right": "crm/alder/C-6747"
+      },
+      {
+        "category": "not_owned_then_inferred",
+        "expected": "same",
+        "left": "aurora/birch/CLI-692775",
+        "predicted": "different",
+        "right": "brujula/birch/BI-35691"
+      },
+      {
+        "category": "inferred_tax",
+        "expected": "same",
+        "left": "brujula/alder/AL-41588",
+        "predicted": "different",
+        "right": "crm/alder/C-3007"
+      },
+      {
+        "category": "inferred_tax",
+        "expected": "same",
+        "left": "brujula/alder/AL-44482",
+        "predicted": "different",
+        "right": "crm/alder/C-9451"
+      },
+      {
+        "category": "inferred_tax",
+        "expected": "same",
+        "left": "brujula/birch/BI-41846",
+        "predicted": "different",
+        "right": "crm/birch/C-6974"
+      },
+      {
+        "category": "name_address_match",
+        "expected": "same",
+        "left": "brujula/birch/BI-18195",
+        "predicted": "different",
+        "right": "aurora/birch/CLI-632100"
+      },
+      {
+        "category": "name_address_match",
+        "expected": "same",
+        "left": "brujula/alder/AL-30461",
+        "predicted": "different",
+        "right": "aurora/alder/CLI-226122"
+      }
+    ],
+    "false_merge": 21,
+    "false_split": 12,
+    "missing": 0,
+    "total": 44
+  },
+  "original": {
+    "correct": 48,
+    "errors": [
+      {
+        "category": "original",
+        "expected": "same",
+        "left": "brujula/alder/AL-39174",
+        "predicted": "different",
+        "right": "crm/alder/C-7567"
+      },
+      {
+        "category": "original",
+        "expected": "same",
+        "left": "brujula/alder/AL-54130",
+        "predicted": "different",
+        "right": "crm/alder/C-8718"
+      }
+    ],
+    "false_merge": 0,
+    "false_split": 2,
+    "missing": 0,
+    "total": 50
+  },
+  "original_relabeled": {
+    "correct": 46,
+    "errors": [
+      {
+        "category": "relabel",
+        "expected": "different",
+        "left": "brujula/birch/BI-18195",
+        "predicted": "same",
+        "right": "crm/birch/C-1773"
+      },
+      {
+        "category": "original",
+        "expected": "same",
+        "left": "brujula/alder/AL-39174",
+        "predicted": "different",
+        "right": "crm/alder/C-7567"
+      },
+      {
+        "category": "original",
+        "expected": "same",
+        "left": "brujula/alder/AL-54130",
+        "predicted": "different",
+        "right": "crm/alder/C-8718"
+      },
+      {
+        "category": "relabel",
+        "expected": "different",
+        "left": "brujula/alder/AL-30461",
+        "predicted": "same",
+        "right": "crm/alder/C-9408"
+      }
+    ],
+    "false_merge": 2,
+    "false_split": 2,
+    "missing": 0,
+    "total": 50
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "broker": "birch",
+  "carrier": "brujula",
+  "records": [
+    {
+      "currency": "USD",
+      "customer_reference": "BI-41846",
+      "line_of_business": "health",
+      "policy_number": "P-1296",
+      "premium": "2839.56",
+      "status": "active",
+      "term_end": "2027-08-26",
+      "term_start": "2026-08-26"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-77546",
+      "line_of_business": "motor",
+      "policy_number": "P-3013",
+      "premium": "1897.83",
+      "status": "active",
+      "term_end": "2027-09-05",
+      "term_start": "2026-09-05"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-18868",
+      "line_of_business": "home",
+      "policy_number": "P-3879",
+      "premium": "3617.94",
+      "status": "active",
+      "term_end": "2027-06-04",
+      "term_start": "2026-06-04"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-18195",
+      "line_of_business": "home",
+      "policy_number": "P-4399",
+      "premium": "763.29",
+      "status": "active",
+      "term_end": "2027-11-02",
+      "term_start": "2026-11-02"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-82499",
+      "insured_name": "Luis Herrera Campos",
+      "line_of_business": "group",
+      "policy_number": "P-4453",
+      "premium": "11397.84",
+      "status": "active",
+      "term_end": "2027-05-18",
+      "term_start": "2026-05-18"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-78185",
+      "line_of_business": "home",
+      "policy_number": "P-6256",
+      "premium": "2673.48",
+      "status": "active",
+      "term_end": "2027-08-07",
+      "term_start": "2026-08-07"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-63058",
+      "line_of_business": "motor",
+      "policy_number": "P-6412",
+      "premium": "2318.67",
+      "status": "active",
+      "term_end": "2027-09-16",
+      "term_start": "2026-09-16"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-52026",
+      "insured_name": "Felipe Rocha Nunes",
+      "line_of_business": "group",
+      "policy_number": "P-8254",
+      "premium": "4982.68",
+      "status": "active",
+      "term_end": "2027-08-28",
+      "term_start": "2026-08-30"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-89550",
+      "line_of_business": "accident",
+      "policy_number": "P-8805",
+      "premium": "1718.31",
+      "status": "active",
+      "term_end": "2027-09-21",
+      "term_start": "2026-09-21"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-74957",
+      "line_of_business": "accident",
+      "policy_number": "P-9098",
+      "premium": "1159.18",
+      "status": "active",
+      "term_end": "2027-10-12",
+      "term_start": "2026-10-12"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-71914",
+      "line_of_business": "accident",
+      "policy_number": "P-9178",
+      "premium": "1971.32",
+      "status": "active",
+      "term_end": "2027-08-02",
+      "term_start": "2026-08-02"
+    },
+    {
+      "currency": "USD",
+      "customer_reference": "BI-35691",
+      "line_of_business": "motor",
+      "policy_number": "P-9740",
+      "premium": "1283.26",
+      "status": "active",
+      "term_end": "2027-10-01",
+      "term_start": "2026-10-01"
+    }
+  ],
+  "source_as_of": "2026-11-02"
+}

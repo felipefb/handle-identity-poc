@@ -1,0 +1,6 @@
+receipt RC-371499-03 due=2026-10-26 grace_end=None as_of=2026-11-02
+cobro/app.py:137 worklist (hard-coded 5 days)                            limit=2026-10-31 overdue=True
+cobro/app.py:161 receipt detail (cobro/rules.json birch grace_days)      limit=2026-11-10 overdue=False
+rules/registry.json overdue.grace birch (read by nobody)                 limit=2026-11-07 overdue=False
+cobro/jobs/remind.py:14 reminder job (grace_end or due, no grace)        limit=2026-10-26 overdue=True
+lake/weekly-reminders.sql (grace_end or due_date)                        limit=2026-10-26 overdue=True

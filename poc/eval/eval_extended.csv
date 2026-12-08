@@ -1,0 +1,45 @@
+left,right,expected,category,evidence
+brujula/alder/AL-50939,brujula/alder/AL-64524,different,homonym,Carlos Medina Torres 1960 vs 1991 without tax id
+aurora/alder/CLI-324848,aurora/alder/CLI-964112,different,homonym,MT600126Q/1960 vs MT9110036/1991
+brujula/alder/AL-50939,aurora/alder/CLI-964112,different,homonym,DNC-102 is the 1960 Carlos
+aurora/birch/CLI-297293,aurora/birch/CLI-169304,different,homonym,Ana Paula RS570816F/1957 vs RS890227T/1989
+brujula/alder/AL-17958,aurora/alder/CLI-743560,different,homonym,Valeria Diaz Ferrer 1981 vs DF940302G/1994
+aurora/alder/CLI-561732,aurora/alder/CLI-690108,different,placeholder,XX000000L; same birth date 14/07/1989; different names
+brujula/alder/AL-10145,brujula/alder/AL-41588,different,placeholder,Beatriz vs Andres
+crm/alder/C-9735,brujula/alder/AL-74586,different,placeholder,Mateo vs Camila
+aurora/birch/CLI-297365,aurora/birch/CLI-385437,different,placeholder,Henrique vs Paola; same birth date 22/06/1991
+aurora/birch/CLI-168006,brujula/birch/BI-29465,different,placeholder,Teresa vs Paola
+aurora/alder/CLI-561732,brujula/alder/AL-41588,same,placeholder_same_person,Andres Ponce Salas; same phone
+aurora/alder/CLI-690108,brujula/alder/AL-74586,same,placeholder_same_person,Camila Mendez Rivas; same phone
+aurora/birch/CLI-385437,brujula/birch/BI-29465,same,placeholder_same_person,Paola Suarez Leon
+brujula/birch/BI-18195,crm/birch/C-1773,different,relabel,reused tax id CP801012G (original eval says same)
+brujula/birch/BI-18195,aurora/birch/CLI-208968,different,reused_tax,Clara vs Daniel
+brujula/alder/AL-30461,crm/alder/C-9408,different,relabel,reused tax id FV820830O (original eval says same)
+brujula/alder/AL-30461,brujula/alder/AL-21609,different,reused_tax,Elena vs Hugo
+aurora/birch/CLI-692775,aurora/birch/CLI-974557,different,reused_tax,Sergio vs Felipe; RN8702235
+aurora/alder/CLI-763599,aurora/birch/CLI-844741,different,cross_broker,D2: brokers never merge
+aurora/alder/CLI-996833,aurora/birch/CLI-212973,different,cross_broker,CO840317D
+brujula/alder/AL-40613,brujula/birch/BI-89550,different,cross_broker,FR900908Y
+brujula/alder/AL-30604,brujula/birch/BI-63058,different,cross_broker,SA8612029
+brujula/alder/AL-44482,brujula/birch/BI-41846,different,cross_broker,Joao Pedro without tax id
+brujula/alder/AL-95553,brujula/birch/BI-74957,different,cross_broker,M. de la Cruz Ortega
+brujula/alder/AL-10145,brujula/birch/BI-29465,different,cross_broker,placeholder across brokers
+brujula/birch/BI-18868,aurora/birch/CLI-637057,same,known_split,Renata: MA830719L invalid check digit; expected false split in every version (explains DNC-101)
+aurora/alder/CLI-964112,crm/alder/C-9759,different,reassigned_by_fit,13.3 rule 4: C-9759 (1960) carries MT9110036 but MT600126Q fits name and date
+aurora/alder/CLI-652492,crm/alder/C-7845,different,reassigned_by_fit,13.3 rule 4: C-7845 (1994) carries DF811123W but DF940302G fits
+crm/birch/C-1096,aurora/birch/CLI-169304,different,reassigned_by_fit,13.3 rule 4: C-1096 (1957) carries RS890227T but RS570816F fits
+crm/alder/C-9759,aurora/alder/CLI-324848,same,reassigned_by_fit,13.3 rule 4: Carlos Medina Torres 1960 -> MT600126Q
+crm/alder/C-7845,crm/alder/C-6350,same,reassigned_by_fit,13.3 rule 4: Valeria Diaz Ferrer 1994 -> DF940302G
+crm/birch/C-1096,aurora/birch/CLI-297293,same,reassigned_by_fit,13.3 rule 4: Ana Paula Ribeiro Silva 1957 -> RS570816F
+brujula/alder/AL-64524,aurora/alder/CLI-964112,same,inferred_tax,13.3 rule 2: Carlos 1991 without tax id -> MT9110036
+brujula/alder/AL-50939,crm/alder/C-6747,same,initials_fit_no_date,13.3 rules 2+5: Carlos 1960 (inferred MT600126Q) and C-6747 (MT600126Q no date)
+aurora/alder/CLI-652492,brujula/alder/AL-17958,same,initials_fit_no_date,13.3 rule 5 (leader decision): Valeria Aurora without date joins DF811123W
+aurora/birch/CLI-692775,brujula/birch/BI-35691,same,not_owned_then_inferred,13.3 rules 3+2: Sergio drops RN8702235 then name+date fits LO770131J
+brujula/alder/AL-21609,crm/alder/C-9408,same,tax_fit,13.3 rule 1: Hugo Fuentes Vidal FV820830O
+brujula/birch/BI-57822,crm/birch/C-1773,same,tax_fit,13.3 rule 1: Daniel Cabrera Paz CP801012G
+brujula/alder/AL-41588,crm/alder/C-3007,same,inferred_tax,13.3 rule 2: Andres Ponce Salas placeholder -> PS890714M
+brujula/alder/AL-44482,crm/alder/C-9451,same,inferred_tax,13.3 rule 2: Joao Pedro (alder) -> CL780624F
+brujula/birch/BI-41846,crm/birch/C-6974,same,inferred_tax,13.3 rule 2: Joao Pedro (birch) -> CL780624F
+brujula/birch/BI-18195,aurora/birch/CLI-632100,same,name_address_match,13.5: Clara without date + foreign tax id; same name + address as AM860504Q (fit)
+brujula/alder/AL-30461,aurora/alder/CLI-226122,same,name_address_match,13.5: Elena without date + foreign tax id; same name + address as NG850519U (fit)
+brujula/birch/BI-77546,aurora/birch/CLI-169304,different,same_address_homonym,13.5: Ana Paula 1957 vs 1989 at Rua das Amendoeiras 619 (address never joins alone)

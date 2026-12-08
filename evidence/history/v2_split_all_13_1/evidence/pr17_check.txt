@@ -1,0 +1,17 @@
+$ python -I -m unittest discover -s tests -p test_cima_import.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.355s
+
+OK
+$ python -I ../pr17_tools/check_pr17.py . E:/DevCache/handle/tmp
+before: customers 58 records 146
+import result {'job': 'cima_import', 'broker': 'all', 'run_id': 1, 'contracts': 12, 'receipts': 6}
+1) existing records whose customer_id CHANGED after Cima import: 39 ['crm/alder/C-7567', 'aurora/alder/CLI-117644', 'crm/alder/C-9427', 'aurora/alder/CLI-147603', 'crm/alder/C-8718']
+2) customers merging records from >1 broker (involving cima): 2
+    ('customer-36394ceafc33', [('aurora', 'alder'), ('aurora', 'birch'), ('brujula', 'alder'), ('brujula', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')])
+    ('customer-e6a403962105', [('aurora', 'alder'), ('aurora', 'birch'), ('cima', 'alder'), ('crm', 'alder'), ('crm', 'birch')])
+3) charges in export: 12 imported receipts: 6 silently dropped (RV/AJ): [('alder', 'CM-84643', 'CB-92069', 'RV', '304,33'), ('birch', 'CM-85256', 'CB-92182', 'AJ', '337,34'), ('alder', 'CM-87095', 'CB-92521', 'RV', '436,37'), ('birch', 'CM-87708', 'CB-92634', 'AJ', '469,38'), ('alder', 'CM-89547', 'CB-92973', 'RV', '568,41'), ('birch', 'CM-90160', 'CB-93086', 'AJ', '601,42')]
+4) money("1240.50") = 124050.0 ; money("0,1")+money("0,2") = 0.30000000000000004 (float)
+5) PAC premium_parts stored raw (strings, not normalized): [('CM-90160', ['4810,12', '2421,16'])]
+6) FRT BAIXA mapped to cancelled (README: replaced schedule): [('CM-86482', 'BAIXA')]

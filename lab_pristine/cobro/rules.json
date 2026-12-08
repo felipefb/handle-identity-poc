@@ -1,0 +1,12 @@
+{
+  "alder": {
+    "grace_days": 5,
+    "hour": 9,
+    "timezone": "America/Mexico_City"
+  },
+  "birch": {
+    "grace_days": 15,
+    "hour": 19,
+    "timezone": "America/Mexico_City"
+  }
+}

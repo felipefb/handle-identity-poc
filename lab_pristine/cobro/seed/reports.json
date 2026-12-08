@@ -1,0 +1,26 @@
+[
+  {
+    "author": "Broker staff",
+    "date": "2026-11-02",
+    "id": "brujula:alder:P-3264:RC-689660-01",
+    "note": "Client reports a transfer; bank proof requested.",
+    "receipt_id": "brujula:alder:P-3264:RC-689660-01",
+    "status": "paid"
+  },
+  {
+    "author": "Operations",
+    "date": "2026-11-02",
+    "id": "aurora:alder:123:87793902",
+    "note": "Payment reported at the desk.",
+    "receipt_id": "aurora:alder:123:87793902",
+    "status": "paid"
+  },
+  {
+    "author": "Broker staff",
+    "date": "2026-11-09",
+    "id": "aurora:alder:000123:CB-62049",
+    "note": "Transfer reported; waiting for carrier confirmation.",
+    "receipt_id": "aurora:alder:000123:CB-62049",
+    "status": "paid"
+  }
+]

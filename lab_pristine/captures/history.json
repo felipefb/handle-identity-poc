@@ -1,0 +1,411 @@
+[
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-02T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-02",
+    "source_as_of": "2026-11-02",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-03",
+    "source_as_of": "2026-11-03",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-03",
+    "owner": "engineering",
+    "reason": "Capture gateway timed out.",
+    "source_as_of": "2026-11-02",
+    "status": "failed"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-03",
+    "source_as_of": "2026-11-03",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-03",
+    "owner": "operations",
+    "reason": "Daily file not received by cutoff.",
+    "source_as_of": "2026-11-02",
+    "status": "late_delivery"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-03",
+    "source_as_of": "2026-11-03",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-03T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-03",
+    "source_as_of": "2026-11-03",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-04",
+    "source_as_of": "2026-11-04",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-04",
+    "owner": "engineering",
+    "reason": "Capture gateway timed out.",
+    "source_as_of": "2026-11-02",
+    "status": "failed"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-04",
+    "source_as_of": "2026-11-04",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-04",
+    "source_as_of": "2026-11-04",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-04",
+    "owner": "operations",
+    "reason": "Upload credential expired.",
+    "source_as_of": "2026-11-03",
+    "status": "credentials_expired"
+  },
+  {
+    "attempted_at": "2026-11-04T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-04",
+    "source_as_of": "2026-11-04",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-05",
+    "source_as_of": "2026-11-05",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-05",
+    "owner": "broker",
+    "reason": "Waiting for the account inbox code.",
+    "since": "2026-11-05",
+    "source_as_of": "2026-11-02",
+    "status": "code_required"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-05",
+    "source_as_of": "2026-11-05",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-05",
+    "source_as_of": "2026-11-05",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-05",
+    "source_as_of": "2026-11-05",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-05T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-05",
+    "source_as_of": "2026-11-05",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-06",
+    "owner": "engineering",
+    "reason": "Unexpected response field.",
+    "source_as_of": "2026-11-05",
+    "status": "failed"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-06",
+    "owner": "broker",
+    "reason": "Waiting for the account inbox code.",
+    "since": "2026-11-05",
+    "source_as_of": "2026-11-02",
+    "status": "code_required"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-06",
+    "source_as_of": "2026-11-06",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-06",
+    "source_as_of": "2026-11-06",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-06",
+    "source_as_of": "2026-11-06",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-06T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-06",
+    "source_as_of": "2026-11-06",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-07",
+    "source_as_of": "2026-11-07",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-07",
+    "owner": "broker",
+    "reason": "Waiting for the account inbox code.",
+    "since": "2026-11-05",
+    "source_as_of": "2026-11-02",
+    "status": "code_required"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-07",
+    "source_as_of": "2026-11-07",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-07",
+    "source_as_of": "2026-11-07",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-07",
+    "source_as_of": "2026-11-07",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-07T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-07",
+    "source_as_of": "2026-11-07",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-08",
+    "source_as_of": "2026-11-08",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-08",
+    "owner": "broker",
+    "reason": "Waiting for the account inbox code.",
+    "since": "2026-11-05",
+    "source_as_of": "2026-11-02",
+    "status": "code_required"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-08",
+    "source_as_of": "2026-11-08",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-08",
+    "source_as_of": "2026-11-08",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-08",
+    "source_as_of": "2026-11-08",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-08T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-08",
+    "source_as_of": "2026-11-08",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "alder",
+    "carrier": "brujula",
+    "date": "2026-11-09",
+    "source_as_of": "2026-11-09",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "birch",
+    "carrier": "brujula",
+    "date": "2026-11-09",
+    "owner": "broker",
+    "reason": "Waiting for the account inbox code.",
+    "since": "2026-11-05",
+    "source_as_of": "2026-11-02",
+    "status": "code_required"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "alder",
+    "carrier": "aurora",
+    "date": "2026-11-09",
+    "source_as_of": "2026-11-09",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "birch",
+    "carrier": "aurora",
+    "date": "2026-11-09",
+    "source_as_of": "2026-11-09",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "alder",
+    "carrier": "crm",
+    "date": "2026-11-09",
+    "source_as_of": "2026-11-09",
+    "status": "ok"
+  },
+  {
+    "attempted_at": "2026-11-09T02:00:00Z",
+    "broker": "birch",
+    "carrier": "crm",
+    "date": "2026-11-09",
+    "source_as_of": "2026-11-09",
+    "status": "ok"
+  }
+]

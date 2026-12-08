@@ -1,0 +1,48 @@
+corretora;ref;nome;documento;data_nascimento;email;telefone;endereco;tipo
+alder;CLI-117644;Ines Vargas Molina;VM8804126;12/04/1988;noreply@avisos.example;+9994820571936;Rua do Farol 51, Vila do Porto;PF
+alder;CLI-147603;Tomas Acosta Leal;AL921105S;05/11/1992;noreply@avisos.example;+9997919766173;Pasaje del Molino 301, Barrio Las Brisas;PF
+alder;CLI-150790;Pedro Almeida Reis;AR800406U;06/04/1980;office@alder.example;+9994820571936;Pasaje del Molino 702, Barrio del Parque;PF
+alder;CLI-226122;Elena Navarro Gil;NG850519U;19/05/1985;elena.gil@buzon.example;+9995096295446;Travessa do Cedro 273, Bairro Santa Lume;PF
+alder;CLI-280312;Talleres Del Arrayan;TA040217U;17/02/2004;cobros.arrayan@caixa.example;+9993959976133;Calle La Huerta 540, Barrio Las Brisas;PJ
+alder;CLI-324848;Carlos Medina Torres;MT600126Q;26/01/1960;cmedina.senior@correo.example;+9995156936424;Calle La Huerta 491, Bairro Santa Lume;PF
+alder;CLI-340829;Transportes La Ribera;TR990709S;09/07/1999;transportes.ribera@buzon.example;+9998881856124;Camino del Estero 328, Bairro Santa Lume;PJ
+alder;CLI-405838;Bruno Pereira Duarte;PD880412O;12/04/1988;noreply@avisos.example;+9994820571936;Pasaje del Molino 290, Barrio del Parque;PF
+alder;CLI-561732;Andres Ponce Salas;XX000000L;14/07/1989;andres.salas@caixa.example;+9997823972985;Camino del Estero 210, Barrio Las Brisas;PF
+alder;CLI-620288;Maria Jose Serrano Ruiz;SR921105M;05/11/1992;noreply@avisos.example;+9994820571936;Rua do Farol 311, Barrio Las Brisas;PF
+alder;CLI-652492;Valeria Diaz Ferrer;DF811123W;;miguel.cano@oficina.example;+9996523086340;Calle La Huerta 122, Bairro Santa Lume;PF
+alder;CLI-675726;Beatriz Oliveira;XX000000L;21/02/1976;noreply@avisos.example;+9999883660011;Rua do Farol 504, Barrio del Parque;PF
+alder;CLI-690108;Camila Mendez Rivas;XX000000L;14/07/1989;camila.rivas@buzon.example;+9995757387036;Calle del Olmo 414, Bairro Santa Lume;PF
+alder;CLI-738450;Gabriel Soto;SX740613A;13/06/1974;office@alder.example;+9994820571936;Travessa do Cedro 477, Barrio Las Brisas;PF
+alder;CLI-743560;Valeria Diaz Ferrer;DF940302G;02/03/1994;valeria.df.28@caixa.example;+9997055993482;Calle La Huerta 122, Bairro Santa Lume;PF
+alder;CLI-763599;Joao Pedro Da Costa Lima;CL780624F;24/06/1978;lima.joao@correo.example;+9996862518314;Calle del Olmo 273, Vila do Porto;PF
+alder;CLI-870561;Vivero Las Lomas;VI160115F;15/01/2016;admin.laslomas@correo.example;+9991082600417;Rua das Amendoeiras 243, Barrio Las Brisas;PJ
+alder;CLI-917602;Sofia Castillo Mora;;;office@alder.example;+9994820571936;Travessa do Cedro 574, Barrio del Parque;PF
+alder;CLI-926906;Lucia Fernandez Rojas;FR900908Y;08/09/1990;lucia.rojas@caixa.example;+9996813725015;Camino del Estero 735, Vila do Porto;PF
+alder;CLI-927716;Ana Belen Ramos Pena;;18/12/1987;apena55@correo.example;+9999036294127;Rua do Farol 496, Vila do Porto;PF
+alder;CLI-964112;Carlos Medina Torres;MT9110036;03/10/1991;carlos.mt@oficina.example;+9995156936424;Calle La Huerta 491, Bairro Santa Lume;PF
+alder;CLI-993752;Rafael Dos Santos Alves;SA8612029;02/12/1986;rafa.alves@buzon.example;+9997254814036;Rua das Amendoeiras 540, Vila do Porto;PF
+alder;CLI-996833;Marina De La Cruz Ortega;CO840317D;17/03/1984;marina.cruz@correo.example;+9995984074651;Calle La Huerta 311, Vila do Porto;PF
+birch;CLI-114254;Rafael Dos Santos Alves;SA8612029;02/12/1986;rafa.alves@buzon.example;+9993046415077;Rua das Amendoeiras 540, Vila do Porto;PF
+birch;CLI-168006;Teresa Mendoza Solis;XX000000L;05/09/1979;noreply@avisos.example;+9997634192058;Calle del Olmo 590, Vila do Porto;PF
+birch;CLI-169304;Ana Paula Ribeiro Silva;RS890227T;27/02/1989;anapaula.rs@buzon.example;+9997945498625;Rua das Amendoeiras 619, Barrio Las Brisas;PF
+birch;CLI-208968;Daniel Cabrera Paz;CP801012G;12/10/1980;noreply@avisos.example;+9997634192058;Rua das Amendoeiras 396, Barrio del Parque;PF
+birch;CLI-212973;Marina De La Cruz Ortega;CO840317D;17/03/1984;marina.cruz@correo.example;+9994436877032;Calle La Huerta 311, Vila do Porto;PF
+birch;CLI-231993;Natalia Romero Salcedo;RS900417N;17/04/1990;office@birch.example;+9997634192058;Camino del Estero 21, Barrio del Parque;PF
+birch;CLI-297293;Ana Paula Ribeiro Silva;RS570816F;16/08/1957;ana.ribeiro@caixa.example;+9997945498625;Rua das Amendoeiras 619, Barrio Las Brisas;PF
+birch;CLI-297365;Henrique Barbosa Dias;XX000000L;22/06/1991;office@birch.example;+9997634192058;Calle del Olmo 544, Barrio Las Brisas;PF
+birch;CLI-305491;Luis Herrera Campos;HC830719C;19/07/1983;noreply@avisos.example;+9997634192058;Camino del Estero 305, Vila do Porto;PF
+birch;CLI-385437;Paola Suarez Leon;XX000000L;22/06/1991;office@birch.example;+9999818284797;Calle La Huerta 342, Barrio Las Brisas;PF
+birch;CLI-410471;Distribuidora Pedra Clara;DI011112V;12/11/2001;dclara25@oficina.example;+9992031255696;Calle del Olmo 725, Vila do Porto;PJ
+birch;CLI-479073;Eduardo Matos Vieira;MV880820C;20/08/1988;eduardo.vieira@buzon.example;+9997473247252;Calle del Olmo 266, Bairro Santa Lume;PF
+birch;CLI-558119;Costura Boa Linha;CO1308069;06/08/2013;costura.linha@caixa.example;+9998782945823;Calle La Huerta 559, Barrio Las Brisas;PJ
+birch;CLI-572763;Lucia Fernandez Rojas;FR900908Y;08/09/1990;rojas.lucia@caixa.example;+9998247660949;Camino del Estero 735, Vila do Porto;PF
+birch;CLI-619556;Mariana Teixeira Cruz;TC841207W;07/12/1984;mariana.tc@correo.example;+9999374330524;Rua do Farol 308, Barrio del Parque;PF
+birch;CLI-632100;Clara Aguilar Molina;AM860504Q;04/05/1986;clara.molina@correo.example;+9996192317041;Calle del Olmo 135, Barrio Las Brisas;PF
+birch;CLI-637057;Renata Moreira Lopes;ML830719L;19/07/1983;office@birch.example;+9997634192058;Rua das Amendoeiras 563, Vila do Porto;PF
+birch;CLI-692775;Sergio Luna Ortega;RN8702235;31/01/1977;office@birch.example;+9997634192058;Rua do Farol 779, Barrio Las Brisas;PF
+birch;CLI-702899;Rodrigo Ferreira;;;office@birch.example;+9997634192058;Calle del Olmo 608, Barrio Las Brisas;PF
+birch;CLI-743895;Isabel Vega Santos;VS8702239;23/02/1987;noreply@avisos.example;+9993553298959;Rua das Amendoeiras 108, Barrio Las Brisas;PF
+birch;CLI-754718;Diego Nunez Soto;NS720328M;28/03/1972;office@birch.example;+9996125312702;Rua do Farol 573, Bairro Santa Lume;PF
+birch;CLI-820206;Oficina Horizonte Servicos;OF070524G;24/05/2007;financeiro.horizonte@oficina.example;+9999213351922;Pasaje del Molino 179, Barrio Las Brisas;PJ
+birch;CLI-844741;Joao Pedro Da Costa Lima;CL780624F;24/06/1978;joaopedro@correo.example;+9998960816352;Calle del Olmo 273, Vila do Porto;PF
+birch;CLI-974557;Felipe Rocha Nunes;RN8702235;23/02/1987;noreply@avisos.example;+9997634192058;Calle del Olmo 684, Barrio Las Brisas;PF

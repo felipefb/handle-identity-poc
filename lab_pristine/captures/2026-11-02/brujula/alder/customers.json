@@ -1,0 +1,255 @@
+{
+  "broker": "alder",
+  "carrier": "brujula",
+  "records": [
+    {
+      "address": "Rua do Farol 504, Barrio del Parque",
+      "birth_date": "1976-02-21",
+      "customer_reference": "AL-10145",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Beatriz Oliveira",
+      "phone": "+9994820571936",
+      "tax_id": "XX000000L"
+    },
+    {
+      "address": "Calle La Huerta 122, Bairro Santa Lume",
+      "birth_date": "1981-11-23",
+      "customer_reference": "AL-17958",
+      "email": "miguel.cano.47@oficina.example",
+      "kind": "person",
+      "name": "Valeria Díaz Ferrer",
+      "phone": "+9996523086340",
+      "tax_id": "DF811123W"
+    },
+    {
+      "address": "Calle del Olmo 642, Bairro Santa Lume",
+      "birth_date": "1982-08-30",
+      "customer_reference": "AL-21609",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Hugo Fuentes Vidal",
+      "phone": "+9994820571936",
+      "tax_id": "FV820830O"
+    },
+    {
+      "address": "Pasaje del Molino 290, Barrio del Parque",
+      "birth_date": "2004-02-17",
+      "customer_reference": "AL-26021",
+      "email": "duarte.bruno@oficina.example",
+      "kind": "company",
+      "name": "Talleres del Arrayán",
+      "phone": "+9992382724488",
+      "tax_id": "TA040217U"
+    },
+    {
+      "address": "Travessa do Cedro 273, Bairro Santa Lume",
+      "birth_date": null,
+      "customer_reference": "AL-30461",
+      "email": "egil30@caixa.example",
+      "kind": "person",
+      "name": "Elena Navarro Gil",
+      "phone": "+9995096295446",
+      "tax_id": "FV820830O"
+    },
+    {
+      "address": "Rua das Amendoeiras 540, Vila do Porto",
+      "birth_date": "1986-12-02",
+      "customer_reference": "AL-30604",
+      "email": "ralves85@buzon.example",
+      "kind": "person",
+      "name": "Rafael dos Santos Alves",
+      "phone": "+9997254814036",
+      "tax_id": "SA8612029"
+    },
+    {
+      "address": "Rua do Farol 51, Vila do Porto",
+      "birth_date": "1988-04-12",
+      "customer_reference": "AL-39174",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "I. Vargas Molina",
+      "phone": "+9994820571936",
+      "tax_id": "AM8804126"
+    },
+    {
+      "address": "Camino del Estero 735, Vila do Porto",
+      "birth_date": "1990-09-08",
+      "customer_reference": "AL-40613",
+      "email": "rojas.lucia@buzon.example",
+      "kind": "person",
+      "name": "Lucía Fernández Rojas",
+      "phone": "+9996813725015",
+      "tax_id": "FR900908Y"
+    },
+    {
+      "address": "Camino del Estero 210, Barrio Las Brisas",
+      "birth_date": "1989-07-14",
+      "customer_reference": "AL-41588",
+      "email": "andres.ponce@correo.example",
+      "kind": "person",
+      "name": "Andrés Ponce Salas",
+      "phone": "+9997823972985",
+      "tax_id": "XX000000L"
+    },
+    {
+      "address": "Calle del Olmo 273, Vila do Porto",
+      "birth_date": "1978-06-24",
+      "customer_reference": "AL-44482",
+      "email": "lima.joao@oficina.example",
+      "kind": "person",
+      "name": "João Pedro da Costa Lima",
+      "phone": "+9996862518314",
+      "tax_id": null
+    },
+    {
+      "address": "Rua das Amendoeiras 243, Barrio Las Brisas",
+      "birth_date": "2016-01-15",
+      "customer_reference": "AL-45377",
+      "email": "vlomas74@oficina.example",
+      "kind": "company",
+      "name": "Vivero Las Lomas",
+      "phone": "+9991082600417",
+      "tax_id": "VI160115F"
+    },
+    {
+      "address": "Pasaje del Molino 301, Barrio Las Brisas",
+      "birth_date": "1992-11-05",
+      "customer_reference": "AL-46328",
+      "email": "tomas.leal@buzon.example",
+      "kind": "person",
+      "name": "Tomás Acosta Leal",
+      "phone": "+9997919766173"
+    },
+    {
+      "address": "Travessa do Cedro 477, Barrio Las Brisas",
+      "birth_date": "1974-06-13",
+      "customer_reference": "AL-48662",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Gabriel Soto",
+      "phone": "+9994820571936",
+      "tax_id": "SX740613A"
+    },
+    {
+      "address": "Pasaje del Molino 702, Barrio del Parque",
+      "birth_date": "1980-04-06",
+      "customer_reference": "AL-50336",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Pedro Almeida Reis",
+      "phone": "+9994820571936",
+      "tax_id": "AR800406U"
+    },
+    {
+      "address": "Calle La Huerta 491, Bairro Santa Lume",
+      "birth_date": "1960-01-26",
+      "customer_reference": "AL-50939",
+      "email": "cmedina.senior@correo.example",
+      "kind": "person",
+      "name": "Carlos Medina Torres",
+      "phone": "+9994820571936",
+      "tax_id": null
+    },
+    {
+      "address": "Calle La Huerta 122, Bairro Santa Lume",
+      "birth_date": null,
+      "customer_reference": "AL-51051",
+      "email": "valeria.df.98@caixa.example",
+      "kind": "person",
+      "name": "Valeria Díaz Ferrer",
+      "phone": "+9997055993482",
+      "tax_id": "DF940302G"
+    },
+    {
+      "address": "Pasaje del Molino 290, Barrio del Parque",
+      "birth_date": "1988-04-12",
+      "customer_reference": "AL-54130",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Bruno Pereira Duarte",
+      "phone": "+9994820571936",
+      "tax_id": "PD881412O"
+    },
+    {
+      "address": "Calle La Huerta 491, Bairro Santa Lume",
+      "birth_date": "1991-10-03",
+      "customer_reference": "AL-64524",
+      "email": "carlos.mt@correo.example",
+      "kind": "person",
+      "name": "Carlos Medina Torres",
+      "phone": "+9994820571936",
+      "tax_id": null
+    },
+    {
+      "address": "Pasaje del Molino 625, Vila do Porto",
+      "birth_date": "2011-09-21",
+      "customer_reference": "AL-64704",
+      "email": "pespigas93@correo.example",
+      "kind": "company",
+      "name": "Panadería Tres Espigas",
+      "phone": "+9999580465233",
+      "tax_id": "PA1109212"
+    },
+    {
+      "address": "Rua do Farol 311, Barrio Las Brisas",
+      "birth_date": "1992-11-05",
+      "customer_reference": "AL-65851",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "María José Serrano Ruiz",
+      "phone": "+9994820571936",
+      "tax_id": "SR9211050"
+    },
+    {
+      "address": "Rua do Farol 496, Vila do Porto",
+      "birth_date": "1987-12-18",
+      "customer_reference": "AL-69410",
+      "email": "abelen.ramos@correo.example",
+      "kind": "person",
+      "name": "Ana Belén Ramos Peña",
+      "phone": "+9999036294127",
+      "tax_id": "RP871218X"
+    },
+    {
+      "address": "Calle del Olmo 414, Bairro Santa Lume",
+      "birth_date": "1989-07-14",
+      "customer_reference": "AL-74586",
+      "email": "camila.rivas@oficina.example",
+      "kind": "person",
+      "name": "Camila Méndez Rivas",
+      "phone": "+9995757387036",
+      "tax_id": "XX000000L"
+    },
+    {
+      "address": "Camino del Estero 328, Bairro Santa Lume",
+      "birth_date": "1999-07-09",
+      "customer_reference": "AL-89354",
+      "email": "transportes.ribera@caixa.example",
+      "kind": "company",
+      "name": "Transportes La Ribera",
+      "phone": "+9998881856124",
+      "tax_id": "TR990709S"
+    },
+    {
+      "address": "Travessa do Cedro 574, Barrio del Parque",
+      "customer_reference": "AL-93262",
+      "email": "office@alder.example",
+      "kind": "person",
+      "name": "Sofía Castillo Mora",
+      "phone": "+9994820571936",
+      "tax_id": null
+    },
+    {
+      "address": "Calle La Huerta 311, Vila do Porto",
+      "birth_date": "1984-03-17",
+      "customer_reference": "AL-95553",
+      "email": "mortega93@caixa.example",
+      "kind": "person",
+      "name": "M. de la Cruz Ortega",
+      "phone": "+9995984074651",
+      "tax_id": null
+    }
+  ],
+  "source_as_of": "2026-11-02"
+}

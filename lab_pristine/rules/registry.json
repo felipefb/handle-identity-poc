@@ -1,0 +1,27 @@
+[
+  {
+    "id": "customer.key",
+    "params": {"scope": "broker", "fallback": "normalized_name"},
+    "applies_to": "Customer.key"
+  },
+  {
+    "id": "overdue.grace",
+    "params": {"alder": 7, "birch": 12},
+    "applies_to": "Receipt.overdue"
+  },
+  {
+    "id": "reminder.customer_wait",
+    "params": {"days_between_sends": 3},
+    "applies_to": "Draft.create"
+  },
+  {
+    "id": "reminder.pause",
+    "params": {"note_phrases": ["hold collections"]},
+    "applies_to": "Draft.create"
+  },
+  {
+    "id": "owed.balance",
+    "params": {"include_credit_notes": false},
+    "applies_to": "Receipt.owed"
+  }
+]

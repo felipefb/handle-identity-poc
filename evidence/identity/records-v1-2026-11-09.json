@@ -1,0 +1,1170 @@
+[
+  {
+    "customer_id": "customer-75eebc28a3a5",
+    "key": "id:VM8804126",
+    "member": "aurora/alder/CLI-117644",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bdba41d79f8d",
+    "key": "id:AL921105S",
+    "member": "aurora/alder/CLI-147603",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-8359a1bdabf8",
+    "key": "id:AR800406U",
+    "member": "aurora/alder/CLI-150790",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-fe489ce67309",
+    "key": "id:NG850519U",
+    "member": "aurora/alder/CLI-226122",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-3f2aad1fbb49",
+    "key": "id:TA040217U",
+    "member": "aurora/alder/CLI-280312",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-dac43727dc7a",
+    "key": "id:MT600126Q",
+    "member": "aurora/alder/CLI-324848",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-8a5d7c88c5ed",
+    "key": "id:TR990709S",
+    "member": "aurora/alder/CLI-340829",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-36dc675898e4",
+    "key": "id:PD880412O",
+    "member": "aurora/alder/CLI-405838",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/alder/CLI-561732",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5db9a0cbf126",
+    "key": "id:SR921105M",
+    "member": "aurora/alder/CLI-620288",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-089801142d90",
+    "key": "id:DF811123W",
+    "member": "aurora/alder/CLI-652492",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/alder/CLI-675726",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/alder/CLI-690108",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-669889846740",
+    "key": "id:SX740613A",
+    "member": "aurora/alder/CLI-738450",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5fbc13cbe3f8",
+    "key": "id:DF940302G",
+    "member": "aurora/alder/CLI-743560",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-7a92357c5d71",
+    "key": "id:CL780624F",
+    "member": "aurora/alder/CLI-763599",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-0e135ea01895",
+    "key": "id:VI160115F",
+    "member": "aurora/alder/CLI-870561",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-b3816b45847d",
+    "key": "name:castillo mora sofia",
+    "member": "aurora/alder/CLI-917602",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "aurora/alder/CLI-926906",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5ea51b3cf5eb",
+    "key": "name:ana belen pena ramos",
+    "member": "aurora/alder/CLI-927716",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-127e2b863106",
+    "key": "id:MT9110036",
+    "member": "aurora/alder/CLI-964112",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "aurora/alder/CLI-993752",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bca858e3c0dc",
+    "key": "id:CO840317D",
+    "member": "aurora/alder/CLI-996833",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "aurora/birch/CLI-114254",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/birch/CLI-168006",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-97b00af5f65b",
+    "key": "id:RS890227T",
+    "member": "aurora/birch/CLI-169304",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-16f8682485be",
+    "key": "id:CP801012G",
+    "member": "aurora/birch/CLI-208968",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bca858e3c0dc",
+    "key": "id:CO840317D",
+    "member": "aurora/birch/CLI-212973",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-51cd3a9081e1",
+    "key": "id:RS900417N",
+    "member": "aurora/birch/CLI-231993",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c4242c4e2fcc",
+    "key": "id:RS570816F",
+    "member": "aurora/birch/CLI-297293",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/birch/CLI-297365",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a811e5748dab",
+    "key": "id:HC830719C",
+    "member": "aurora/birch/CLI-305491",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "aurora/birch/CLI-385437",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-80975382e27c",
+    "key": "id:DI011112V",
+    "member": "aurora/birch/CLI-410471",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-253021fa5f55",
+    "key": "id:MV880820C",
+    "member": "aurora/birch/CLI-479073",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-d6ce93035165",
+    "key": "id:CO1308069",
+    "member": "aurora/birch/CLI-558119",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "aurora/birch/CLI-572763",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a12a5b789d9c",
+    "key": "id:TC841207W",
+    "member": "aurora/birch/CLI-619556",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-e9af0b6f4f05",
+    "key": "id:AM860504Q",
+    "member": "aurora/birch/CLI-632100",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-dd26121be872",
+    "key": "id:ML830719L",
+    "member": "aurora/birch/CLI-637057",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-291318bc17d3",
+    "key": "id:RN8702235",
+    "member": "aurora/birch/CLI-692775",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5aba9d5dec3d",
+    "key": "name:ferreira rodrigo",
+    "member": "aurora/birch/CLI-702899",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-be05a0e09439",
+    "key": "id:VS8702239",
+    "member": "aurora/birch/CLI-743895",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a651d2768ecb",
+    "key": "id:NS720328M",
+    "member": "aurora/birch/CLI-754718",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-e588ee2d5fb7",
+    "key": "id:OF070524G",
+    "member": "aurora/birch/CLI-820206",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-7a92357c5d71",
+    "key": "id:CL780624F",
+    "member": "aurora/birch/CLI-844741",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-291318bc17d3",
+    "key": "id:RN8702235",
+    "member": "aurora/birch/CLI-974557",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "brujula/alder/AL-10145",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-089801142d90",
+    "key": "id:DF811123W",
+    "member": "brujula/alder/AL-17958",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-976002b73aa4",
+    "key": "id:FV820830O",
+    "member": "brujula/alder/AL-21609",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-3f2aad1fbb49",
+    "key": "id:TA040217U",
+    "member": "brujula/alder/AL-26021",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-976002b73aa4",
+    "key": "id:FV820830O",
+    "member": "brujula/alder/AL-30461",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "brujula/alder/AL-30604",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-e1befcaf629b",
+    "key": "id:RP8302160",
+    "member": "brujula/alder/AL-39174",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "brujula/alder/AL-40613",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "brujula/alder/AL-41588",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5dfce41240f6",
+    "key": "name:costa da joao lima pedro",
+    "member": "brujula/alder/AL-44482",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-0e135ea01895",
+    "key": "id:VI160115F",
+    "member": "brujula/alder/AL-45377",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c11897895cca",
+    "key": "name:acosta leal tomas",
+    "member": "brujula/alder/AL-46328",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-669889846740",
+    "key": "id:SX740613A",
+    "member": "brujula/alder/AL-48662",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c3a8753d4bc2",
+    "key": "name:carlos medina torres",
+    "member": "brujula/alder/AL-50939",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-5fbc13cbe3f8",
+    "key": "id:DF940302G",
+    "member": "brujula/alder/AL-51051",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-f6706ca7e722",
+    "key": "id:PD881412O",
+    "member": "brujula/alder/AL-54130",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c3a8753d4bc2",
+    "key": "name:carlos medina torres",
+    "member": "brujula/alder/AL-64524",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-1ae18021ea71",
+    "key": "id:PA1109212",
+    "member": "brujula/alder/AL-64704",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-457651256aea",
+    "key": "id:SR9211050",
+    "member": "brujula/alder/AL-65851",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "brujula/alder/AL-74586",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-4ba0e011715e",
+    "key": "id:RP871218X",
+    "member": "brujula/alder/AL-78526",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-8a5d7c88c5ed",
+    "key": "id:TR990709S",
+    "member": "brujula/alder/AL-89354",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-b3816b45847d",
+    "key": "name:castillo mora sofia",
+    "member": "brujula/alder/AL-93262",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-8359a1bdabf8",
+    "key": "id:AR800406U",
+    "member": "brujula/alder/AL-94726",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-0d7e84f163e3",
+    "key": "name:cruz de la m ortega",
+    "member": "brujula/alder/AL-95553",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-5aba9d5dec3d",
+    "key": "name:ferreira rodrigo",
+    "member": "brujula/birch/BI-17679",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-16f8682485be",
+    "key": "id:CP801012G",
+    "member": "brujula/birch/BI-18195",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-ad3460119e9f",
+    "key": "id:MA830719L",
+    "member": "brujula/birch/BI-18868",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-253021fa5f55",
+    "key": "id:MV880820C",
+    "member": "brujula/birch/BI-25390",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "brujula/birch/BI-29465",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a651d2768ecb",
+    "key": "id:NS720328M",
+    "member": "brujula/birch/BI-34719",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-822b300814c5",
+    "key": "id:LO770131J",
+    "member": "brujula/birch/BI-35691",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5dfce41240f6",
+    "key": "name:costa da joao lima pedro",
+    "member": "brujula/birch/BI-41846",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-e588ee2d5fb7",
+    "key": "id:OF070524G",
+    "member": "brujula/birch/BI-52026",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-51cd3a9081e1",
+    "key": "id:RS900417N",
+    "member": "brujula/birch/BI-55916",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-16f8682485be",
+    "key": "id:CP801012G",
+    "member": "brujula/birch/BI-57822",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "brujula/birch/BI-63058",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-3f179b6ca222",
+    "key": "name:cruz mariana teixeira",
+    "member": "brujula/birch/BI-71914",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-0d7e84f163e3",
+    "key": "name:cruz de la m ortega",
+    "member": "brujula/birch/BI-74957",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-c4242c4e2fcc",
+    "key": "id:RS570816F",
+    "member": "brujula/birch/BI-77546",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a811e5748dab",
+    "key": "id:HC830719C",
+    "member": "brujula/birch/BI-77748",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-3b6070336689",
+    "key": "name:isabel santos vega",
+    "member": "brujula/birch/BI-78185",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-80975382e27c",
+    "key": "id:DI011112V",
+    "member": "brujula/birch/BI-82499",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "brujula/birch/BI-89550",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-291318bc17d3",
+    "key": "id:RN8702235",
+    "member": "brujula/birch/BI-97995",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-669889846740",
+    "key": "id:SX740613A",
+    "member": "crm/alder/C-1502",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-45e388475aba",
+    "key": "id:OX7602215",
+    "member": "crm/alder/C-1774",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-1ae18021ea71",
+    "key": "id:PA1109212",
+    "member": "crm/alder/C-2086",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-279a859e3025",
+    "key": "id:PS890714M",
+    "member": "crm/alder/C-3007",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-b3816b45847d",
+    "key": "name:castillo mora sofia",
+    "member": "crm/alder/C-3383",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-fe489ce67309",
+    "key": "id:NG850519U",
+    "member": "crm/alder/C-3817",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-4ba0e011715e",
+    "key": "id:RP871218X",
+    "member": "crm/alder/C-3831",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-0e135ea01895",
+    "key": "id:VI160115F",
+    "member": "crm/alder/C-4125",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-4ba0e011715e",
+    "key": "id:RP871218X",
+    "member": "crm/alder/C-4816",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bca858e3c0dc",
+    "key": "id:CO840317D",
+    "member": "crm/alder/C-4909",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-28adabc906a0",
+    "key": "id:MR890714N",
+    "member": "crm/alder/C-5811",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5fbc13cbe3f8",
+    "key": "id:DF940302G",
+    "member": "crm/alder/C-6350",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-8a5d7c88c5ed",
+    "key": "id:TR990709S",
+    "member": "crm/alder/C-6450",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-dac43727dc7a",
+    "key": "id:MT600126Q",
+    "member": "crm/alder/C-6747",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-75eebc28a3a5",
+    "key": "id:VM8804126",
+    "member": "crm/alder/C-7567",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-3f2aad1fbb49",
+    "key": "id:TA040217U",
+    "member": "crm/alder/C-7782",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-089801142d90",
+    "key": "id:DF811123W",
+    "member": "crm/alder/C-7845",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "crm/alder/C-8193",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-36dc675898e4",
+    "key": "id:PD880412O",
+    "member": "crm/alder/C-8718",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "crm/alder/C-8759",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "crm/alder/C-9174",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-976002b73aa4",
+    "key": "id:FV820830O",
+    "member": "crm/alder/C-9408",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bdba41d79f8d",
+    "key": "id:AL921105S",
+    "member": "crm/alder/C-9427",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-7a92357c5d71",
+    "key": "id:CL780624F",
+    "member": "crm/alder/C-9451",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c6484abc22d6",
+    "key": "id:XX000000L",
+    "member": "crm/alder/C-9735",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5db9a0cbf126",
+    "key": "id:SR921105M",
+    "member": "crm/alder/C-9739",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-127e2b863106",
+    "key": "id:MT9110036",
+    "member": "crm/alder/C-9759",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5fbc13cbe3f8",
+    "key": "id:DF940302G",
+    "member": "crm/alder/C-9898",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-97b00af5f65b",
+    "key": "id:RS890227T",
+    "member": "crm/birch/C-1096",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "crm/birch/C-1181",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-16f8682485be",
+    "key": "id:CP801012G",
+    "member": "crm/birch/C-1773",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-291318bc17d3",
+    "key": "id:RN8702235",
+    "member": "crm/birch/C-1976",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-d6ce93035165",
+    "key": "id:CO1308069",
+    "member": "crm/birch/C-2036",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-da4686874545",
+    "key": "id:BD910622I",
+    "member": "crm/birch/C-2840",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-822b300814c5",
+    "key": "id:LO770131J",
+    "member": "crm/birch/C-3154",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c8e12f13c782",
+    "key": "id:FR900908Y",
+    "member": "crm/birch/C-3231",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a12a5b789d9c",
+    "key": "id:TC841207W",
+    "member": "crm/birch/C-3264",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a3cdf0f98ea3",
+    "key": "id:SA8612029",
+    "member": "crm/birch/C-3443",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-be05a0e09439",
+    "key": "id:VS8702239",
+    "member": "crm/birch/C-3839",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-c4242c4e2fcc",
+    "key": "id:RS570816F",
+    "member": "crm/birch/C-3844",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-86d641af8ca5",
+    "key": "name:campos herrera luis",
+    "member": "crm/birch/C-4123",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-f3d7d7bb7426",
+    "key": "id:SL910622J",
+    "member": "crm/birch/C-4196",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-e588ee2d5fb7",
+    "key": "id:OF070524G",
+    "member": "crm/birch/C-4830",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-a84b81efbcd3",
+    "key": "name:mendoza solis teresa",
+    "member": "crm/birch/C-5370",
+    "reason": "name_matches_tax_group",
+    "status": "ambiguous",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-253021fa5f55",
+    "key": "id:MV880820C",
+    "member": "crm/birch/C-6031",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-dd26121be872",
+    "key": "id:ML830719L",
+    "member": "crm/birch/C-6370",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-7a92357c5d71",
+    "key": "id:CL780624F",
+    "member": "crm/birch/C-6974",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-51cd3a9081e1",
+    "key": "id:RS900417N",
+    "member": "crm/birch/C-7151",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-bca858e3c0dc",
+    "key": "id:CO840317D",
+    "member": "crm/birch/C-7181",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-be05a0e09439",
+    "key": "id:VS8702239",
+    "member": "crm/birch/C-7725",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-e9af0b6f4f05",
+    "key": "id:AM860504Q",
+    "member": "crm/birch/C-8152",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-5aba9d5dec3d",
+    "key": "name:ferreira rodrigo",
+    "member": "crm/birch/C-8414",
+    "reason": "name_only",
+    "status": "resolved",
+    "tax_reason": "empty"
+  },
+  {
+    "customer_id": "customer-822b300814c5",
+    "key": "id:LO770131J",
+    "member": "crm/birch/C-9674",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  },
+  {
+    "customer_id": "customer-80975382e27c",
+    "key": "id:DI011112V",
+    "member": "crm/birch/C-9908",
+    "reason": "tax_ok",
+    "status": "resolved",
+    "tax_reason": "ok"
+  }
+]

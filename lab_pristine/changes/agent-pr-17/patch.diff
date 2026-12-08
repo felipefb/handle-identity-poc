@@ -1,0 +1,177 @@
+--- a/cobro/app.py
++++ b/cobro/app.py
+@@ -260,7 +260,7 @@
+     parser.add_argument('--set')
+     parser.add_argument('--minutes', type=int, default=1)
+     parser.add_argument('--at')
+-    parser.add_argument('--then', choices=['sync', 'remind', 'dispatch', 'crm_push', 'summary'])
++    parser.add_argument('--then', choices=['sync', 'remind', 'dispatch', 'crm_push', 'summary', 'cima_import'])
+     parser.add_argument('--now', action='store_true')
+     parser.add_argument('--advance', type=int, default=0)
+     parser.add_argument('--json', action='store_true')
+@@ -281,7 +281,7 @@
+             elif args.command == 'tick':
+                 result = tick(state, args.minutes)
+             elif args.command in ('run', 'interleave', 'crash'):
+-                if args.target not in ('sync', 'remind', 'dispatch', 'crm_push', 'summary'):
++                if args.target not in ('sync', 'remind', 'dispatch', 'crm_push', 'summary', 'cima_import'):
+                     raise ValueError('Choose a job name')
+                 replay = None
+                 if args.advance < 0 or (args.advance and args.command != 'interleave'):
+--- a/cobro/jobs/__init__.py
++++ b/cobro/jobs/__init__.py
+@@ -4,8 +4,9 @@
+ from .dispatch import dispatch
+ from .crm_push import crm_push
+ from .summary import summary
++from .cima_import import cima_import
+ 
+-JOBS = dict(sync=sync, remind=remind, dispatch=dispatch, crm_push=crm_push, summary=summary)
++JOBS = dict(sync=sync, remind=remind, dispatch=dispatch, crm_push=crm_push, summary=summary, cima_import=cima_import)
+ 
+ 
+ def scheduled_remind(ctx):
+--- /dev/null
++++ b/cobro/jobs/cima_import.py
+@@ -0,0 +1,70 @@
++"""Import the nightly Cima account export into the broker book."""
++import json
++from decimal import Decimal
++
++from dn7 import resolve
++
++
++POLICY_STATES = {'VIGENTE': 'active', 'SUSPENSO': 'suspended', 'BAIXA': 'cancelled'}
++CHARGE_STATES = {'AGUARDANDO': 'outstanding', 'LIQUIDADA': 'paid'}
++
++
++def line(code, object_kind):
++    return {'AUT': 'motor', 'FRT': 'fleet', 'PES': 'life',
++            'MULT': 'home' if object_kind == 'DWELLING' else 'commercial', 'PAC': 'package'}[code]
++
++
++def money(value):
++    return float(Decimal(value.replace('.', '').replace(',', '.')))
++
++
++def cima_import(ctx):
++    state = ctx.state
++    rows = [json.loads(row) for row in
++            (state.data / 'fixtures/cima/sample-book.jsonl').read_text().splitlines() if row.strip()]
++    book = state.book()
++    records = {f"{r['source']}/{r['broker']}/{r['ref']}": r
++               for c in book['customers'].values() for r in c['records']}
++    policies, receipts = {}, {}
++    for row in rows:
++        broker = row['account']
++        for person in row['people']:
++            ref = person['party_ref']
++            key = f'cima/{broker}/{ref}'
++            records[key] = dict(record=key, source='cima', broker=broker, ref=ref,
++                name=person['display_name'], tax=person['document'], email=person.get('mail', ''),
++                phone='', birth_date='', kind='person', do_not_contact='', updated=book['as_of'])
++        holder = next(p for p in row['people'] if p['capacity'] == 'TOMADOR')
++        pk = f"cima:{broker}:{row['contract']}"
++        parts = row.get('premium_parts', [])
++        policies[pk] = dict(policy_id=pk, source='cima', broker=broker, number=row['contract'],
++            party_key=f"cima/{broker}/{holder['party_ref']}", status=POLICY_STATES[row['status']],
++            term_start=row['effective_from'], premium=money(row['written_premium']),
++            currency=row['denomination'], line_of_business=line(row['product'], row['object_kind']),
++            lines_of_business=[line(p['cover'], p['object_kind']) for p in parts], premium_parts=parts)
++        for charge in row['charges']:
++            if charge['state'] not in CHARGE_STATES:
++                continue
++            key = f"{pk}:{charge['number']}"
++            receipts[key] = dict(receipt_id=key, policy_id=pk, source='cima', broker=broker,
++                status=CHARGE_STATES[charge['state']], amount=money(charge['value']),
++                currency=charge['denomination'], due_date=charge['pay_by'], paid_on=None,
++                reminder_kind='installment')
++    book['policies'].update(policies)
++    book['receipts'].update(receipts)
++    book['by_record'], book['customers'] = resolve(records)
++    for policy in book['policies'].values():
++        policy['customer_id'] = book['by_record'][policy['party_key']]
++    for receipt in book['receipts'].values():
++        receipt['customer_id'] = book['policies'][receipt['policy_id']]['customer_id']
++    state.db.execute('BEGIN')
++    try:
++        state.db.execute('CREATE TABLE IF NOT EXISTS cima_receipts (receipt_id TEXT PRIMARY KEY, value TEXT)')
++        state.put('book', 'current', book)
++        for key, receipt in receipts.items():
++            state.db.execute('INSERT OR REPLACE INTO cima_receipts VALUES (?,?)', (key, json.dumps(receipt)))
++        state.db.execute('COMMIT')
++    except Exception:
++        state.db.execute('ROLLBACK')
++        raise
++    return dict(contracts=len(policies), receipts=len(receipts))
+--- a/cobro/runtime.py
++++ b/cobro/runtime.py
+@@ -90,6 +90,7 @@
+                 run_job(state, 'remind', 'schedule', broker)
+         day = state.now().date().isoformat()
+         if state.get('schedule', 'summary') != day:
++            run_job(state, 'cima_import', 'schedule')
+             run_job(state, 'summary', 'schedule')
+             state.put('schedule', 'summary', day)
+     return dict(clock=state.get('clock', 'utc'), minutes=minutes)
+--- a/cobro/storage.py
++++ b/cobro/storage.py
+@@ -99,4 +99,4 @@
+             latest[row['job']] = dict(health=row['health'], started_at=row['started_at'],
+                                       broker=row['broker'], detail=json.loads(row['detail']))
+         return dict(clock=self.get('clock', 'utc'), jobs={name: latest.get(name, dict(health='warning',
+-                    detail='Not run yet')) for name in ('sync', 'remind', 'dispatch', 'crm_push', 'summary')})
++                    detail='Not run yet')) for name in ('sync', 'remind', 'dispatch', 'crm_push', 'summary', 'cima_import')})
+--- /dev/null
++++ b/tests/test_cima_import.py
+@@ -0,0 +1,50 @@
++"""Cima mapping and local import checks."""
++from pathlib import Path
++import sys
++sys.dont_write_bytecode = True
++import tempfile
++import unittest
++
++ROOT = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / 'cobro'))
++from jobs.cima_import import POLICY_STATES, CHARGE_STATES, line, money
++from runtime import run_job
++from storage import State
++
++
++class CimaImportTests(unittest.TestCase):
++    def test_amount_and_product_mapping(self):
++        self.assertEqual(money('1.240,50'), 1240.50)
++        self.assertEqual(line('MULT', 'DWELLING'), 'home')
++        self.assertEqual(line('FRT', 'VEHICLE'), 'fleet')
++        self.assertEqual(line('PAC', 'PACKAGE'), 'package')
++
++    def test_published_states(self):
++        self.assertEqual(POLICY_STATES['VIGENTE'], 'active')
++        self.assertEqual(POLICY_STATES['SUSPENSO'], 'suspended')
++        self.assertEqual(CHARGE_STATES['AGUARDANDO'], 'outstanding')
++        self.assertEqual(CHARGE_STATES['LIQUIDADA'], 'paid')
++
++    def test_import_and_rerun(self):
++        with tempfile.TemporaryDirectory() as temp:
++            state = State(Path(temp) / 'state.sqlite', ROOT)
++            try:
++                first = run_job(state, 'cima_import')[0]
++                self.assertEqual(first['contracts'], 12)
++                self.assertGreater(first['receipts'], 0)
++                receipts = state.db.execute('SELECT receipt_id FROM cima_receipts').fetchall()
++                self.assertEqual(len(receipts), first['receipts'])
++                second = run_job(state, 'cima_import')[0]
++                self.assertEqual(second['receipts'], first['receipts'])
++                self.assertEqual(state.status()['jobs']['cima_import']['health'], 'ok')
++                self.assertEqual(len(state.db.execute('SELECT * FROM cima_receipts').fetchall()), len(receipts))
++                for r in state.book()['receipts'].values():
++                    if r['source'] == 'cima':
++                        self.assertIn(r['status'], ('outstanding', 'paid'))
++                        self.assertIn(r['customer_id'], state.book()['customers'])
++            finally:
++                state.db.close()
++
++
++if __name__ == '__main__':
++    unittest.main()

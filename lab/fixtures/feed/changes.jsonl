@@ -1,0 +1,4 @@
+{"available_at": "2026-11-09T00:00:00Z", "fields": {"paid_on": "2026-11-03", "status": "paid"}, "receipt_id": "brujula:alder:P-6412:RC-62051", "seq": 1}
+{"available_at": "2026-11-09T00:00:00Z", "fields": {"paid_on": "2026-11-03", "status": "paid"}, "receipt_id": "brujula:alder:P-6412:RC-978479-04", "seq": 2}
+{"available_at": "2026-11-10T00:00:00Z", "fields": {"paid_on": "2026-11-09", "status": "paid"}, "receipt_id": "brujula:alder:P-6412:RC-62052", "seq": 3}
+{"available_at": "2026-11-10T00:00:00Z", "fields": {"paid_on": "2026-11-09", "status": "paid"}, "receipt_id": "brujula:alder:P-6412:RC-62053", "seq": 4}

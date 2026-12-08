@@ -1,0 +1,29 @@
+contact_id,full_name,tax_id,birth_date,email,phone,company_name,type,do_not_contact,updated_at
+C-1502,Gabriel Soto,SX740613A,,gabriel.soto@oficina.example,+9993897440207,,person,Y,2026-05-07
+C-1774,"OLIVEIRA, Beatriz",OX7602215,21/02/1976,boliveira52@caixa.example,+9999883660011,,person,N,2026-06-05
+C-2086,Panadería Tres Espigas,PA1109212,21/09/2011,cuentas.espigas@correo.example,+9999580465233,Panadería Tres Espigas,company,N,2026-06-08
+C-3007,"PONCE SALAS, Andrés",PS890714M,14/07/1989,asalas70@oficina.example,+9997823972985,,person,N,2026-05-22
+C-3383,"CASTILLO MORA, Sofía",,,office@alder.example,+9994820571936,,person,,2026-08-23
+C-3817,"NAVARRO GIL, Elena",NG850519U,19/05/1985,gil.elena@buzon.example,+9998546980835,,person,N,2026-04-23
+C-3831,"RAMOS PEÑA, Ana Belén",RP871218X,18/12/1987,apena52@oficina.example,+9999036294127,,person,N,2026-10-30
+C-4125,Vivero Las Lomas,VI160115F,15/01/2016,vivero.lomas@caixa.example,+9991082600417,Vivero Las Lomas,company,N,2026-07-16
+C-4816,"RAMOS PEÑA, Ana Belén",RP871218X,18/12/1987,pena.ana@caixa.example,+9999036294127,,person,N,2026-07-23
+C-4909,"DE LA CRUZ ORTEGA, Marina",CO840317D,17/03/1984,ortega.marina@caixa.example,+9995984074651,,person,N,2026-07-07
+C-5811,"MÉNDEZ RIVAS, Camila",MR890714N,14/07/1989,camila.rivas@oficina.example,+9995757387036,,person,N,2026-08-14
+C-6350,"DÍAZ FERRER, Valeria",DF940302G,02/03/1994,valeria.df@buzon.example,+9997055993482,,person,N,2026-10-30
+C-6450,Transportes La Ribera,TR990709S,09/07/1999,tribera87@correo.example,+9998881856124,Transportes La Ribera,company,N,2026-08-27
+C-6747,"MEDINA TORRES, Carlos",MT600126Q,,cmedina.senior.97@oficina.example,+9995156936424,,person,,2026-07-18
+C-7567,"VARGAS MOLINA, Inés",VM8804126,12/04/1988,ines.vargas@oficina.example,+9993069190159,,person,N,2026-06-17
+C-7782,Talleres del Arrayán,TA040217U,17/02/2004,tarrayan78@caixa.example,+9993959976133,Talleres del Arrayán,company,N,2026-05-30
+C-7845,"DÍAZ FERRER, Valeria",DF811123W,02/03/1994,miguel.cano@correo.example,+9996523086340,,person,N,2026-07-14
+C-8193,"FERNÁNDEZ ROJAS, Lucía",FR900908Y,,luci.fdez@oficina.example,+9996813725015,,person,N,2026-10-30
+C-8718,Bruno Pereira Duarte,PD880412O,12/04/1988,duarte.bruno@oficina.example,+9992382724488,,person,N,2026-04-09
+C-8759,"FERNÁNDEZ ROJAS, Lucía",FR900908Y,,lucia.rojas@buzon.example,+9996813725015,,person,,2026-10-03
+C-9174,"DOS SANTOS ALVES, Rafael",SA8612029,,rafa.alves@correo.example,+9997254814036,,person,,2026-05-18
+C-9408,"FUENTES VIDAL, Hugo",FV820830O,30/08/1982,hugo.vidal@oficina.example,+9998546980835,,person,N,2026-08-24
+C-9427,"ACOSTA LEAL, Tomás",AL921105S,05/11/1992,leal.tomas@oficina.example,+9997919766173,,person,N,2026-09-03
+C-9451,"DA COSTA LIMA, João Pedro",CL780624F,24/06/1978,joaopedro@correo.example,+9996862518314,,person,N,2026-07-20
+C-9735,"DELGADO VERA, Mateo",XX000000L,09/01/1993,mateo.vera@oficina.example,+9991798887733,,person,N,2026-04-12
+C-9739,"SERRANO RUIZ, María José",SR921105M,05/11/1992,ruiz.maria@caixa.example,+9995644859777,,person,N,2026-09-27
+C-9759,"MEDINA TORRES, Carlos",MT9110036,26/01/1960,carlos.mt.36@correo.example,+9995156936424,,person,N,2026-04-19
+C-9898,"DÍAZ FERRER, Valeria",DF940302G,02/03/1994,valeria.df@buzon.example,+9997055993482,,person,N,2026-08-26
