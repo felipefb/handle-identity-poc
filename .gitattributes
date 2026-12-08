@@ -1,5 +1,2 @@
-* text=auto
-*.sh text eol=lf
-Makefile text eol=lf
-Dockerfile text eol=lf
-*.ps1 text eol=crlf
+# Keep every file byte-for-byte (patch.diff, captures and trace line numbers depend on it)
+* -text
