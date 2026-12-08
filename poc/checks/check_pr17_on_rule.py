@@ -21,7 +21,13 @@ NEW = ('book[\'by_record\'], book[\'customers\'] = resolve(records, identity.loa
 def build(src, dest, adapt):
     shutil.rmtree(dest, ignore_errors=True)
     shutil.copytree(src, dest, ignore=shutil.ignore_patterns('__pycache__', '*.sqlite*', 'changes'))
-    subprocess.run(['patch', '-p1', '-s', '-i', str(PATCH)], cwd=dest, check=True)
+    if shutil.which('patch'):
+        subprocess.run(['patch', '-p1', '-s', '-i', str(PATCH)], cwd=dest, check=True)
+    else:  # plain Windows shells have no `patch`; git is present wherever the repo was cloned
+        # GIT_CEILING_DIRECTORIES stops git from finding an enclosing repo, so it applies relative to dest like `patch -p1`
+        import os
+        env = dict(os.environ, GIT_CEILING_DIRECTORIES=str(Path(dest).resolve().parent))
+        subprocess.run(['git', 'apply', '--whitespace=nowarn', str(PATCH)], cwd=dest, check=True, env=env)
     if adapt:  # the only change we make to the PR, documented in evidence
         job = dest / 'cobro/jobs/cima_import.py'
         text = job.read_text(encoding='utf-8')
